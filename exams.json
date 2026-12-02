@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28",
+ "updated": "2026-12-02",
  "exams": {
   "tottori-2025-q1": {
    "sheet": "鳥取2025大問1",
@@ -507,6 +507,321 @@
       "A": "only が本文とずれる。俗説は「どちらかが優勢」で「片方しか使わない」ではない。",
       "C": "創造性の判定方法という話は本文にない。",
       "D": "「脳の使い方」の話にしている。本文は人の類型の話。"
+     }
+    }
+   ]
+  },
+  "waseda-2023-q3": {
+   "sheet": "早稲田2023大問3",
+   "title": "早稲田大学 2023 ／ 英語 大問3",
+   "source": "値上げと「謝罪」の変化（The Wall Street Journal より改変）",
+   "lesson": "waseda-university-2023-english-q3-full.html",
+   "form": "waseda-university-2023-english-q3-form.html",
+   "kind": "choice",
+   "cols": {
+    "ts": 1,
+    "sid": 2,
+    "sname": 3,
+    "nCorrect": 4,
+    "rate": 5,
+    "ansBase": 6,
+    "okBase": 21,
+    "summary": 36,
+    "status": 37,
+    "ua": 38
+   },
+   "headers": [
+    "送信日時",
+    "識別番号",
+    "氏名",
+    "正答数",
+    "正答率",
+    "回答設問1(i)",
+    "回答設問1(ii)",
+    "回答設問1(iii)",
+    "回答設問2(1)",
+    "回答設問2(2)",
+    "回答設問2(3)",
+    "回答設問3(あ)",
+    "回答設問3(い)",
+    "回答設問3(う)",
+    "回答設問3(え)",
+    "回答設問4-1",
+    "回答設問4-2",
+    "回答設問4-3",
+    "回答設問4-4",
+    "回答設問5",
+    "正誤設問1(i)",
+    "正誤設問1(ii)",
+    "正誤設問1(iii)",
+    "正誤設問2(1)",
+    "正誤設問2(2)",
+    "正誤設問2(3)",
+    "正誤設問3(あ)",
+    "正誤設問3(い)",
+    "正誤設問3(う)",
+    "正誤設問3(え)",
+    "正誤設問4-1",
+    "正誤設問4-2",
+    "正誤設問4-3",
+    "正誤設問4-4",
+    "正誤設問5",
+    "言語化（任意）",
+    "採点ステータス",
+    "UA"
+   ],
+   "questions": [
+    {
+     "id": "1-i",
+     "answer": "A",
+     "ask": "A price change would typically be ( i ) a serving of humble pie.",
+     "choices": [
+      "accompanied by",
+      "disgraced by",
+      "known for",
+      "welcomed with"
+     ],
+     "why": {
+      "B": "humble pie のマイナスの語感に引かれている。disgrace されるのは人や組織で、「価格の変更」という出来事ではない。",
+      "C": "be known for は一般的な評判を述べる表現。ここは would typically で、毎回の値上げに伴うことを言っている。",
+      "D": "humble を「謙虚な」と誤解している。humble pie は屈辱であって美徳ではない。"
+     }
+    },
+    {
+     "id": "1-ii",
+     "answer": "B",
+     "ask": "( ii ) to acknowledge it was being less contrite than some might expect, it published a separate newspaper ad ...",
+     "choices": [
+      "As expected",
+      "As if",
+      "If ever",
+      "If not"
+     ],
+     "why": {
+      "A": "As expected は副詞句として完結しており、後ろに to不定詞を従えられない。",
+      "C": "if ever は節や副詞と組んで使う。単独で to不定詞は取れない。",
+      "D": "if not も節か形容詞句を取る。to不定詞は取れない。"
+     }
+    },
+    {
+     "id": "1-iii",
+     "answer": "C",
+     "ask": "... put up signs to show its ( iii ) raising the price of everything on its menu by 7 cents.",
+     "choices": [
+      "compensation for",
+      "inaccuracy in",
+      "remorse for",
+      "surprise at"
+     ],
+     "why": {
+      "A": "貼り紙に書かれていたのは謝罪の言葉だけ。値引きや返金などの補償は出てこない。",
+      "B": "価格表示の誤りを詫びた話は本文にない。詫びているのは値上げそのものについて。",
+      "D": "驚いたのは消費者（第7段落）であって、店ではない。自分で決めた値上げに自分で驚くことはない。"
+     }
+    },
+    {
+     "id": "2-1",
+     "answer": "C",
+     "ask": "Conversations ... are (1)littered with habitual apologies for trivial inconveniences.",
+     "choices": [
+      "burdened",
+      "concerned",
+      "scattered",
+      "trashed"
+     ],
+     "why": {
+      "A": "マイナスに振れすぎ。直前に lubricant（潤滑油）とあり、この段落は謝罪を肯定的に扱っている。",
+      "B": "be concerned with では「関係している」どまりで、あちこちに散らばっているという具体像が消える。",
+      "D": "litter＝ごみ、の連想。trash は破壊の意味が入り、第1文の lubricant と正面から矛盾する。"
+     }
+    },
+    {
+     "id": "2-2",
+     "answer": "C",
+     "ask": "... it was being less (2)contrite than some might expect ...",
+     "choices": [
+      "courteous",
+      "forceful",
+      "regretful",
+      "sincere"
+     ],
+     "why": {
+      "A": "courteous は他人への振る舞い方。contrite は自分の行いを悔いているかという内面。",
+      "B": "本文は反省の度合いを問題にしている。強引さの度合いではない。",
+      "D": "最も多い誤答。sincere は「本心からかどうか」で、悔いているかどうかは言わない。第2段落の contrition と対応させる。"
+     }
+    },
+    {
+     "id": "2-3",
+     "answer": "C",
+     "ask": "Instead of an apology, one (3)go-to strategy when raising prices is to ask for customers' \"understanding.\"",
+     "choices": [
+      "aggressive",
+      "innovative",
+      "reliable",
+      "special"
+     ],
+     "why": {
+      "A": "この戦略の中身は顧客に理解をお願いすることで、むしろ低姿勢。鳥貴族の例と合わない。",
+      "B": "段落テーマ（謝罪に代わる方法）に引かれた誤答。go-to は使い慣れた定番を指し、新しさは含意しない。",
+      "D": "go-to の語感は「特別なとき用」ではなく「いつもの」。one strategy の one とも合わない。"
+     }
+    },
+    {
+     "id": "3-あ",
+     "answer": "C",
+     "ask": "( あ ), even for small issues such as failing to answer the phone quickly.",
+     "choices": [
+      "Apologies are an expected part of basic manners in Japan",
+      "Apologies are no longer considered admirable social etiquette in Japan",
+      "Businesses routinely apologize to customers",
+      "Companies are now trying their best to lower their prices",
+      "Companies are still making efforts to be sensitive",
+      "It's even considered good manners to apologize for problems that aren't your fault"
+     ],
+     "why": {
+      "A": "(い)の答え。末尾が in Japan で , where の先行詞になる形。そちらの縛りのほうが強い。",
+      "B": "文章全体のテーマに合うので引かれるが、直後の鉄道の謝罪放送の例と矛盾する。",
+      "D": "値下げの話は本文に一度も出てこない。使わない選択肢。",
+      "E": "(え)の答え。still は、謝罪が減ったと述べたあとでないと働かない。",
+      "F": "(う)の答え。even が直後の even for small issues と重なり、「自分の落ち度でない」という限定も電話の例と合わない。"
+     }
+    },
+    {
+     "id": "3-い",
+     "answer": "A",
+     "ask": "( い ), where work colleagues might see you as inconsiderate if you don't apologize for taking a vacation.",
+     "choices": [
+      "Apologies are an expected part of basic manners in Japan",
+      "Apologies are no longer considered admirable social etiquette in Japan",
+      "Businesses routinely apologize to customers",
+      "Companies are now trying their best to lower their prices",
+      "Companies are still making efforts to be sensitive",
+      "It's even considered good manners to apologize for problems that aren't your fault"
+     ],
+     "why": {
+      "B": "形は合う（末尾が in Japan）が、no longer が致命的。謝らない人が悪く思われる直後の内容と矛盾する。",
+      "C": "末尾が customers（人）で、, where の先行詞になれない。",
+      "D": "末尾が prices。場所ではないので文法で消える。",
+      "E": "末尾が sensitive（形容詞）。where の先行詞がない。",
+      "F": "末尾が fault。場所ではない。休暇を取ったのは自分の行動なので内容も合わない。"
+     }
+    },
+    {
+     "id": "3-う",
+     "answer": "F",
+     "ask": "( う ). In the early stages of the Covid-19 pandemic, the head of the national soccer association said he was \"deeply sorry ...\" by catching the virus.",
+     "choices": [
+      "Apologies are an expected part of basic manners in Japan",
+      "Apologies are no longer considered admirable social etiquette in Japan",
+      "Businesses routinely apologize to customers",
+      "Companies are now trying their best to lower their prices",
+      "Companies are still making efforts to be sensitive",
+      "It's even considered good manners to apologize for problems that aren't your fault"
+     ],
+     "why": {
+      "A": "内容は近いが(い)で確定済み。各選択肢は一度しか使えない。",
+      "B": "直後は実際に深く謝った人の話。「もはや作法とされない」の例にはならない。",
+      "C": "サッカー協会の会長は企業ではなく、謝った相手も顧客ではない。",
+      "D": "値下げの話は本文にない。使わない選択肢。",
+      "E": "主語が Companies。直後の例の主語はサッカー協会の会長という個人。"
+     }
+    },
+    {
+     "id": "3-え",
+     "answer": "E",
+     "ask": "( え ). Instead of an apology, one go-to strategy when raising prices is to ask for customers' \"understanding.\"",
+     "choices": [
+      "Apologies are an expected part of basic manners in Japan",
+      "Apologies are no longer considered admirable social etiquette in Japan",
+      "Businesses routinely apologize to customers",
+      "Companies are now trying their best to lower their prices",
+      "Companies are still making efforts to be sensitive",
+      "It's even considered good manners to apologize for problems that aren't your fault"
+     ],
+     "why": {
+      "A": "(い)で確定済み。直後の Instead of an apology とも衝突する。",
+      "B": "最も紛らわしい誤答。謝罪が消えたことしか言っておらず、「代わりに配慮している」という肯定面が入らない。",
+      "C": "直後が「謝罪の代わりに」なので、「日常的に謝罪する」が直前に来るのは矛盾。",
+      "D": "鳥貴族は値上げをしている。値下げではない。",
+      "F": "(う)で確定済み。値上げは企業自身の決定で、自分の落ち度ではないとは言えない。"
+     }
+    },
+    {
+     "id": "4-1",
+     "answer": "C",
+     "ask": "What did a well-known Japanese popsicle maker do when it increased its sales price a few years ago?",
+     "choices": [
+      "Executives and workers apologized in succession to TV viewers.",
+      "Executives and workers bowed deeply to popsicle vendors.",
+      "Executives and workers expressed their great regret on TV.",
+      "Executives and workers somberly confessed their mismanagement."
+     ],
+     "why": {
+      "A": "in succession（次々と）が本文にない。dozens of ... bowed は大勢が同時に頭を下げた情景。",
+      "B": "本文の語（bowed deeply）をそのまま使いつつ、頭を下げた相手を販売業者にすり替えている。",
+      "D": "somber は本文の語だが、経営の失敗を告白したとは書かれていない。値上げの理由は原材料費。"
+     }
+    },
+    {
+     "id": "4-2",
+     "answer": "D",
+     "ask": "How did many people respond when they learned about Umaibo's price hike?",
+     "choices": [
+      "They were delighted to know that the price had not been raised for 42 years.",
+      "They were disappointed about the price hike as it was an amazingly popular snack.",
+      "They were overwhelmed by the news that its price was raised by 70%.",
+      "They were surprised to know the price had not changed since it went on sale."
+     ],
+     "why": {
+      "A": "対象は合っているが感情が違う。本文は amazing（驚き）で、delighted（喜び）ではない。",
+      "B": "amazing の掛かる先を「人気」に変えている。本文では「値上げされてこなかったこと」に掛かる。",
+      "C": "70%は回答者の割合であって、値上げ幅ではない。実際の値上げは2円。"
+     }
+    },
+    {
+     "id": "4-3",
+     "answer": "A",
+     "ask": "Which of the following best paraphrases one respondent's opinion?",
+     "choices": [
+      "Apologies make customers feel like continuing to support companies that offer them.",
+      "Better customer service or better products are just as important as apologies.",
+      "Businesses in Japan are raising prices much more frequently than in the past.",
+      "Companies offer better customer service or better products when they apologize."
+     ],
+     "why": {
+      "B": "最も多い誤答。第8段落の主婦の発言だが、rather than（〜よりむしろ）を just as important as（同じくらい重要）に変えている。",
+      "C": "第9段落の「他の国はもっと値上げしている」を「今の日本 対 昔の日本」にすり替えている。",
+      "D": "第8段落の語を混ぜて因果を捏造している。謝るときにサービスも良くする、という記述はない。"
+     }
+    },
+    {
+     "id": "4-4",
+     "answer": "A",
+     "ask": "The governor of the Bank of Japan was criticized recently because he said",
+     "choices": [
+      "consumers had started to become more open to price increases.",
+      "he intended to urge consumers to accept price increases.",
+      "mild inflation was what he had long sought.",
+      "price increases had confused consumers."
+     ],
+     "why": {
+      "B": "本文に It was not my intention to say that とあり、総裁自身が意図を明確に否定している。",
+      "C": "事実としては正しいが、総裁の立場を説明する挿入句であって、批判された発言ではない。",
+      "D": "I apologize for the confusion の混乱は、総裁自身の発言が招いたもの。設問は批判を招いた発言を聞いている。"
+     }
+    },
+    {
+     "id": "5",
+     "type": "text",
+     "answer": "so that we can continue to ensure the survival of the snack industry",
+     "accept": [
+      "We need to make a profit so that we can continue to ensure the survival of the snack industry"
+     ],
+     "ask": "空所【A】を埋めるために、〔 can / continue / ensure / industry / of / snack / so / survival / that / the / the / we 〕を並べ替えよ。足りない語が一語あるので補うこと。（We need to make a profit 【 A 】.）",
+     "choices": [],
+     "why": {
+      "": "足りない語は to。continue to ensure の to が配られていない。so that S can V（〜できるように）の形を見抜けるかが分かれ目。"
      }
     }
    ]

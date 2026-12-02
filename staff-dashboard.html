@@ -375,6 +375,31 @@ function renderStats(){
     }
     const ans = [].concat(p.answer || []);
     const isAns = L => ans.indexOf(L) >= 0;
+
+    if(p.type === 'text'){
+      /* 記述（整序・短答）。選択肢がないので、実際に書かれた答案を多い順に並べる */
+      const tot = s.n || 1;
+      const norm = x => String(x==null?'':x).toLowerCase()
+                        .replace(/[\u2018\u2019\u201c\u201d]/g,"'")
+                        .replace(/[.,!?;:"'()\[\]]/g,' ').replace(/\s+/g,' ').trim();
+      const right = new Set([].concat(p.answer||[], q.accept||[]).map(norm));
+      const rows = Object.keys(p.dist||{})
+        .map(k=>({ txt:k, c:p.dist[k], ok:right.has(norm(k)) }))
+        .sort((a,b)=> b.c - a.c || (a.ok===b.ok ? 0 : (a.ok?-1:1)));
+      h.push(`<div class="card">
+        <h3>設問${esc(p.id)}　正答率 ${pct(p.rate)}%　（記述）</h3>
+        ${q.ask ? `<p class="ask">${esc(q.ask)}</p>` : ''}
+        <p class="ask"><b>正解</b>　${esc([].concat(p.answer||[])[0]||'')}</p>
+        <div class="meter">` +
+        (rows.length ? rows.map(r=>`<div class="meter-r">
+            <div class="ml"><em>${r.ok?'○':'×'}</em>${r.ok?'<span class="ok">正解</span> ':''}${esc(r.txt.slice(0,80))}</div>
+            <div class="mb"><div class="mf ${r.ok?'':'low'}" style="width:${pct(r.c/tot)}%"></div></div>
+            <div class="mv">${r.c}人 ${pct(r.c/tot)}%</div></div>`).join('')
+         : '<p class="whyline">まだ提出がありません。</p>') +
+        `</div></div>`);
+      return;
+    }
+
     const labels = DATA.exam.kind === 'choice'
       ? ['A','B','C','D','E','F','G','H'] : ['1','2','3','4','5','6','7','8'];
     const tot = s.n || 1;
