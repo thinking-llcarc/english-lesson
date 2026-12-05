@@ -513,6 +513,38 @@ tbody tr:nth-child(even){background:var(--surface2);}
   .flow-row .bd{color:var(--ink) !important;}
 }
 
+/* 長い文を入れる条件セルは折り返す（既定の cond は nowrap のため） */
+.mtx td.cond.wrap{white-space:normal !important;line-height:1.75;}
+
+/* ===== 手順カード ===== */
+.proc{display:grid;grid-template-columns:52px 1fr;gap:0 14px;background:var(--surface);
+  border:1px solid var(--line);border-radius:13px;padding:15px 17px 14px;margin:13px 0 0;}
+.proc .pn{grid-row:1 / span 3;font-family:"Zilla Slab",serif;font-weight:700;font-size:15px;
+  color:#f2eee2;background:var(--navy);border-radius:10px;height:40px;
+  display:flex;align-items:center;justify-content:center;}
+.proc .ph{font-family:"Noto Serif JP",serif;font-weight:700;font-size:15px;color:var(--navy-ink);
+  line-height:1.6;margin:0 0 7px;align-self:center;}
+.proc .pb{font-size:13.6px;line-height:1.95;color:var(--ink);margin:0;}
+.proc .pb b{color:var(--navy-ink);}
+.proc .pb u{text-decoration:none;border-bottom:2px solid #e3d6b4;padding-bottom:1px;}
+.proc .pb em{font-style:normal;color:var(--teal-d);font-weight:600;}
+.proc .px{margin:10px 0 0;padding:10px 12px;background:var(--surface2);border-radius:9px;
+  font-size:12.9px;line-height:1.9;color:var(--ink);}
+.proc .px .xl{display:block;font-family:"Zilla Slab",serif;font-size:11px;font-weight:700;
+  letter-spacing:.08em;color:var(--gold-d);margin-bottom:4px;}
+.proc .px b{color:var(--navy-ink);}
+.proc .px u{text-decoration:none;border-bottom:2px solid #e3d6b4;}
+@media (max-width:560px){
+  .proc{grid-template-columns:1fr;gap:0;}
+  .proc .pn{grid-row:auto;width:46px;margin-bottom:9px;}
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .proc{background:var(--surface) !important;border-color:var(--line2) !important;}
+  :root:not([data-theme="light"]) .proc .pn{background:#2d4a73 !important;color:#eaf1fa !important;}
+  :root:not([data-theme="light"]) .proc .px{background:var(--surface2) !important;}
+  :root:not([data-theme="light"]) .proc .pb,:root:not([data-theme="light"]) .proc .px{color:var(--ink) !important;}
+}
+
 /* 設問IDが「1-iii」「3-あ」のように長いので、丸ではなく角丸の札にする */
 .q-no{font-family:"Zilla Slab",serif !important;font-size:13.5px !important;
   width:auto !important;min-width:46px;height:34px !important;padding:0 10px;border-radius:9px !important;
@@ -595,13 +627,14 @@ table.pmap td.blk{font-family:"Noto Serif JP",serif;font-weight:700;text-align:c
   <div class="nav-in">
     <button class="tab on" data-p="0"><span class="dot"></span><small>STRATEGY</small>この英文の攻略</button>
     <button class="tab" data-p="1"><span class="dot"></span><small>MAP</small>16段落の流れ</button>
-    <button class="tab" data-p="2"><span class="dot"></span><small>CORE</small>文挿入の確定順序</button>
-    <button class="tab" data-p="3"><span class="dot"></span><small>設問1・2</small>空所と語義</button>
-    <button class="tab" data-p="4"><span class="dot"></span><small>設問3</small>文挿入</button>
-    <button class="tab" data-p="5"><span class="dot"></span><small>設問4</small>内容一致</button>
-    <button class="tab" data-p="6"><span class="dot"></span><small>設問5</small>語句整序</button>
-    <button class="tab" data-p="7"><span class="dot"></span><small>READING</small>要旨＋咀嚼訳</button>
-    <button class="tab" data-p="8"><span class="dot"></span><small>REVIEW</small>総まとめ</button>
+    <button class="tab" data-p="2"><span class="dot"></span><small>METHOD</small>知らない語の処理</button>
+    <button class="tab" data-p="3"><span class="dot"></span><small>CORE</small>文挿入の確定順序</button>
+    <button class="tab" data-p="4"><span class="dot"></span><small>設問1・2</small>空所と語義</button>
+    <button class="tab" data-p="5"><span class="dot"></span><small>設問3</small>文挿入</button>
+    <button class="tab" data-p="6"><span class="dot"></span><small>設問4</small>内容一致</button>
+    <button class="tab" data-p="7"><span class="dot"></span><small>設問5</small>語句整序</button>
+    <button class="tab" data-p="8"><span class="dot"></span><small>READING</small>要旨＋咀嚼訳</button>
+    <button class="tab" data-p="9"><span class="dot"></span><small>REVIEW</small>総まとめ</button>
   </div>
 </nav>
 <div class="wrap">
@@ -639,8 +672,10 @@ table.pmap td.blk{font-family:"Noto Serif JP",serif;font-weight:700;text-align:c
   <div class="box gold" style="margin-top:11px;"><span class="lab">3. 街の声は3人、立場が全部違う</span>
   第8段落の主婦、第9段落の美容室経営者、第10段落の会計士。<b>この3人を混ぜると設問4-3で落ちます</b>。<u>主婦＝謝罪より中身を／経営者＝海外はもっと上げている／会計士＝謝罪は愛着を生む</u>。<em>読みながら、人物の横に一言メモを置いてください</em>。</div>
 
-  <div class="pnav"><span class="sp"></span><button class="btnp" data-go="1">16段落の流れ →</button></div>
-</section><section class="panel" id="p1">
+
+  <div class="pnav"><span></span><span class="sp"></span><button class="btnp" data-go="1">16段落の流れ →</button></div>
+</section>
+<section class="panel" id="p1">
   <h2 class="sec">16段落の流れ</h2>
   <div class="box navy"><span class="lab">読む前に</span>この記事は<b>「昔はこうだった→今はこう変わった→なぜか→ただし完全には変わっていない」</b>という順に進みます。<u>段落が16もありますが、役割は4種類しかありません</u>。<em>対比の例・習慣の説明・街の声・変化の理由。どれに当たるかを見ながら読むと、量に飲まれません</em>。</div>
   <table class="mtx" style="margin-top:13px;">
@@ -670,8 +705,97 @@ table.pmap td.blk{font-family:"Noto Serif JP",serif;font-weight:700;text-align:c
   <div class="box verm" style="margin-top:11px;"><span class="lab">今（第2・5・6段落）</span><b>値上げ＝生き残るための判断</b>。<u>「生き残るために上げる」「謝罪広告に金を使っている場合ではない」</u>。<em>謝るどころか、謝らない理由を公表するようになった</em>。</div>
   <div class="box teal" style="margin-top:11px;"><span class="lab">ただし（第15・16段落）</span><b>配慮が消えたわけではない</b>。<u>謝罪の代わりに「ご理解ください」と事情を説明する。そして今も貼り紙で謝る蕎麦屋もある</u>。<em>ここを落とすと、設問3-(え)を(b)にしてしまう</em>。</div>
 
-  <div class="pnav"><button class="btns" data-go="0">← 攻略</button><span class="sp"></span><button class="btnp" data-go="2">文挿入の確定順序 →</button></div>
-</section><section class="panel" id="p2">
+
+  <div class="pnav"><button class="btns" data-go="0">← 攻略</button><span class="sp"></span><button class="btnp" data-go="2">知らない語の処理 →</button></div>
+</section>
+<section class="panel" id="p2">
+  <div class="hero">
+    <div class="eyebrow">Method</div>
+    <h1>「単語が難しいから<br>できなかった」は、<br>原因の説明になっていない。</h1>
+    <p><b>入試の語彙問題は、その単語を知っている人が答える問題ではありません</b>。<u>知らない状態から絞る手順を持っている人が答える問題です</u>。<em>設問2の3問は、どれも単語帳の訳語をそのまま当てると外れるように作られています。littered を「ごみ」、go-to を「新しい」と訳した人が落ちるように設計されている</em>。だから、知識の量ではなく処理の順番が点差になります。</p>
+    <div class="thesis"><b>この大問が証明していること：</b><u>設問2の3問は、3問とも違うルートで解けます</u>。(1)は<b>直前の文の評価</b>から、(2)は<b>同じ文章の中の別の箇所</b>から、(3)は<b>直後の具体例</b>から。<em>どれも単語の意味を思い出す作業ではありません。情報を取りに行く作業です</em>。</div>
+  </div>
+
+  <h2 class="sec">知らない語が出たときの6手順</h2>
+  <div class="box navy"><span class="lab">大原則</span><b>訳そうとするのを、いちばん最後にする</b>。<u>先に訳そうとすると、思い出せなかった時点で手が止まります</u>。<em>訳語を思い出す作業ではなく、周りから条件を集めて候補を削る作業に切り替えてください</em>。</div>
+
+  <div class="proc">
+    <div class="pn">1</div>
+    <div class="ph">形を見る ― 文の中でどの働きをしているか</div>
+    <p class="pb"><b>品詞と、どの語とつながっているか</b>だけを先に決めます。<u>be＋過去分詞＋with なのか、名詞の前の形容詞なのか、動詞の目的語なのか</u>。<em>形が決まると、その形で使えない選択肢が自動的に落ちます</em>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span>(1) are <b>littered</b> with 〜 → <u>be＋過去分詞＋with</u> の型。「〜で満たされている」系の意味だと、訳せなくても分かる。(3) <b>go-to</b> strategy → <u>名詞の前に置かれた形容詞</u>。</div>
+  </div>
+
+  <div class="proc">
+    <div class="pn">2</div>
+    <div class="ph">符号を決める ― プラスかマイナスか</div>
+    <p class="pb"><b>中身より先に、向きだけを決めます</b>。<u>手がかりは、周りの評価語、否定語、逆接、比較</u>。<em>符号が決まるだけで、4択の半分が落ちることがよくあります</em>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span>(1)の直前の文は <b>Apologies have long been an important lubricant</b>（謝罪は重要な潤滑油だった）。<u>プラスの文脈</u>。だから trashed（台無しにされた）も burdened（重荷を負わされた）も入らない。<em>littered の意味を知らなくても、この1文で2つ消える</em>。</div>
+  </div>
+
+  <div class="proc">
+    <div class="pn">3</div>
+    <div class="ph">同じ文章の中を探す ― 出題者は語を使い回す</div>
+    <p class="pb"><b>長文中の語彙問題は、答えが本文のどこかに落ちていることが多い</b>。<u>同じ語の別の形（名詞形・形容詞形）、言い換え、対になる語を探します</u>。<em>初見に見えて、実は前の段落で会っている語がある</em>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span>(2) <b>contrite</b> は第6段落だが、第2段落に <b>no displays of contrition</b>（悔恨を示さない）が既に出ている。<u>contrition の形容詞形が contrite</u>。<em>前から読んで蓄積できていれば、これは初見の語ではない</em>。この文章は apology / contrition / contrite / remorse / sorry と、謝罪の語を5通りに言い換えている。</div>
+  </div>
+
+  <div class="proc">
+    <div class="pn">4</div>
+    <div class="ph">直後の具体例・引用・記号を使う</div>
+    <p class="pb"><b>such as、for example、コロン、ダッシュ、引用符の後ろは、直前の内容の言い換えか具体化</b>。<u>抽象的な語の中身が、すぐ後ろに書いてあることが多い</u>。<em>選択肢を比べる前に、下線部の後ろ2文を読む</em>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span>(3) <b>go-to</b> strategy の中身は、同じ文の後半に書いてある。<u>顧客に「ご理解」を求めること</u>。続く鳥貴族の例も、事情を説明して理解を求めるという平凡なやり方。<em>だから innovative（革新的）は入らない。「よくある手」という読みにしかならない</em>。</div>
+  </div>
+
+  <div class="proc">
+    <div class="pn">5</div>
+    <div class="ph">選択肢を文に戻して、壊れるものを捨てる</div>
+    <p class="pb"><b>訳が近いかどうかでは選びません</b>。<u>その文に入れて成立するかどうかで選びます</u>。<em>見るのは、主語との相性と、前置詞との相性</em>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span>(1) burdened は、重荷を負う人や組織が主語のときに使う語。<u>ここの主語は Conversations（会話）</u>。(3) <b>one</b> go-to strategy の one は「複数あるうちの一つ」。<em>special（特別な）なら the strategy と書くのが自然で、one と噛み合わない。冠詞が選択肢を落としてくれる</em>。</div>
+  </div>
+
+  <div class="proc">
+    <div class="pn">6</div>
+    <div class="ph">最後に、語の作りで割る</div>
+    <p class="pb"><b>ここまでで残った2つを決めるときだけ、語の形に戻ります</b>。<u>接頭辞、語根、すでに知っている派生語に分解する</u>。<em>最初にこれをやってはいけません。当たれば速いが、外れたときに戻れなくなる</em>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span><b>go-to</b> ← a go-to person（困ったときに頼る人）から。<u><b>inconsiderate</b> ← in＋considerate（思いやりのある）</u>。<em><b>remorse</b> は「後から自分を噛む」が語源。噛むという語根が bite と同系</em>。</div>
+  </div>
+
+  <h2 class="sec" style="margin-top:28px;">3問が、それぞれ別のルートで解ける</h2>
+  <table class="mtx">
+    <thead><tr><th style="width:21%">設問</th><th style="width:25%">効く手順</th><th>決まる瞬間</th></tr></thead>
+    <tbody>
+      <tr><td class="cond">2-(1) littered</td><td><b>手順1 → 2 → 5</b></td><td><u>直前の文の lubricant がプラスだと気づいた瞬間</u>に、trashed と burdened が落ちる。<em>残った2つは、主語が「会話」であることで決まる</em>。</td></tr>
+      <tr><td class="cond">2-(2) contrite</td><td><b>手順3 → 2</b></td><td><u>第2段落の contrition を思い出した瞬間</u>に終わる。<em>思い出せなくても、less 〜 than some might expect（予想ほど〜でない）と直後の「謝罪広告に金を使う場合ではない」から、反省の薄さの話だと取れる</em>。</td></tr>
+      <tr><td class="cond">2-(3) go-to</td><td><b>手順4 → 5</b></td><td><u>直後の実例が平凡だと気づいた瞬間</u>に innovative が落ちる。<em>そして one という冠詞が special を落とす</em>。</td></tr>
+      <tr><td class="cond">1-(i) humble pie</td><td><b>手順1 → 4</b></td><td>成句を知らなくても、<u>主語が「価格の変更」という出来事</u>で、<em>段落全体が「小さなことでも謝る」の実例を並べている</em>と分かれば、「〜を伴う」に行ける。</td></tr>
+    </tbody>
+  </table>
+
+  <h2 class="sec" style="margin-top:28px;">選択肢が4つとも知らない語だったとき</h2>
+  <div class="box teal"><span class="lab">やること</span><b>正解を選ぶのをやめて、確実に違うものを消す作業に切り替える</b>。<u>手順2（符号）だけで、半分落ちることが多い</u>。<em>選択肢の語の符号は、知らない語でも接頭辞や語感から判定できることがあります。dis-、mis-、in-、un- が付いていればマイナス寄り</em>。</div>
+  <div class="box gold" style="margin-top:11px;"><span class="lab">やってはいけないこと</span><b>4つとも訳そうとして時間を使うこと</b>。<u>語彙問題1問にかけられる時間は、長文全体の配分から逆算して1分前後</u>。<em>2つに絞れた時点で、絞れた理由が言えるなら、それで選んで次に進むのが正解です。全部分かってから選ぼうとすると、後半の設問を落とします</em>。</div>
+
+  <h2 class="sec" style="margin-top:28px;">間違えたときの自己診断</h2>
+  <div class="box verm"><span class="lab">「単語を知らなかった」で終わらせない</span><b>どの手順で止まったのかを特定してください</b>。<u>原因が分からないままだと、次も同じところで止まります</u>。</div>
+  <table class="mtx" style="margin-top:13px;">
+    <thead><tr><th style="width:34%">間違え方</th><th style="width:15%">手順</th><th>やるべきこと</th></tr></thead>
+    <tbody>
+      <tr><td class="cond wrap">下線部がどの語とつながっているか取れていなかった</td><td><b>手順1</b></td><td><u>語彙の問題ではなく、文構造の問題</u>。<em>be＋過去分詞＋with のような型を取る練習に戻る</em></td></tr>
+      <tr><td class="cond wrap">意味の向き（プラス／マイナス）を逆に取った</td><td><b>手順2</b></td><td><u>周りの評価語を読んでいない</u>。<em>下線部の前後1文を必ず読む習慣をつける</em></td></tr>
+      <tr><td class="cond wrap">本文の別の箇所にある言い換えを見落とした</td><td><b>手順3</b></td><td><u>前から読んで蓄積できていない</u>。<em>段落ごとにキーワードを1つメモしながら読む</em></td></tr>
+      <tr><td class="cond wrap">具体例を読まずに選択肢を比べ始めた</td><td><b>手順4</b></td><td><u>解く順番の問題</u>。<em>選択肢を見る前に、下線部の後ろ2文を読む</em></td></tr>
+      <tr><td class="cond wrap">訳語がいちばん近いものを選んだ</td><td><b>手順5</b></td><td><u>文に戻していない</u>。<em>選んだ語を実際に文に入れて、主語と前置詞の相性を確かめる</em></td></tr>
+    </tbody>
+  </table>
+  <div class="box navy" style="margin-top:13px;"><span class="lab">結論</span><b>「語彙力が足りない」は、原因ではなく結果です</b>。<u>上の5つのどれかで止まっている</u>。<em>止まった場所が分かれば、次に何を練習すればいいかも決まります。単語帳を1冊増やすのは、たいてい答えになりません</em>。</div>
+
+  <h2 class="sec" style="margin-top:28px;">この手順が効く範囲</h2>
+  <div class="box gold"><span class="lab">同じ手順で解けるもの</span><b>下線部の同意語選択だけの話ではありません</b>。<u>空所補充（設問1）、内容一致の言い換え判定（設問4）、知らない語を含む選択肢の切り捨て</u>。<em>全部、形を見て、符号を決めて、本文に戻って、文に入れて試す。同じ5手順です</em>。<br><b>そして語句整序（設問5）も同じ構えです</b>。<u>語群を眺めて思い出そうとするのではなく、直前の文から「ここは目的を言う部分だ」と決めてから語を組む</u>。<em>情報を取りに行ってから手を動かす、という順番は変わりません</em>。</div>
+
+  <div class="pnav"><button class="btns" data-go="1">← 16段落の流れ</button><span class="sp"></span><button class="btnp" data-go="3">文挿入の確定順序 →</button></div>
+</section>
+<section class="panel" id="p3">
   <h2 class="sec">設問3は「埋める順番」で決まる</h2>
   <div class="box navy"><span class="lab">この設問の仕組み</span>6つの選択肢から4つを選び、<b>各選択肢は一度しか使えない</b>。<u>ということは、確実に決まる空所から埋めて、残りを絞るのが最も速く、最も安全です</u>。<em>内容の印象だけで上から順に埋めると、(あ)と(う)でどちらにも入りそうな選択肢に出会って止まります</em>。</div>
 
@@ -694,8 +818,10 @@ table.pmap td.blk{font-family:"Noto Serif JP",serif;font-weight:700;text-align:c
   <h2 class="sec" style="margin-top:26px;">段落冒頭文の役割を体で覚える</h2>
   <div class="box gold"><span class="lab">型</span><b>段落の1文目＝そのあとに来る具体例の見出し</b>。<u>（あ）なら「電話」「電車」「値上げ」の3つの例の見出し、（う）ならサッカー協会長の例の見出し</u>。<em>だから解く手順は、例を読む→一言でまとめる→その言葉に近い選択肢を選ぶ、の3段階。選択肢を先に読むと、どれももっともらしく見えてしまいます</em>。</div>
 
-  <div class="pnav"><button class="btns" data-go="1">← 16段落の流れ</button><span class="sp"></span><button class="btnp" data-go="3">設問1・2 →</button></div>
-</section><section class="panel" id="p3">
+
+  <div class="pnav"><button class="btns" data-go="2">← 知らない語の処理</button><span class="sp"></span><button class="btnp" data-go="4">設問1・2 →</button></div>
+</section>
+<section class="panel" id="p4">
   <h2 class="sec">設問1　空所補充（i）〜（iii）</h2>
   <div class="box navy"><span class="lab">共通の作法</span><b>意味より先に、空所の直後の形を見ます</b>。<u>(ii)は直後が to不定詞というだけで、節を要求する選択肢が2つ消えます</u>。<em>(iii)は次の文の引用が答えそのもの。(i)だけは成句の知識が要りますが、段落の論旨からも届きます</em>。</div>
   <div class="qidx" id="qidxAB"></div>
@@ -706,20 +832,26 @@ table.pmap td.blk{font-family:"Noto Serif JP",serif;font-weight:700;text-align:c
   <div class="qidx" id="qidxCD"></div>
   <div id="qWrapCD"></div>
 
-  <div class="pnav"><button class="btns" data-go="2">← 文挿入の確定順序</button><span class="sp"></span><button class="btnp" data-go="4">設問3 →</button></div>
-</section><section class="panel" id="p4">
+
+  <div class="pnav"><button class="btns" data-go="3">← 文挿入の確定順序</button><span class="sp"></span><button class="btnp" data-go="5">設問3 →</button></div>
+</section>
+<section class="panel" id="p5">
   <h2 class="sec">設問3　文挿入（あ）〜（え）</h2>
   <div class="box gold"><span class="lab">解く順番</span><b>（い）→（え）→（う）→（あ）</b>の順に確定させてください。<u>形の縛りが強いものから埋めると、最後は消去法で決まります</u>。<em>以下は設問の並び順に置いていますが、解くときは上の順序で</em>。</div>
   <div class="qidx" id="qidxEF"></div>
   <div id="qWrapEF"></div>
-  <div class="pnav"><button class="btns" data-go="3">← 設問1・2</button><span class="sp"></span><button class="btnp" data-go="5">設問4 →</button></div>
-</section><section class="panel" id="p5">
+
+  <div class="pnav"><button class="btns" data-go="4">← 設問1・2</button><span class="sp"></span><button class="btnp" data-go="6">設問4 →</button></div>
+</section>
+<section class="panel" id="p6">
   <h2 class="sec">設問4　内容一致（1）〜（4）</h2>
   <div class="box verm"><span class="lab">この4問に共通する罠</span><b>本文の語がたくさん入っている選択肢ほど危ない</b>。<u>4-1の(b)は bowed deeply、(d)は somberly、4-3の(b)は better customer service。すべて本文の語です</u>。<em>そして全部誤り。語の一致ではなく、誰が・何を・誰に、の要素で照合してください</em>。</div>
   <div class="qidx" id="qidxGH"></div>
   <div id="qWrapGH"></div>
-  <div class="pnav"><button class="btns" data-go="4">← 設問3</button><span class="sp"></span><button class="btnp" data-go="6">設問5 →</button></div>
-</section><section class="panel" id="p6">
+
+  <div class="pnav"><button class="btns" data-go="5">← 設問3</button><span class="sp"></span><button class="btnp" data-go="7">設問5 →</button></div>
+</section>
+<section class="panel" id="p7">
   <h2 class="sec">設問5　語句整序＋1語補充</h2>
   <div class="box navy"><span class="lab">この1問の重さ</span><b>15問の中で、唯一の記述式です</b>。<u>選択式は当てずっぽうでも25%当たりますが、ここは0か1</u>。<em>そして与えられた語を並べるだけでなく、足りない1語を自分で見つける。差がつくのは完全にここです</em>。</div>
   <div class="qidx" id="qidxIJ"></div>
@@ -729,8 +861,10 @@ table.pmap td.blk{font-family:"Noto Serif JP",serif;font-weight:700;text-align:c
   <div class="box teal"><span class="lab">持ち帰る型</span><b>so that S can V＝SがVできるように（目的）</b>。<u>in order that S may V も同じ。短くするなら in order to do / so as to do</u>。<em>整序で so・that・can の3語が配られていたら、まずこの形を疑ってください</em>。</div>
   <div class="box gold" style="margin-top:11px;"><span class="lab">もう一つ</span><b>continue to do ＝ continue doing（〜し続ける）</b>。<u>両方使えるのが原則ですが、整序ではどちらが配られているかで決まります</u>。<em>ing形がなければ to を補う。この判断が今回の「足りない一語」でした</em>。</div>
 
-  <div class="pnav"><button class="btns" data-go="5">← 設問4</button><span class="sp"></span><button class="btnp" data-go="7">要旨＋咀嚼訳 →</button></div>
-</section><section class="panel" id="p7">
+
+  <div class="pnav"><button class="btns" data-go="6">← 設問4</button><span class="sp"></span><button class="btnp" data-go="8">要旨＋咀嚼訳 →</button></div>
+</section>
+<section class="panel" id="p8">
   <h2 class="sec">段落ごとの要旨と咀嚼訳</h2>
   <div class="pg">
     <div class="pg-h"><span class="pg-n">第1段落</span><span class="pg-t">謝りながら値上げした時代</span><span class="pg-b">設問4-1</span></div>
@@ -843,8 +977,10 @@ table.pmap td.blk{font-family:"Noto Serif JP",serif;font-weight:700;text-align:c
     <div class="chew"><span class="cl">咀嚼訳<i>つまり、こういう話</i></span><p>最後は、<b>まだ謝っている店</b>で締める。<u>東京の蕎麦屋が、全品7セント値上げするにあたって貼り紙を出した</u>。そこに書かれていたのは「<em>お客さまにはたいへん申し訳ございません</em>」。第1段落のアイス会社と同じ、昔ながらの謝罪だ。変化の話をしてきたあとで、まだ残っている例を置いて終わる構成になっている。</p></div>
     <div class="pts"><ul><li><b>設問1-(iii)は貼り紙の文面が答えを教えている</b>｜<u>次の文が We're really sorry（本当に申し訳ない）</u>。<em>つまり空所は「申し訳なさ」を表す名詞＝remorse（自責の念）</em>。</li><li><b>show its ( iii ) raising＝show its remorse for raising</b>｜<u>remorse for doing＝〜したことへの自責の念</u>。<em>前置詞 for とセットで覚える</em>。</li><li><b>文章の閉じ方</b>｜<u>第1段落（謝った）→ 中盤（謝らなくなった）→ 第16段落（それでも謝る店もある）</u>。<em>完全に切り替わったのではなく、両方が併存しているという終わり方</em>。</li></ul></div>
   </div>
-  <div class="pnav"><button class="btns" data-go="6">← 設問5</button><span class="sp"></span><button class="btnp" data-go="8">総まとめ →</button></div>
-</section><section class="panel" id="p8">
+
+  <div class="pnav"><button class="btns" data-go="7">← 設問5</button><span class="sp"></span><button class="btnp" data-go="9">総まとめ →</button></div>
+</section>
+<section class="panel" id="p9">
   <h2 class="sec">15問の正解一覧</h2>
   <table class="mtx">
     <thead><tr><th style="width:22%">設問</th><th style="width:16%">正解</th><th>一言で</th></tr></thead>
@@ -883,7 +1019,8 @@ table.pmap td.blk{font-family:"Noto Serif JP",serif;font-weight:700;text-align:c
   <b>論説文なら「筆者の主張はどこか」を探しますが、この種の記事にその問いは効きません</b>。<u>代わりに「誰が何を言ったか」「この段落はどちら側の例か」を仕分けながら読む</u>。<em>早稲田はこの手の記事を好んで出します。主張を探して迷子になるのではなく、仕分けながら読む構えに切り替えてください</em>。
   </div>
 
-  <div class="pnav"><button class="btns" data-go="7">← 要旨＋咀嚼訳</button><span class="sp"></span><button class="btnp" data-go="0">攻略に戻る ↑</button></div>
+
+  <div class="pnav"><button class="btns" data-go="8">← 要旨＋咀嚼訳</button><span class="sp"></span><button class="btnp" data-go="0">攻略に戻る ↑</button></div>
 </section></div>
 <footer class="foot">
   <div class="brand">THINKING</div>
@@ -907,9 +1044,10 @@ choices:[
  {t:'known for<span class="cjp">〜で知られて</span>'},
  {t:'welcomed with<span class="cjp">〜で歓迎されて</span>'}],
 steps:[
- {t:"主語が「出来事」であることを確認する", d:"主語は <b>A price change</b>（価格の変更という出来事）。<u>人ではない</u>。<em>ここを押さえると、人の感情や評判を表す動詞は候補から外れていく</em>。", cite:"第4段落 第3文"},
- {t:"humble pie の意味を文脈から決める", d:"<b>eat humble pie</b> は「屈辱を忍ぶ・平謝りする」という成句。<u>a serving of（ひと皿分の）が付いて「ひとしきりの平謝り」</u>。<em>成句を知らなくても、この段落がずっと「日本人はよく謝る」という話をしていることから、マイナスの謝罪の意味だと取れる</em>。", cite:"第4段落 第1〜2文"},
- {t:"段落の論旨に合う関係を選ぶ", d:"この段落は<b>「小さなことでも謝る」という日本の習慣</b>を並べている。<u>値上げのときにも謝罪がセットでついてくる、という内容にすれば流れに乗る</u>。<em>「〜を伴う」を表すのは be accompanied by だけ</em>。"}],
+ {t:"【手順1：形】主語が人ではなく「出来事」である", d:"主語は <b>A price change</b>（価格の変更という出来事）。<u>人でも組織でもない</u>。<em>出来事を主語に取れない表現は、この時点で候補から外れる。disgraced（面目を失わされる）や welcomed（歓迎される）は、本来は人に向かう語</em>。<b>humble pie の意味は、まだ使っていない</b>。", cite:"第4段落 第3文"},
+ {t:"【手順4：文脈】段落が何の実例を並べているか", d:"この段落は第1文から<b>「企業は日常的に謝る」</b>、第2文で<b>「電車が1分遅れても謝罪放送」</b>と、謝る例だけを並べている。<u>第3文もその列挙の一部</u>。<em>つまり「値上げにも謝罪がついてくる」という内容になるはずだと、humble pie を訳す前に予測できる</em>。", cite:"第4段落 第1〜2文"},
+ {t:"【手順6：語の作り】humble pie を割る", d:"<b>eat humble pie</b> で「屈辱を忍ぶ・平謝りする」。<u>a serving of（ひと皿分の）が付いて「ひとしきりの平謝り」</u>。<em>成句を知らない場合でも、手順4の予測から「謝罪にあたるもの」と置いて進めばよい</em>。<b>humble を「謙虚な」と訳すと逆方向に行くので、ここは成句として扱う</b>。"},
+ {t:"【手順5：代入】予測した内容を作れる表現を選ぶ", d:"「値上げには平謝りが<b>伴う</b>」を作れるのは <b>be accompanied by</b> だけ。<u>would typically（たいてい〜したものだった）という過去の習慣の形とも噛み合う</u>。<em>第1段落の「昔は謝った」と呼応して、文章全体の対比に乗る</em>。"}],
 ev:{q:"A price change would typically be <b>accompanied by</b> a serving of humble pie.",
  jp:"価格の変更には、通常、<b>ひとしきりの平謝りが伴った</b>。"},
 sol:[
@@ -918,8 +1056,9 @@ sol:[
  {m:"x", n:"(c)", t:'<span class="tag v">評判の話にしている</span>known for<span class="cj">〜で知られて</span>「値上げといえば謝罪、で知られている」と読めなくはない。<u>だが be known for は、ある対象の一般的な評判を述べる表現</u>。<em>ここは would typically（たいてい〜したものだった）と、個々の値上げのたびに起きることを言っている。評判ではなく、毎回の付随物の話</em>。'},
  {m:"x", n:"(d)", t:'<span class="tag v">humble を「謙虚」と取った</span>welcomed with<span class="cj">〜で歓迎されて</span>humble pie を「謙虚な姿勢」と誤解すると、「値上げは謙虚さとともに受け入れられる」と読めてしまう。<u>だが humble pie は屈辱であって美徳ではない</u>。<em>そもそも値上げが welcome（歓迎）されるという話は、この文章のどこにも出てこない</em>。'}],
 co:[
- {c:"verm", l:"〈(d)を選びがちな人〉humble を単語帳の「謙虚な」で止めている人", h:"<b>humble pie は成句で、意味が単語の足し算になっていません</b>。<u>eat humble pie＝屈辱を受け入れる、平謝りする</u>。<em>「謙虚なパイ」ではありません</em>。成句を知らない場合は、段落全体が「謝罪の話」であることから逆算してください。"},
- {c:"nav", l:"出題者が測っているもの", h:"<b>成句を知っているかではなく、知らない語を文脈で処理できるか</b>。<u>この段落は第1文から第2文まで「小さなことでも謝る」の実例が並んでいる</u>。<em>第3文もその列挙の一部だと見抜ければ、humble pie の正確な意味を知らなくても (a) に行けます</em>。"}]
+ {c:"teal", l:"〈humble pie を知らなかった場合の道筋〉", h:"<b>成句を知らなくても、手順1と手順4だけで (a) に届きます</b>。<u>手順1で主語が「出来事」だと確認すると、人に向かう disgraced と welcomed が弱くなる。手順4で段落が「謝る例」の列挙だと分かると、空所は「謝罪を伴う」だと予測できる</u>。<em>予測が立ってから選択肢を見れば、accompanied by しか残りません</em>。<b>先に humble pie を訳そうとした人だけが、ここで止まります</b>。"},
+ {c:"verm", l:"〈(d)を選びがちな人〉humble を単語帳の「謙虚な」で止めている人", h:"<b>humble pie は成句で、意味が単語の足し算になっていません</b>。<u>eat humble pie＝屈辱を受け入れる、平謝りする</u>。<em>「謙虚なパイ」と読むと、「値上げは謙虚な態度とともに迎えられる」という逆方向の文を作ってしまいます</em>。<b>知らない成句に出会ったら、語を足さずに、段落が何の話をしているかから逆算してください</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>成句を知っているかではなく、知らない表現を文脈で処理できるか</b>。<u>humble pie は受験の単語帳にはまず載りません。出題者も知識を期待していない</u>。<em>期待しているのは、第1文と第2文の実例から第3文の内容を予測することです。予測してから選択肢を見る、という順番そのものが測られています</em>。"}]
 },
 
 {
@@ -986,9 +1125,10 @@ choices:[
  {t:'scattered<span class="cjp">散りばめられて</span>', ok:true},
  {t:'trashed<span class="cjp">台無しにされて</span>'}],
 steps:[
- {t:"be littered with の型を取る", d:"<b>be littered with 〜</b>は「〜が一面に散らばっている」。<u>litter は名詞では「散らかったごみ」だが、この受動態の形では「あちこちにある」という分布を表す</u>。<em>Her essay is littered with typos.（誤字だらけだ）のように使う</em>。", cite:"第3段落 第2文"},
- {t:"段落全体の評価を確認する", d:"直前の第1文は <b>Apologies have long been an important lubricant</b>（謝罪は重要な潤滑油だった）。<u>この段落は謝罪を肯定的に説明している</u>。<em>だから「謝罪のせいで会話がだめになっている」という方向の語は入らない</em>。", cite:"第3段落 第1文"},
- {t:"置き換えて意味が変わらない語を選ぶ", d:"<b>scattered＝散りばめられている</b>。<u>「会話のあちこちに謝罪が入っている」という同じ絵が描ける</u>。<em>残り3つは、どれも評価や意味を変えてしまう</em>。"}],
+ {t:"【手順1：形】下線部がどの語とつながっているか", d:"<b>are (1)littered with 〜</b>。<u>be＋過去分詞＋with の型</u>。<em>この型を取る動詞は「〜で満たす・〜を散らす」系に限られる。litter の訳を知らなくても、「何かが with 以下で満たされている」という骨格までは、ここで確定できる</em>。<b>満たしているものは habitual apologies（習慣的な謝罪）</b>。", cite:"第3段落 第2文"},
+ {t:"【手順2：符号】プラスかマイナスか、向きだけ決める", d:"直前の第1文が <b>Apologies have long been an important lubricant</b>（謝罪は重要な潤滑油だった）。<u>謝罪を肯定的に扱っている段落だと、1文で分かる</u>。<em>だから「謝罪のせいで会話がだめになっている」という方向の語は入らない。この時点で trashed（台無し）と burdened（重荷）が落ちて、4択が2択になる</em>。<b>littered の意味は、まだ一度も使っていない</b>。", cite:"第3段落 第1文"},
+ {t:"【手順4：具体例】直後の such as を読む", d:"続くのは <b>such as asking for an elevator door to be held open momentarily</b>（エレベーターのドアを少し押さえておいてもらうよう頼む、など）。<u>つまり会話の端々に挟まる、ごく小さな謝罪の話</u>。<em>「散らばっている」という分布の話だと、ここで確定する</em>。", cite:"第3段落 第2文"},
+ {t:"【手順5：代入】残った2つを文に戻す", d:"<b>concerned</b> を入れると be concerned with で「〜に関係している」。<u>関係しているだけでは、あちこちに散らばっているという絵が出ない</u>。<em>残る scattered を入れると、第1文の潤滑油とも、エレベーターの例とも噛み合う</em>。<b>ここで初めて「littered＝散らばっている」と確認すれば十分</b>。"}],
 ev:{q:"Apologies have long been an important <b>lubricant</b> for smooth communication in Japan. Conversations ... are <b>littered with</b> habitual apologies ...",
  jp:"日本では長らく、謝罪は円滑なコミュニケーションの重要な<b>潤滑油</b>だった。会話には習慣的な謝罪が<b>散りばめられている</b>。"},
 sol:[
@@ -997,8 +1137,9 @@ sol:[
  {m:"o", n:"(c)", t:'<span class="tag g">正解</span>scattered<span class="cj">散りばめられて</span><b>be scattered with＝〜が点在している</b>。<u>litter の中核にある「あちこちに散らばっている」をそのまま保てる</u>。<em>直後の such as asking for an elevator door to be held open（エレベーターのドアを押さえてもらう）という例が、まさに会話の端々に挟まる小さな謝罪を示している</em>。'},
  {m:"x", n:"(d)", t:'<span class="tag v">ごみの語感に引かれた</span>trashed<span class="cj">台無しにされて</span>litter＝ごみ、という知識から最も連想しやすい誤答。<u>だが trash は「捨てる・だめにする」で、破壊の意味が入る</u>。<em>謝罪が会話を破壊しているのではなく、滑らかにしている。第1文の lubricant と真っ向から矛盾する</em>。'}],
 co:[
- {c:"verm", l:"〈(d)を選びがちな人〉litter を「ごみ」の一語で覚えている人", h:"<b>単語の中核だけを残して、感情の色は文脈から取り直してください</b>。<u>litter の中核は「散らばっている」。ごみはその代表例にすぎません</u>。<em>Do not litter（ポイ捨て禁止）の litter と、be littered with の litter は、同じ中核で色だけが違います</em>。"},
- {c:"nav", l:"出題者が測っているもの", h:"<b>単語の意味を、前後の評価に合わせて調整できるか</b>。<u>直前に lubricant（潤滑油）という肯定的な比喩が置いてあるのは、出題者からのヒントです</u>。<em>マイナスの語感を持つ語が、プラスの文脈に置かれている。そこに気づけるかを見ています</em>。"}]
+ {c:"teal", l:"〈litter を知らなかった場合の道筋〉", h:"<b>この問題は、litter の意味を一度も思い出さずに正解できます</b>。<u>手順1で「with 以下で満たされている」という骨格を取り、手順2で直前の lubricant からプラスだと決めると、trashed と burdened が落ちる。手順4でエレベーターの例を読むと「散らばっている」に決まる</u>。<em>残った concerned と scattered は、手順5で文に戻せば分かれます</em>。<b>知識ではなく、情報を取りに行った回数で決まる問題です</b>。"},
+ {c:"verm", l:"〈(d)を選びがちな人〉litter を「ごみ」の一語で覚えている人", h:"<b>訳語を1つだけ覚えていると、かえって外します</b>。<u>litter の中核は「散らばっている」で、ごみはその代表例にすぎません</u>。<em>Do not litter（ポイ捨て禁止）の litter と、be littered with の litter は、同じ中核で色だけが違う</em>。<b>覚えるのは訳語ではなく中核。色は毎回その場の文脈から付け直します</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>マイナスの語感を持つ語を、プラスの文脈に置いたときに処理できるか</b>。<u>直前に lubricant（潤滑油）という肯定的な比喩が置いてあるのは、出題者が意図して配置したヒントです</u>。<em>気づけば符号だけで半分落ちる。気づかなければ、ごみの語感に引かれて trashed を選ぶ。そこで差をつける設計です</em>。"}]
 },
 
 {
@@ -1012,9 +1153,10 @@ choices:[
  {t:'regretful<span class="cjp">後悔している</span>', ok:true},
  {t:'sincere<span class="cjp">誠実な・本心からの</span>'}],
 steps:[
- {t:"同じ語の別の形を本文から探す", d:"第2段落第2文に <b>This time there'll be no displays of contrition.</b>（今回は悔恨を示すことはない）がある。<u>contrition は contrite の名詞形</u>。<em>同じ文章の中に答えが置いてある。語彙問題で詰まったら、まず本文の他の箇所を探す</em>。", cite:"第2段落 第2文"},
- {t:"比較の形を正確に取る", d:"<b>less contrite than some might expect</b>＝「一部の人が予想するほどには contrite でない」。<u>つまり「思ったより反省していない」</u>。<em>この後ろに「謝罪広告に金を使っている場合ではない」という引用が続くので、反省が薄いという読みで一貫する</em>。", cite:"第6段落 第1文"},
- {t:"反省の有無を表す語を選ぶ", d:"<b>regretful＝後悔している</b>。<u>contrite の中核である「自分の行いを悔いている」が残る</u>。<em>他の3つは、態度や人柄の話にずれてしまう</em>。"}],
+ {t:"【手順3：本文内を探す】同じ語の別の形が、前に出ている", d:"第2段落第2文に <b>This time there'll be no displays of contrition.</b>（今回は悔恨を示すことはない）。<u>contrition は contrite の名詞形</u>。<em>第6段落で初めて出てきた語に見えて、実は第2段落で一度会っている</em>。<b>長文の語彙問題では、まず本文の他の箇所を探す。これが最も速いルート</b>。", cite:"第2段落 第2文"},
+ {t:"【手順3が使えなかった場合】比較の形から向きを出す", d:"<b>less contrite than some might expect</b>＝「一部の人が予想するほどには contrite でない」。<u>less 〜 than なので、contrite が足りないという話</u>。<em>そして「予想」との比較。つまり世間が期待する何かが足りていない、という文脈だと、contrite を訳さずに取れる</em>。", cite:"第6段落 第1文"},
+ {t:"【手順4：具体例】直後の引用が中身を決める", d:"続く新聞広告の引用は <b>\"This is no time to be wasting money on an apology ad.\"</b>（謝罪広告に無駄な金を使っている場合ではない）。<u>足りていないのは「反省」だと確定する</u>。<em>礼儀でも誠意でもなく、悔いているかどうかの話</em>。", cite:"第6段落 第1文"},
+ {t:"【手順5：代入】4つを文に戻して差を見る", d:"<b>less courteous</b>なら「予想ほど礼儀正しくなかった」＝振る舞いの話。<u><b>less sincere</b>なら「予想ほど本心ではなかった」＝真偽の話</u>。<em><b>less regretful</b>なら「予想ほど悔いていなかった」＝反省の話</em>。<b>直後の引用が否定しているのは謝罪そのものなので、反省の話にしかならない</b>。"}],
 ev:{q:"This time there'll be no displays of <b>contrition</b>. ... it was being less <b>contrite</b> than some might expect ...",
  jp:"今回は<b>悔恨</b>を示すことはないだろう。……一部の人が思うほど<b>悔いて</b>はいなかった……"},
 sol:[
@@ -1023,8 +1165,9 @@ sol:[
  {m:"o", n:"(c)", t:'<span class="tag g">正解</span>regretful<span class="cj">後悔している</span><b>contrite＝自分の行いを悔いている</b>。<u>第2段落の no displays of contrition（悔恨を示さない）と完全に対応する</u>。<em>そして直後の引用「謝罪広告に無駄な金を使っている場合ではない」が、反省の薄さを裏づけている</em>。'},
  {m:"x", n:"(d)", t:'<span class="tag v">惜しいが中身が違う</span>sincere<span class="cj">誠実な・本心からの</span>「心からの謝罪」という連想で最も選ばれやすい誤答。<u>だが sincere は「本心からかどうか」で、悔いているかどうかは言わない</u>。<em>less sincere なら「本心ではなかった」。less contrite は「反省が足りなかった」。やおきんは本心を偽ったのではなく、そもそも反省していないと自分から認めている</em>。'}],
 co:[
- {c:"verm", l:"〈(d)を選びがちな人〉謝罪関連の語をひとまとめにしている人", h:"<b>謝罪の語は、どこを指しているかで分かれます</b>。<u>contrite＝悔いている（内面）／ courteous＝礼儀正しい（振る舞い）／ sincere＝本心からの（真偽）</u>。<em>この3つを区別できるかが、この問題の分かれ目です</em>。"},
- {c:"nav", l:"出題者が測っているもの", h:"<b>同じ文章の中の語形変化に気づけるか</b>。<u>contrition（第2段落）→ contrite（第6段落）</u>。<em>初見の語でも、前に出た名詞形を覚えていれば解けるように作られています。文章を前から読んで蓄積できているかを測る問題です</em>。"}]
+ {c:"teal", l:"〈contrite を知らなかった場合の道筋〉", h:"<b>2つのルートがあり、どちらでも届きます</b>。<u>速いほうは手順3で、第2段落の contrition を思い出すこと。それで終わります</u>。<em>思い出せなくても、手順4で直後の引用「謝罪広告に金を使っている場合ではない」を読めば、足りないのは反省だと決まります</em>。<b>本文内を探すか、直後を読むか。どちらも「情報を取りに行く」作業で、思い出す作業ではありません</b>。"},
+ {c:"verm", l:"〈(d)を選びがちな人〉謝罪関連の語をひとまとめにしている人", h:"<b>謝罪の語は、どこを指しているかで3つに分かれます</b>。<u>contrite＝悔いている（内面）／ courteous＝礼儀正しい（振る舞い）／ sincere＝本心からの（真偽）</u>。<em>sincere を選ぶ人は、「心からの謝罪」という日本語の型に引かれています</em>。<b>やおきんは本心を偽ったのではなく、そもそも反省していないと自分から認めている。真偽ではなく反省の量の話です</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>文章を前から読んで、語を蓄積できているか</b>。<u>contrition（第2段落）→ contrite（第6段落）という配置は偶然ではありません</u>。<em>第2段落を流し読みした人は第6段落で初見の語に見え、丁寧に読んだ人には既知の語に見える。同じ1問が、読み方によって難易度が変わるように作られています</em>。"}]
 },
 
 {
@@ -1038,9 +1181,10 @@ choices:[
  {t:'reliable<span class="cjp">頼りになる・定番の</span>', ok:true},
  {t:'special<span class="cjp">特別な</span>'}],
 steps:[
- {t:"go-to の成り立ちから考える", d:"<b>a go-to person</b>＝困ったときに頼りにいく人。<u>そこから go-to は「いざというとき頼れる、定番の」という形容詞として使われる</u>。<em>ハイフンで結んで名詞の前に置く形が典型</em>。", cite:"第15段落 第2文"},
- {t:"one strategy の one に注目する", d:"<b>one go-to strategy</b>＝「頼りになる戦略の一つ」。<u>one が付いているということは、同じような手がほかにもあるということ</u>。<em>唯一無二の特別な手なら one とは書かない</em>。", cite:"第15段落 第2文"},
- {t:"直後の実例で確認する", d:"続く鳥貴族の例は、<b>値上げの理由を説明して理解を求める</b>という、目新しくもない普通のやり方。<u>「よく使われる手」という読みで一貫する</u>。"}],
+ {t:"【手順1：形】ハイフン付きで名詞の前に置かれている", d:"<b>one (3)go-to strategy</b>。<u>名詞 strategy の前に置かれた形容詞</u>。<em>ハイフンで結ばれた語は、句をそのまま形容詞にしたもの。元の句を思い出せれば意味が出る、という見込みが立つ</em>。<b>選択肢4つもすべて形容詞なので、形では絞れない。意味で決める問題だと確定する</b>。", cite:"第15段落 第2文"},
+ {t:"【手順4：具体例】中身は、同じ文の後半に書いてある", d:"この文は <b>one go-to strategy when raising prices is to ask for customers' \"understanding.\"</b>。<u>つまり go-to strategy の中身は「顧客に理解を求めること」だと、同じ文の中で明示されている</u>。<em>そして次の文の鳥貴族の例も、コスト高を説明して理解を求めるという、ごく普通のやり方</em>。<b>目新しさがどこにもない。これで innovative が落ちる</b>。", cite:"第15段落 第2〜3文"},
+ {t:"【手順5：代入】冠詞の one が選択肢を落とす", d:"<b>one go-to strategy</b> の one は「複数あるうちの一つ」。<u>special（特別な・とっておきの）なら the strategy と書くのが自然で、one とは噛み合わない</u>。<em>aggressive（攻撃的な）も、直後の「理解をお願いする」という低姿勢な中身と正面からぶつかる</em>。<b>残るのは reliable だけ</b>。", cite:"第15段落 第2文"},
+ {t:"【手順6：語の作り】最後に確認する", d:"<b>a go-to person</b>＝困ったときに頼りにいく人。<u>そこから go-to は「いざというとき頼れる、定番の」</u>。<em>手順4と5で出した答えと一致する。ここは検算であって、出発点ではない</em>。"}],
 ev:{q:"Instead of an apology, one <b>go-to</b> strategy when raising prices is to ask for customers' \"understanding.\"",
  jp:"謝罪の代わりに、値上げの際の<b>頼りになる</b>戦略の一つが、顧客に「ご理解」を求めることである。"},
 sol:[
@@ -1049,8 +1193,10 @@ sol:[
  {m:"o", n:"(c)", t:'<span class="tag g">正解</span>reliable<span class="cj">頼りになる・定番の</span><b>go-to＝困ったときに頼る、まず選ぶ</b>。<u>「値上げのときにまず使われる、頼りになる手」で意味が通る</u>。<em>one go-to strategy の one（複数ある中の一つ）とも矛盾しない</em>。'},
  {m:"x", n:"(d)", t:'<span class="tag v">「とっておき」と取った</span>special<span class="cj">特別な</span>go-to を「切り札」と読むと選びたくなる。<u>だが go-to の語感は「特別なとき用」ではなく「いつもの」</u>。<em>special なら one strategy ではなく the strategy と書くのが自然。冠詞の選び方からも外れる</em>。'}],
 co:[
- {c:"verm", l:"〈(b)を選びがちな人〉段落のテーマに引きずられる人", h:"<b>段落が「変化」の話でも、下線部の語まで「新しい」とは限りません</b>。<u>変わったのは謝罪から理解要請へという選択であって、理解を求めるという手段そのものは定番です</u>。<em>下線部は下線部の意味を聞いている。段落テーマで埋めないでください</em>。"},
- {c:"nav", l:"出題者が測っているもの", h:"<b>日常語から派生した形容詞を知っているか</b>。<u>go-to のようなハイフン形容詞は、単語帳ではなく英文の中で出会って覚える語</u>。<em>知らない場合は、one（複数のうちの一つ）と直後の実例の平凡さから、「よくある手」と推測する以外にありません。その推測の筋道も測られています</em>。"}]
+ {c:"teal", l:"〈go-to を知らなかった場合の道筋〉", h:"<b>この問題は、go-to を知らない前提で作られています</b>。<u>単語帳にはほぼ載らない語なので、出題者も知識を期待していません</u>。<em>期待されているのは、同じ文の後半（理解を求めること）と次の文（鳥貴族の例）を読んで、「目新しさがない」と判断することです</em>。<b>手順4で innovative が落ち、手順5で one が special を落とす。これで1つに決まります</b>。"},
+ {c:"verm", l:"〈(b)を選びがちな人〉段落のテーマに引きずられる人", h:"<b>段落が「変化」の話でも、下線部の語まで「新しい」とは限りません</b>。<u>変わったのは謝罪から理解要請へという選択で、理解を求めるという手段そのものは昔からある定番です</u>。<em>段落のテーマで下線部を埋めると、ここで必ず外します</em>。<b>下線部は下線部の周り2文で決める。これが手順4の意味です</b>。"},
+ {c:"gold", l:"〈冠詞が答えを教えることがある〉", h:"<b>one か the か a か。ここに情報が入っています</b>。<u>one go-to strategy の one は「複数あるうちの一つ」で、唯一性を否定している</u>。<em>special（特別な）を選ぶなら the strategy でなければ不自然</em>。<b>意味で迷ったとき、冠詞と単数複数が決め手になることは珍しくありません。読み飛ばさないでください</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>知らない語を、周辺情報だけで処理できるか</b>。<u>go-to は単語帳では対策できない語なので、この1問は純粋に手順の問題です</u>。<em>知らないから解けないと判断した人と、知らないので周りを読もうと判断した人で、結果が分かれる。そこを測っています</em>。"}]
 },
 
 /* ========== 設問3 文挿入 (あ)(い)(う)(え) ========== */
