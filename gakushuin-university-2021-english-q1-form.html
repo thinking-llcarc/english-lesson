@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>解答送信フォーム｜学習院大学 2021 英語 大問1｜THINKING</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@400;600;700;900&family=Zilla+Slab:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+
+:root{
+  --navy:#16263f; --navy-ink:#1d3557; --gold:#b8954a; --gold-d:#8e6f2e;
+  --verm:#c8431f; --verm-d:#a63515; --teal:#1f6b5c; --teal-d:#17544a;
+  --paper:#faf7f0; --surface:#ffffff; --surface2:#f5f1e8;
+  --ink:#232830; --muted:#6b7280; --line:#e6dfce; --line2:#efe9db;
+  --teal-soft:#e6f2ee; --verm-soft:#fbe9e3; --gold-soft:#f7efdd;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --navy:#8fb3dd; --navy-ink:#a9c6e8; --gold:#d9b96f; --gold-d:#e0c484;
+    --verm:#e8785a; --verm-d:#f08f74; --teal:#5fc0a8; --teal-d:#79d2bb;
+    --paper:#14161a; --surface:#1c1f25; --surface2:#23272e;
+    --ink:#e8e6e1; --muted:#9aa2ae; --line:#333842; --line2:#2b3038;
+    --teal-soft:#1b3a34; --verm-soft:#3a241e; --gold-soft:#332a18;
+  }
+}
+*{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans JP",system-ui,sans-serif;font-size:15px;line-height:1.9;}
+
+.top{background:var(--navy);color:#fff;padding:18px 0 16px;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .top{background:#10131a;}}
+.top-in{max-width:760px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:13px;}
+.mark{width:40px;height:40px;flex:0 0 40px;border-radius:9px;background:var(--gold);
+  display:flex;align-items:center;justify-content:center;
+  font-family:"Noto Serif JP",serif;font-weight:900;font-size:19px;color:#16263f;}
+.ttl b{display:block;font-family:"Noto Serif JP",serif;font-size:16px;font-weight:700;color:#fff;}
+.ttl span{display:block;font-size:11.5px;color:#c7d3e2;letter-spacing:.06em;margin-top:2px;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ttl span{color:#8d9bad;}}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 18px 60px;}
+
+.lead{background:var(--surface2);border-left:4px solid var(--gold);border-radius:0 11px 11px 0;
+  padding:15px 17px;margin:22px 0 0;font-size:13.5px;line-height:1.95;color:var(--ink);}
+.lead b{color:var(--navy-ink);}
+.lead u{text-decoration:none;border-bottom:2px solid var(--gold);padding-bottom:1px;}
+
+.prog{position:sticky;top:0;z-index:30;background:var(--paper);padding:12px 0 10px;margin:20px 0 0;}
+.prog-bar{height:7px;border-radius:99px;background:var(--line2);overflow:hidden;}
+.prog-fill{height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--teal));transition:width .3s;}
+.prog-t{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-top:6px;letter-spacing:.04em;}
+.prog-t b{font-family:"Zilla Slab",serif;color:var(--navy-ink);font-size:13px;}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:13px;
+  padding:17px 18px 18px;margin:14px 0 0;}
+.card.bad{border-color:var(--verm);}
+.qh{display:flex;align-items:flex-start;gap:11px;margin:0 0 11px;}
+.qn{flex:0 0 auto;min-width:42px;height:28px;padding:0 9px;border-radius:7px;background:var(--navy);color:#fff;
+  font-family:"Zilla Slab",serif;font-weight:700;font-size:14px;
+  display:flex;align-items:center;justify-content:center;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .qn{background:#2d3a4e;color:var(--navy-ink);}}
+.qn.opt{background:var(--surface2);color:var(--muted);border:1px solid var(--line);
+  font-family:"Noto Sans JP",sans-serif;font-size:12px;}
+.qt{flex:1;}
+.qt b{display:block;font-family:"Zilla Slab",Georgia,serif;font-size:14.5px;font-weight:600;
+  color:var(--ink);line-height:1.75;}
+.qt span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.75;}
+
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;}
+@media (max-width:520px){.opts{grid-template-columns:1fr;}}
+label.op{display:flex;align-items:flex-start;gap:9px;padding:10px 12px;
+  border:1.5px solid var(--line);border-radius:9px;background:var(--surface);
+  cursor:pointer;transition:border-color .15s,background .15s;font-size:13.8px;line-height:1.7;}
+label.op:hover{border-color:var(--gold);}
+label.op.on{border-color:var(--gold);background:var(--gold-soft);}
+label.op input{position:absolute;opacity:0;width:0;height:0;}
+label.op .ln{flex:0 0 auto;width:22px;height:22px;border-radius:6px;border:1.5px solid var(--line);
+  display:flex;align-items:center;justify-content:center;
+  font-family:"Zilla Slab",serif;font-weight:700;font-size:12.5px;color:var(--muted);background:var(--surface2);}
+label.op.on .ln{background:var(--gold);border-color:var(--gold);color:#16263f;}
+label.op .lt{flex:1;font-family:"Zilla Slab",Georgia,serif;}
+
+.idrow{display:flex;gap:11px;flex-wrap:wrap;}
+.idrow > div{flex:1 1 220px;}
+.sub-l{font-size:12.5px;color:var(--muted);margin:0 0 5px;font-weight:500;}
+.sub-l em{font-style:normal;font-family:"Zilla Slab",serif;color:var(--navy-ink);font-weight:700;}
+input[type=text]{width:100%;border:1.5px solid var(--line);border-radius:9px;background:var(--surface);
+  color:var(--ink);font-family:"Noto Sans JP",sans-serif;font-size:15px;padding:11px 13px;}
+input[type=text].num{font-family:"Zilla Slab",serif;letter-spacing:.06em;}
+input[type=text]:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,149,74,.16);}
+textarea{width:100%;border:1.5px solid var(--line);border-radius:9px;background:var(--surface);
+  color:var(--ink);font-family:"Noto Sans JP",sans-serif;font-size:14.5px;line-height:1.95;
+  padding:11px 13px;resize:vertical;min-height:80px;}
+textarea::placeholder{color:#b5b0a6;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) textarea::placeholder{color:#5e6671;}}
+.cnt{text-align:right;font-family:"Zilla Slab",serif;font-size:11.5px;color:var(--muted);margin:4px 0 0;}
+
+.err{display:none;background:var(--verm-soft);border-left:4px solid var(--verm);border-radius:0 9px 9px 0;
+  padding:12px 15px;margin:16px 0 0;font-size:13.5px;line-height:1.85;color:var(--ink);}
+.err.show{display:block;}
+.err b{color:var(--verm-d);}
+
+.send{margin:26px 0 0;text-align:center;}
+button.go{width:100%;max-width:420px;border:0;border-radius:11px;background:var(--navy);color:#fff;
+  font-family:"Noto Serif JP",serif;font-size:16px;font-weight:700;letter-spacing:.06em;
+  padding:16px 20px;cursor:pointer;transition:opacity .15s,transform .1s;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) button.go{background:#2d4a73;color:#eaf1fa;}}
+button.go:hover{opacity:.88;}
+button.go:active{transform:translateY(1px);}
+button.go[disabled]{opacity:.45;cursor:default;transform:none;}
+.save-n{font-size:12px;color:var(--muted);margin:11px 0 0;}
+
+.result{display:none;margin:24px 0 0;}
+.result.show{display:block;}
+.rbox{background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:20px 19px;}
+.done-mk{width:46px;height:46px;border-radius:50%;background:var(--teal-soft);color:var(--teal-d);
+  display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700;margin:0 0 13px;}
+.rbox h2{font-family:"Noto Serif JP",serif;font-size:19px;margin:0 0 4px;color:var(--navy-ink);}
+.rbox .rsub{font-size:12.5px;color:var(--muted);margin:0;line-height:1.8;}
+
+.foot{text-align:center;padding:34px 18px 18px;color:var(--muted);font-size:11.5px;line-height:1.9;}
+.foot b{display:block;font-family:"Noto Serif JP",serif;font-size:14px;color:var(--navy-ink);
+  letter-spacing:.14em;margin-bottom:5px;}
+.spin{display:inline-block;width:15px;height:15px;border:2px solid rgba(255,255,255,.35);
+  border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite;vertical-align:-2px;margin-right:8px;}
+@keyframes sp{to{transform:rotate(360deg);}}
+
+
+/* 設問番号が「設問3(あ)」のように長いので、札を広げる */
+.qn{min-width:74px !important;font-size:11.5px !important;letter-spacing:.02em;}
+/* 設問のまとまりの見出し */
+.grp{display:flex;align-items:center;gap:11px;margin:26px 0 2px;}
+.grp .gl{font-family:"Noto Serif JP",serif;font-weight:700;font-size:15px;color:var(--navy-ink);white-space:nowrap;}
+.grp .gd{font-size:12.3px;color:var(--muted);line-height:1.7;}
+.grp .gline{flex:1 1 auto;height:1px;background:var(--line);}
+/* 記述（整序）の入力欄 */
+.wtext{width:100%;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);
+  color:var(--ink);font-family:"Zilla Slab",Georgia,serif;font-size:15px;line-height:1.8;
+  padding:12px 13px;resize:vertical;min-height:84px;}
+.wtext:focus{outline:none;border-color:var(--gold);}
+.pool{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 11px;}
+.pool .pw{font-family:"Zilla Slab",Georgia,serif;font-size:13.5px;background:var(--surface2);
+  border:1px solid var(--line2);border-radius:7px;padding:3px 10px;color:var(--navy-ink);}
+.hintbox{background:var(--surface2);border-radius:10px;padding:11px 13px;margin:0 0 11px;
+  font-size:12.6px;line-height:1.85;color:var(--ink);}
+.hintbox b{color:var(--navy-ink);}
+
+
+
+.qn{min-width:62px !important;font-size:12px !important;}
+.grp{display:flex;align-items:center;gap:11px;margin:26px 0 2px;}
+.grp .gl{font-family:"Noto Serif JP",serif;font-weight:700;font-size:15px;color:var(--navy-ink);white-space:nowrap;}
+.grp .gd{font-size:12.3px;color:var(--muted);line-height:1.7;}
+.grp .gline{flex:1 1 auto;height:1px;background:var(--line);}
+.wtext{width:100%;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);
+  color:var(--ink);font-family:"Noto Sans JP",sans-serif;font-size:15px;line-height:1.9;
+  padding:12px 13px;resize:vertical;min-height:66px;}
+.wtext:focus{outline:none;border-color:var(--gold);}
+.hintbox{background:var(--surface2);border-radius:10px;padding:11px 13px;margin:0 0 11px;
+  font-size:12.6px;line-height:1.85;color:var(--ink);}
+.hintbox b{color:var(--navy-ink);}
+.jframe{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--ink);margin:0 0 9px;}
+.jframe .fx{font-weight:700;color:var(--navy-ink);white-space:nowrap;}
+.pool{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 11px;}
+.pool .pw{font-family:"Zilla Slab",Georgia,serif;font-size:13.5px;background:var(--surface2);
+  border:1px solid var(--line2);border-radius:7px;padding:3px 10px;color:var(--navy-ink);}
+.cntk{font-size:12.3px;color:var(--muted);margin:9px 0 0;text-align:right;}
+.cntk b{color:var(--navy-ink);}
+.cntk.over b{color:var(--verm-d);}
+
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <div class="mark">学</div>
+    <div class="ttl"><b>解答送信フォーム</b><span>学習院大学 2021 ／ 英語 大問1</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="prog">
+    <div class="prog-bar"><div class="prog-fill" id="pf"></div></div>
+    <div class="prog-t"><span>入力の進み具合</span><span><b id="pc">0</b> / 14 項目</span></div>
+  </div>
+
+  <div class="card" id="c-id">
+    <div class="qh"><span class="qn">はじめに</span><div class="qt">識別番号と氏名を入力してください。</div></div>
+    <div class="fld"><label for="sid">識別番号</label>
+      <input id="sid" inputmode="numeric" autocomplete="off" placeholder="半角数字"></div>
+    <div class="fld" style="margin-top:11px;"><label for="sname">氏名</label>
+      <input id="sname" autocomplete="name" placeholder="姓と名"></div>
+  </div>
+
+  <div class="grp"><span class="gl">設問A〜C</span><span class="gd">指示語と内容整理</span><span class="gline"></span></div>
+  <div class="card" id="c-A">
+    <div class="qh"><span class="qn">設問A</span><div class="qt">下線部(1) <em>that is never the case</em> の意味に最も近いものを選ぶ。</div></div>
+    <div class="ops"><label class="op"><input type="radio" name="qA" value="イ"><span class="ol">（イ）</span><span class="ot">Not all our waste disappears in the landfills.</span></label><label class="op"><input type="radio" name="qA" value="ロ"><span class="ol">（ロ）</span><span class="ot">Our knowledge of waste disposal is not entirely wrong.</span></label><label class="op"><input type="radio" name="qA" value="ハ"><span class="ol">（ハ）</span><span class="ot">Our waste does not necessarily reach the landfills.</span></label><label class="op"><input type="radio" name="qA" value="ニ"><span class="ol">（ニ）</span><span class="ot">We never consider where our waste goes.</span></label></div>
+  </div>
+  <div class="card" id="c-B">
+    <div class="qh"><span class="qn">設問B</span><div class="qt">下線部(2) <em>our economy has been ‘linear’</em> が指す内容。（①）から（②）へ，（②）から（③）へ，（③）から（④）へという直線型経済。</div></div>
+    <div class="ops"><label class="op"><input type="radio" name="qB" value="イ"><span class="ol">（イ）</span><span class="ot">consuming → using resources → reusing → disposing</span></label><label class="op"><input type="radio" name="qB" value="ロ"><span class="ol">（ロ）</span><span class="ot">disposing → consuming → manufacturing → reusing</span></label><label class="op"><input type="radio" name="qB" value="ハ"><span class="ol">（ハ）</span><span class="ot">manufacturing → reusing → consuming → using resources</span></label><label class="op"><input type="radio" name="qB" value="ニ"><span class="ol">（ニ）</span><span class="ot">using resources → manufacturing → consuming → disposing</span></label></div>
+  </div>
+  <div class="card" id="c-C">
+    <div class="qh"><span class="qn">設問C</span><div class="qt">下線部(3) <em>This</em> simply can’t work long term. の <em>This</em> が指すものを選ぶ。</div></div>
+    <div class="ops"><label class="op"><input type="radio" name="qC" value="イ"><span class="ol">（イ）</span><span class="ot">Our environment</span></label><label class="op"><input type="radio" name="qC" value="ロ"><span class="ol">（ロ）</span><span class="ot">Poisonous waste</span></label><label class="op"><input type="radio" name="qC" value="ハ"><span class="ol">（ハ）</span><span class="ot">The linear economy</span></label><label class="op"><input type="radio" name="qC" value="ニ"><span class="ol">（ニ）</span><span class="ot">Using any waste</span></label></div>
+  </div>
+  <div class="grp"><span class="gl">設問D・E</span><span class="gd">空所と言い換え</span><span class="gline"></span></div>
+  <div class="card" id="c-D">
+    <div class="qh"><span class="qn">設問D</span><div class="qt">空所（ Ｘ ）に入る語句を選ぶ。</div></div>
+    <div class="ops"><label class="op"><input type="radio" name="qD" value="イ"><span class="ol">（イ）</span><span class="ot">If</span></label><label class="op"><input type="radio" name="qD" value="ロ"><span class="ol">（ロ）</span><span class="ot">Since</span></label><label class="op"><input type="radio" name="qD" value="ハ"><span class="ol">（ハ）</span><span class="ot">When</span></label><label class="op"><input type="radio" name="qD" value="ニ"><span class="ol">（ニ）</span><span class="ot">Whereas</span></label></div>
+  </div>
+  <div class="card" id="c-E">
+    <div class="qh"><span class="qn">設問E</span><div class="qt">下線部(4) <em>In this way</em> の意味に最も近いものを選ぶ。</div></div>
+    <div class="ops"><label class="op"><input type="radio" name="qE" value="イ"><span class="ol">（イ）</span><span class="ot">By designing previously thrown away waste</span></label><label class="op"><input type="radio" name="qE" value="ロ"><span class="ol">（ロ）</span><span class="ot">By producing and selling as many products as possible</span></label><label class="op"><input type="radio" name="qE" value="ハ"><span class="ol">（ハ）</span><span class="ot">By reusing waste products or resources</span></label><label class="op"><input type="radio" name="qE" value="ニ"><span class="ol">（ニ）</span><span class="ot">By throwing away waste</span></label></div>
+  </div>
+  <div class="grp"><span class="gl">設問F</span><span class="gd">下線部の語義</span><span class="gline"></span></div>
+  <div class="card" id="c-F">
+    <div class="qh"><span class="qn">設問F</span><div class="qt">下線部(5) <em>contribute</em> の意味として最も適切なものを選ぶ。</div></div>
+    <div class="ops"><label class="op"><input type="radio" name="qF" value="イ"><span class="ol">（イ）</span><span class="ot">account for</span></label><label class="op"><input type="radio" name="qF" value="ロ"><span class="ol">（ロ）</span><span class="ot">give to</span></label><label class="op"><input type="radio" name="qF" value="ハ"><span class="ol">（ハ）</span><span class="ot">help out</span></label><label class="op"><input type="radio" name="qF" value="ニ"><span class="ol">（ニ）</span><span class="ot">reduce by</span></label></div>
+  </div>
+  <div class="grp"><span class="gl">設問G</span><span class="gd">語句整序（2番目と4番目）</span><span class="gline"></span></div>
+  <div class="card" id="c-G2">
+    <div class="qh"><span class="qn">設問G2</span><div class="qt">下線部(6) を意味の通る正しい順序に並べ替えたとき、<b>2番目</b>に来る語を選ぶ。</div></div>
+    <div class="hintbox">Bangladesh does currently have ［ <b>a / few / follow / practices / that</b> ］ a CE approach.</div><div class="ops"><label class="op"><input type="radio" name="qG2" value="イ"><span class="ol">（イ）</span><span class="ot">a</span></label><label class="op"><input type="radio" name="qG2" value="ロ"><span class="ol">（ロ）</span><span class="ot">few</span></label><label class="op"><input type="radio" name="qG2" value="ハ"><span class="ol">（ハ）</span><span class="ot">follow</span></label><label class="op"><input type="radio" name="qG2" value="ニ"><span class="ol">（ニ）</span><span class="ot">practices</span></label><label class="op"><input type="radio" name="qG2" value="ホ"><span class="ol">（ホ）</span><span class="ot">that</span></label></div>
+  </div>
+  <div class="card" id="c-G4">
+    <div class="qh"><span class="qn">設問G4</span><div class="qt">同じく、<b>4番目</b>に来る語を選ぶ。</div></div>
+    <div class="ops"><label class="op"><input type="radio" name="qG4" value="イ"><span class="ol">（イ）</span><span class="ot">a</span></label><label class="op"><input type="radio" name="qG4" value="ロ"><span class="ol">（ロ）</span><span class="ot">few</span></label><label class="op"><input type="radio" name="qG4" value="ハ"><span class="ol">（ハ）</span><span class="ot">follow</span></label><label class="op"><input type="radio" name="qG4" value="ニ"><span class="ol">（ニ）</span><span class="ot">practices</span></label><label class="op"><input type="radio" name="qG4" value="ホ"><span class="ol">（ホ）</span><span class="ot">that</span></label></div>
+  </div>
+  <div class="grp"><span class="gl">設問H・I</span><span class="gd">言い換えと空所</span><span class="gline"></span></div>
+  <div class="card" id="c-H">
+    <div class="qh"><span class="qn">設問H</span><div class="qt">下線部(7) <em>an environment-friendly circular one</em> の言い換えとして最も適切なものを選ぶ。</div></div>
+    <div class="ops"><label class="op"><input type="radio" name="qH" value="イ"><span class="ol">（イ）</span><span class="ot">a system to change important roles in Bangladesh</span></label><label class="op"><input type="radio" name="qH" value="ロ"><span class="ol">（ロ）</span><span class="ot">a system to maintain the current legal framework</span></label><label class="op"><input type="radio" name="qH" value="ハ"><span class="ol">（ハ）</span><span class="ot">a system to promote the elimination of waste</span></label><label class="op"><input type="radio" name="qH" value="ニ"><span class="ol">（ニ）</span><span class="ot">a system to provide technological support</span></label></div>
+  </div>
+  <div class="card" id="c-I">
+    <div class="qh"><span class="qn">設問I</span><div class="qt">空所（ Ｙ ）に入る語句を選ぶ。</div></div>
+    <div class="ops"><label class="op"><input type="radio" name="qI" value="イ"><span class="ol">（イ）</span><span class="ot">developed</span></label><label class="op"><input type="radio" name="qI" value="ロ"><span class="ol">（ロ）</span><span class="ot">developing</span></label><label class="op"><input type="radio" name="qI" value="ハ"><span class="ol">（ハ）</span><span class="ot">development</span></label><label class="op"><input type="radio" name="qI" value="ニ"><span class="ol">（ニ）</span><span class="ot">having developed</span></label></div>
+  </div>
+  <div class="grp"><span class="gl">設問J</span><span class="gd">記述（15字以内）</span><span class="gline"></span></div>
+  <div class="card" id="c-J">
+    <div class="qh"><span class="qn">設問J</span><div class="qt">下線部(8) の her が指すものを明らかにして、句読点を含め15字以内の日本語に訳す。『私たちがCEアプローチをとって〔　　〕限り』の〔　〕に入る部分だけを書くこと。</div></div>
+    <div class="hintbox">下線部(8)は <b>unless we follow a CE approach to her back</b> の形です。<b>her が指すものを明らかにして</b>、句読点を含め<b>15字以内</b>で書いてください。</div>
+    <div class="jframe"><span class="fx">私たちがCEアプローチをとって</span>
+      <textarea class="wtext" id="w-J" rows="2" spellcheck="false"></textarea>
+      <span class="fx">限り</span></div>
+    <p class="cntk" id="jc"><b>0</b> / 15字</p>
+  </div>
+  <div class="grp"><span class="gl">設問K</span><span class="gd">内容一致（2つ選ぶ）</span><span class="gline"></span></div>
+  <div class="card" id="c-K">
+    <div class="qh"><span class="qn">設問K</span><div class="qt">本文の内容と一致するものを<b>2つ</b>選ぶ。</div></div>
+    <div class="hintbox"><b>ちょうど2つ</b>を選んでください。本試験では3つ以上マークすると得点が認められません。</div>
+    <div class="ops"><label class="op"><input type="checkbox" name="qK" value="イ"><span class="ol">（イ）</span><span class="ot">Most people don&#x27;t think carefully about how their waste is handled.</span></label><label class="op"><input type="checkbox" name="qK" value="ロ"><span class="ol">（ロ）</span><span class="ot">Nature reuses or recycles all the products we use.</span></label><label class="op"><input type="checkbox" name="qK" value="ハ"><span class="ol">（ハ）</span><span class="ot">In a circular economy (CE), products are designed to be thrown away as waste.</span></label><label class="op"><input type="checkbox" name="qK" value="ニ"><span class="ol">（ニ）</span><span class="ot">Plastics are eco-friendly and cost-effective materials.</span></label><label class="op"><input type="checkbox" name="qK" value="ホ"><span class="ol">（ホ）</span><span class="ot">In Bangladesh, environmental pollution by plastics is a serious problem.</span></label><label class="op"><input type="checkbox" name="qK" value="ヘ"><span class="ol">（ヘ）</span><span class="ot">In Bangladesh, a support system for CE is not in place.</span></label><label class="op"><input type="checkbox" name="qK" value="ト"><span class="ol">（ト）</span><span class="ot">Many developed countries have provided resources for Mother Earth.</span></label></div>
+    <p class="cntk" id="kc"><b>0</b> / 2つ選択</p>
+  </div>
+
+  <div class="grp"><span class="gl">最後に</span><span class="gd">任意</span><span class="gline"></span></div>
+  <div class="card" id="c-sum">
+    <div class="qh"><span class="qn">言語化</span><div class="qt">この文章が何を言っていたか、自分の言葉で書いてください。（任意・200字まで）</div></div>
+    <textarea id="sum" data-max="200" placeholder="自分の言葉で書いてください"></textarea>
+    <div class="cnt"><span id="sumc">0</span> / 200</div>
+  </div>
+
+  <p class="err" id="err"></p>
+  <div class="send"><button id="go">解答を送信する</button></div>
+
+  <div class="result" id="result">
+    <div class="rmark">✓</div>
+    <div class="rttl">送信が完了しました</div>
+    <div class="rwho" id="rwho"></div>
+  </div>
+
+</div>
+
+<footer class="foot">
+  <div class="brand">THINKING</div>
+  <div class="fmeta">学部別・逆転合格設計塾 THINKING ／ 受験は根性じゃなく、設計。</div>
+</footer>
+
+<script>
+const GAS_URL = "https://script.google.com/macros/s/AKfycbz6LpHxluZ4GTz9WVlEb0ePy_0yYFRRUmkShOGim8dynSBrLQcjDV8u0ehv_UpwNxHX4g/exec";
+const EXAM = "gakushuin-2021-q1";
+const DRAFT_KEY = "thinking-" + EXAM + "-draft";
+const QS = [{"id": "A", "kind": "r", "lbl": "設問A"}, {"id": "B", "kind": "r", "lbl": "設問B"}, {"id": "C", "kind": "r", "lbl": "設問C"}, {"id": "D", "kind": "r", "lbl": "設問D"}, {"id": "E", "kind": "r", "lbl": "設問E"}, {"id": "F", "kind": "r", "lbl": "設問F"}, {"id": "G2", "kind": "r", "lbl": "設問G2"}, {"id": "G4", "kind": "r", "lbl": "設問G4"}, {"id": "H", "kind": "r", "lbl": "設問H"}, {"id": "I", "kind": "r", "lbl": "設問I"}, {"id": "J", "kind": "j", "lbl": "設問J"}, {"id": "K", "kind": "k", "lbl": "設問K"}];
+const $ = id => document.getElementById(id);
+
+function kPicked(){ return [...document.querySelectorAll('input[name=qK]:checked')].map(x=>x.value); }
+function jText(){ return $("w-J").value.trim(); }
+
+function filled(q){
+  if(q.kind === 'j') return jText().length > 0 && jText().length <= 15;
+  if(q.kind === 'k') return kPicked().length === 2;
+  return !!document.querySelector('input[name=q' + q.id + ']:checked');
+}
+function prog(){
+  let n = 0;
+  if($("sid").value.trim()) n++;
+  if($("sname").value.trim()) n++;
+  QS.forEach(q => { if(filled(q)) n++; });
+  $("pc").textContent = n;
+  $("pf").style.width = Math.round(n / 14 * 100) + "%";
+}
+function counts(){
+  $("sumc").textContent = $("sum").value.length;
+  const jl = jText().length;
+  $("jc").innerHTML = '<b>' + jl + '</b> / 15字';
+  $("jc").classList.toggle('over', jl > 15);
+  const kn = kPicked().length;
+  $("kc").innerHTML = '<b>' + kn + '</b> / 2つ選択';
+  $("kc").classList.toggle('over', kn > 2);
+}
+
+function save(){
+  try{
+    const d = { sid:$("sid").value, sname:$("sname").value, sum:$("sum").value,
+                j:$("w-J").value, k:kPicked(), a:{} };
+    QS.forEach(q => {
+      if(q.kind !== 'r') return;
+      const el = document.querySelector('input[name=q' + q.id + ']:checked');
+      if(el) d.a[q.id] = el.value;
+    });
+    localStorage.setItem(DRAFT_KEY, JSON.stringify(d));
+  }catch(e){}
+}
+function load(){
+  try{
+    const d = JSON.parse(localStorage.getItem(DRAFT_KEY) || "null");
+    if(!d) return;
+    $("sid").value = d.sid || ""; $("sname").value = d.sname || "";
+    $("sum").value = d.sum || ""; $("w-J").value = d.j || "";
+    (d.k || []).forEach(v => {
+      const el = document.querySelector('input[name=qK][value="' + v + '"]');
+      if(el) el.checked = true;
+    });
+    QS.forEach(q => {
+      if(q.kind !== 'r') return;
+      const v = d.a ? d.a[q.id] : null;
+      if(v == null) return;
+      const el = document.querySelector('input[name=q' + q.id + '][value="' + v + '"]');
+      if(el) el.checked = true;
+    });
+  }catch(e){}
+}
+
+document.addEventListener('change', e => {
+  if(e.target.type === 'radio' || e.target.type === 'checkbox'){ counts(); prog(); save(); }
+});
+["sid","sname","sum"].forEach(k => $(k).addEventListener('input', () => { counts(); prog(); save(); }));
+$("w-J").addEventListener('input', () => { counts(); prog(); save(); });
+
+function validate(){
+  const miss = [];
+  document.querySelectorAll('.card').forEach(c => c.classList.remove('bad'));
+  if(!$("sid").value.trim() || !$("sname").value.trim()){
+    $("c-id").classList.add('bad');
+    miss.push(!$("sid").value.trim() ? "識別番号" : "氏名");
+  }
+  const blank = [];
+  QS.forEach(q => {
+    if(filled(q)) return;
+    $("c-" + q.id).classList.add('bad');
+    if(q.kind === 'j'){
+      blank.push(jText().length > 15 ? "設問J（15字を超えています）" : "設問J");
+    } else if(q.kind === 'k'){
+      const n = kPicked().length;
+      blank.push(n === 0 ? "設問K" : "設問K（ちょうど2つ選んでください。現在" + n + "つ）");
+    } else {
+      blank.push(q.lbl);
+    }
+  });
+  if(blank.length) miss.push(blank.join("・"));
+  return miss;
+}
+
+let sending = false;
+$("go").addEventListener('click', async () => {
+  if(sending) return;
+  const err = $("err");
+  const miss = validate();
+  if(miss.length){
+    err.innerHTML = "<b>未入力か、条件を満たしていない項目があります。</b><br>" + miss.join(" ／ ");
+    err.classList.add('show');
+    document.querySelector('.card.bad').scrollIntoView({behavior:'smooth', block:'center'});
+    return;
+  }
+  err.classList.remove('show');
+
+  if(!GAS_URL || GAS_URL.indexOf("http") !== 0){
+    err.innerHTML = "<b>送信先が設定されていません。</b><br>管理者にご連絡ください。";
+    err.classList.add('show');
+    return;
+  }
+
+  const ORDER = ['イ','ロ','ハ','ニ','ホ','ヘ','ト'];
+  const answers = {};
+  QS.forEach(q => {
+    if(q.kind === 'j'){ answers[q.id] = jText(); }
+    else if(q.kind === 'k'){
+      answers[q.id] = kPicked().sort((a,b)=>ORDER.indexOf(a)-ORDER.indexOf(b)).join(',');
+    }
+    else { answers[q.id] = document.querySelector('input[name=q' + q.id + ']:checked').value; }
+  });
+  const payload = {
+    exam: EXAM,
+    sid: $("sid").value.trim(),
+    sname: $("sname").value.trim(),
+    answers: answers,
+    summary: $("sum").value.trim(),
+    ua: navigator.userAgent.slice(0,180)
+  };
+
+  sending = true;
+  const go = $("go");
+  go.disabled = true;
+  go.innerHTML = '<span class="spin"></span>送信しています…';
+
+  try{
+    const res = await fetch(GAS_URL, { method:'POST', body: JSON.stringify(payload) });
+    const data = await res.json();
+    if(!data || data.ok !== true) throw new Error(data && data.error ? data.error : 'unknown');
+    try{ localStorage.removeItem(DRAFT_KEY); }catch(e){}
+    showResult(payload, data);
+  }catch(e){
+    sending = false;
+    go.disabled = false;
+    go.textContent = "解答を送信する";
+    err.innerHTML = "<b>送信に失敗しました。</b><br>通信状況を確認して、もう一度お試しください。" +
+      "何度試しても送れない場合は、入力内容をそのままにして塾までご連絡ください。";
+    err.classList.add('show');
+  }
+});
+
+function showResult(p, d){
+  document.querySelectorAll('.card, .send, .grp, .prog').forEach(el => el.style.display='none');
+  const no = (d && d.receipt) ? "　／　受付番号 " + d.receipt : "";
+  $("rwho").textContent = p.sname + "さん（" + p.sid + "）／ 学習院大学 2021 英語 大問1" + no;
+  $("result").classList.add('show');
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+load(); counts(); prog();
+</script>
+</body>
+</html>

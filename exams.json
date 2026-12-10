@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-02",
+ "updated": "2026-12-10",
  "exams": {
   "tottori-2025-q1": {
    "sheet": "鳥取2025大問1",
@@ -822,6 +822,261 @@
      "choices": [],
      "why": {
       "": "足りない語は to。continue to ensure の to が配られていない。so that S can V（〜できるように）の形を見抜けるかが分かれ目。"
+     }
+    }
+   ]
+  },
+  "gakushuin-2021-q1": {
+   "sheet": "学習院2021大問1",
+   "title": "学習院大学 2021 ／ 英語 大問1",
+   "source": "循環型経済とバングラデシュ（The Independent より改変）",
+   "lesson": "gakushuin-university-2021-english-q1-full.html",
+   "form": "gakushuin-university-2021-english-q1-form.html",
+   "kind": "choice",
+   "cols": {
+    "ts": 1,
+    "sid": 2,
+    "sname": 3,
+    "nCorrect": 4,
+    "rate": 5,
+    "ansBase": 6,
+    "okBase": 18,
+    "summary": 30,
+    "status": 31,
+    "ua": 32
+   },
+   "headers": [
+    "送信日時",
+    "識別番号",
+    "氏名",
+    "正答数",
+    "正答率",
+    "回答A",
+    "回答B",
+    "回答C",
+    "回答D",
+    "回答E",
+    "回答F",
+    "回答G2番目",
+    "回答G4番目",
+    "回答H",
+    "回答I",
+    "回答J記述",
+    "回答K内容一致",
+    "正誤A",
+    "正誤B",
+    "正誤C",
+    "正誤D",
+    "正誤E",
+    "正誤F",
+    "正誤G2番目",
+    "正誤G4番目",
+    "正誤H",
+    "正誤I",
+    "正誤J記述",
+    "正誤K内容一致",
+    "言語化（任意）",
+    "採点ステータス",
+    "UA"
+   ],
+   "questions": [
+    {
+     "id": "A",
+     "answer": "イ",
+     "ask": "下線部(1) that is never the case の意味に最も近いもの",
+     "choices": [
+      "Not all our waste disappears in the landfills.",
+      "Our knowledge of waste disposal is not entirely wrong.",
+      "Our waste does not necessarily reach the landfills.",
+      "We never consider where our waste goes."
+     ],
+     "why": {
+      "ロ": "本文は直前で A common misunderstanding（よくある誤解）と言い切っている。擁護する内容は文脈と逆。",
+      "ハ": "否定されているのは「埋め立て地に着く」ではなく「着いた途端に消える」のほう。否定の矛先がずれている。",
+      "ニ": "3文前の Most people don't give much thought を受けたつもりの誤答。指示語は直前の that節を取る。"
+     }
+    },
+    {
+     "id": "B",
+     "answer": "ニ",
+     "ask": "下線部(2) our economy has been 'linear' が指す内容（①→②→③→④）",
+     "choices": [
+      "consuming → using resources → reusing → disposing",
+      "disposing → consuming → manufacturing → reusing",
+      "manufacturing → reusing → consuming → using resources",
+      "using resources → manufacturing → consuming → disposing"
+     ],
+     "why": {
+      "イ": "③に reusing がある。直線型経済とは再利用をしない経済のこと。順序も逆転している。",
+      "ロ": "④が reusing。最後が再利用なら循環型であって直線型ではない。順序もありえない。",
+      "ハ": "②が reusing。資源の使用が最後に来ており、原料から始まるという本文の説明と合わない。"
+     }
+    },
+    {
+     "id": "C",
+     "answer": "ハ",
+     "ask": "下線部(3) This simply can't work long term. の This が指すもの",
+     "choices": [
+      "Our environment",
+      "Poisonous waste",
+      "The linear economy",
+      "Using any waste"
+     ],
+     "why": {
+      "イ": "「環境が長期的に機能しない」では意味をなさない。work の主語になれない。",
+      "ロ": "最も多い誤答。直前の文末が poisonous waste なので近いが、「有害廃棄物が機能しない」は成立しない。",
+      "ニ": "第3段落のCEの説明を先取りした誤答。第2段落の時点では出ていないうえ、文章全体と矛盾する。"
+     }
+    },
+    {
+     "id": "D",
+     "answer": "ニ",
+     "ask": "空所（Ｘ）に入る語句",
+     "choices": [
+      "If",
+      "Since",
+      "When",
+      "Whereas"
+     ],
+     "why": {
+      "イ": "前半は現在完了で書かれた過去の事実。すでに起きたことに if を付けると条件にならない。",
+      "ロ": "「捨ててきたので捨てない」では因果が飛ぶ。前半と後半が逆向きだという点を見ていない。",
+      "ハ": "最も紛らわしい。だが previously と with a CE approach という対比の目印が立っている以上、対比の語を選ぶ。"
+     }
+    },
+    {
+     "id": "E",
+     "answer": "ハ",
+     "ask": "下線部(4) In this way の意味に最も近いもの",
+     "choices": [
+      "By designing previously thrown away waste",
+      "By producing and selling as many products as possible",
+      "By reusing waste products or resources",
+      "By throwing away waste"
+     ],
+     "why": {
+      "イ": "本文の design の対象は廃棄物ではなく製品。「捨てられた廃棄物を設計する」は意味をなさない。",
+      "ロ": "大量に作って売るのは第2段落で批判された直線型経済そのもの。CEと正反対。",
+      "ニ": "直前の文が not disposed of と明確に否定している。not を見落とすと選んでしまう。"
+     }
+    },
+    {
+     "id": "F",
+     "answer": "イ",
+     "ask": "下線部(5) contribute の意味",
+     "choices": [
+      "account for",
+      "give to",
+      "help out",
+      "reduce by"
+     ],
+     "why": {
+      "ロ": "contribute to なら成立したが、本文に to はない。give to は与える相手が必要。",
+      "ハ": "段落は pollute、destroy、concern とマイナスの語で構成されている。符号が逆。",
+      "ニ": "プラスチックは汚染の原因として挙げられている。廃棄物を減らす側ではない。"
+     }
+    },
+    {
+     "id": "G2",
+     "answer": "ロ",
+     "ask": "下線部(6) を並べ替えたとき、2番目に来る語",
+     "choices": [
+      "a",
+      "few",
+      "follow",
+      "practices",
+      "that"
+     ],
+     "why": {
+      "イ": "a は1番目。a few でひとまとまりになる。",
+      "ハ": "follow は5番目。空所の後ろの a CE approach を目的語に取る。",
+      "ニ": "practices は3番目。a few practices というかたまりになる。",
+      "ホ": "that は4番目。practices を先行詞にする関係代名詞。"
+     }
+    },
+    {
+     "id": "G4",
+     "answer": "ホ",
+     "ask": "下線部(6) を並べ替えたとき、4番目に来る語",
+     "choices": [
+      "a",
+      "few",
+      "follow",
+      "practices",
+      "that"
+     ],
+     "why": {
+      "イ": "a は1番目。",
+      "ロ": "few は2番目。",
+      "ハ": "follow は5番目。空所の後ろにつながる他動詞。",
+      "ニ": "practices は3番目。"
+     }
+    },
+    {
+     "id": "H",
+     "answer": "ハ",
+     "ask": "下線部(7) an environment-friendly circular one の言い換え",
+     "choices": [
+      "a system to change important roles in Bangladesh",
+      "a system to maintain the current legal framework",
+      "a system to promote the elimination of waste",
+      "a system to provide technological support"
+     ],
+     "why": {
+      "イ": "同じ文の play an important role と changing から語を拾っただけ。システムが役割を変えるという話ではない。",
+      "ロ": "本文は existing production system を changing する話。maintain は正反対で、対象も法的枠組みにすり替わっている。",
+      "ニ": "技術的支援はシステムを変えるための手段であって、変えた先のシステムそのものではない。"
+     }
+    },
+    {
+     "id": "I",
+     "answer": "ロ",
+     "ask": "空所（Ｙ）に入る語句",
+     "choices": [
+      "developed",
+      "developing",
+      "development",
+      "having developed"
+     ],
+     "why": {
+      "イ": "前半にすでに developed がある。同じ語では自分自身と比べることになる。",
+      "ハ": "名詞。国が「発展」として知られる、では意味をなさない。",
+      "ニ": "完了の分詞。are known as の後ろで国の種類を表す呼び名にはならない。"
+     }
+    },
+    {
+     "id": "J",
+     "type": "text",
+     "answer": "母なる大地を元通りにさせない",
+     "accept": [
+      "母なる大地を元通りにしない",
+      "地球を元通りにさせない",
+      "地球を元通りにしない",
+      "地球を元の状態に戻さない",
+      "母なる大地を元の状態に戻さない",
+      "地球を元に戻さない",
+      "母なる大地を元に戻さない",
+      "地球を回復させない",
+      "母なる大地を回復させない",
+      "母なる地球を回復させない"
+     ],
+     "ask": "下線部(8) の her が指すものを明らかにして、句読点を含め15字以内の日本語に訳す。『私たちがCEアプローチをとって〔　　〕限り』の〔　〕に入る部分だけを書くこと。",
+     "choices": [],
+     "why": {
+      "": "her を「彼女」のままにしない（指示語を明らかにせよという指示）。help ... back は「元通りにする」。unless に対応して否定形で終える。15字以内。"
+     }
+    },
+    {
+     "id": "K",
+     "type": "text",
+     "answer": "イ,ホ",
+     "accept": [
+      "ホ,イ"
+     ],
+     "ask": "本文の内容と一致するものを2つ選ぶ（イ〜ト）",
+     "choices": [],
+     "why": {
+      "": "（ロ）は all が言い過ぎ、（ハ）は目的の反転、（ニ）（ト）は本文に記述なし、（ヘ）は第6段落と正反対。"
      }
     }
    ]
