@@ -376,6 +376,29 @@ function renderStats(){
     const ans = [].concat(p.answer || []);
     const isAns = L => ans.indexOf(L) >= 0;
 
+    /* 選択肢の記号は大問ごとに違う（A〜 / イロハ〜 / 1〜）。
+       正解と実際の提出値から、その設問で使われている体系を判定する */
+    function labelsFor(p){
+      const KANA=['イ','ロ','ハ','ニ','ホ','ヘ','ト','チ'];
+      const ALPHA=['A','B','C','D','E','F','G','H'];
+      const NUM=['1','2','3','4','5','6','7','8'];
+      const seen=[].concat(p.answer||[], Object.keys(p.dist||{}),
+        (DATA.students||[]).map(s=>(s.ans||{})[p.id]).filter(Boolean)).map(String);
+      if(seen.some(x=>KANA.indexOf(x)>=0)) return KANA;
+      if(seen.some(x=>ALPHA.indexOf(x)>=0)) return ALPHA;
+      if(seen.some(x=>NUM.indexOf(x)>=0))  return NUM;
+      return DATA.exam.kind==='choice' ? ALPHA : NUM;
+    }
+    /* 人数は提出データから数え直す。GAS 側の集計は記号体系が合わないことがある */
+    function distFor(p){
+      const d={};
+      (DATA.students||[]).forEach(s=>{
+        const a=(s.ans||{})[p.id];
+        if(a!==undefined && a!==null && a!=='') d[a]=(d[a]||0)+1;
+      });
+      return Object.keys(d).length ? d : Object.assign({}, p.dist||{});
+    }
+
     if(p.type === 'text'){
       /* 記述（整序・短答）。選択肢がないので、実際に書かれた答案を多い順に並べる */
       const tot = s.n || 1;
@@ -400,18 +423,18 @@ function renderStats(){
       return;
     }
 
-    const labels = DATA.exam.kind === 'choice'
-      ? ['A','B','C','D','E','F','G','H'] : ['1','2','3','4','5','6','7','8'];
+    const labels = labelsFor(p);
+    const dist = distFor(p);
     const tot = s.n || 1;
     h.push(`<div class="card">
       <h3>設問${esc(p.id)}　正答率 ${pct(p.rate)}%　（正解 ${esc(ans.join('・'))}）</h3>
       ${q.ask ? `<p class="ask">${esc(q.ask)}</p>` : ''}
       <div class="meter">` +
       (q.choices||[]).map((t,i)=>{
-        const L = labels[i], c = (p.dist||{})[L] || 0, v = c/tot;
+        const L = labels[i], c = dist[L] || 0, v = c/tot;
         const why = (q.why||{})[L];
         return `<div class="meter-r">
-            <div class="ml"><em>${L}</em>${isAns(L)?'<span class="ok">正解</span> ':''}${esc(String(t).slice(0,46))}</div>
+            <div class="ml"><em>${L}</em>${isAns(L)?'<span class="ok">正解</span> ':''}${esc(String(t).slice(0,120))}</div>
             <div class="mb"><div class="mf ${isAns(L)?'':'low'}" style="width:${pct(v)}%"></div></div>
             <div class="mv">${c}人 ${pct(v)}%</div></div>` +
           (!isAns(L) && c > 0 && why ? `<p class="whyline">${esc(why)}</p>` : '');
