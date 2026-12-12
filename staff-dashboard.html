@@ -376,28 +376,6 @@ function renderStats(){
     const ans = [].concat(p.answer || []);
     const isAns = L => ans.indexOf(L) >= 0;
 
-    /* 選択肢の記号は大問ごとに違う（A〜 / イロハ〜 / 1〜）。
-       正解と実際の提出値から、その設問で使われている体系を判定する */
-    function labelsFor(p){
-      const KANA=['イ','ロ','ハ','ニ','ホ','ヘ','ト','チ'];
-      const ALPHA=['A','B','C','D','E','F','G','H'];
-      const NUM=['1','2','3','4','5','6','7','8'];
-      const seen=[].concat(p.answer||[], Object.keys(p.dist||{}),
-        (DATA.students||[]).map(s=>(s.ans||{})[p.id]).filter(Boolean)).map(String);
-      if(seen.some(x=>KANA.indexOf(x)>=0)) return KANA;
-      if(seen.some(x=>ALPHA.indexOf(x)>=0)) return ALPHA;
-      if(seen.some(x=>NUM.indexOf(x)>=0))  return NUM;
-      return DATA.exam.kind==='choice' ? ALPHA : NUM;
-    }
-    /* 人数は提出データから数え直す。GAS 側の集計は記号体系が合わないことがある */
-    function distFor(p){
-      const d={};
-      (DATA.students||[]).forEach(s=>{
-        const a=(s.ans||{})[p.id];
-        if(a!==undefined && a!==null && a!=='') d[a]=(d[a]||0)+1;
-      });
-      return Object.keys(d).length ? d : Object.assign({}, p.dist||{});
-    }
 
     if(p.type === 'text'){
       /* 記述（整序・短答）。選択肢がないので、実際に書かれた答案を多い順に並べる */
@@ -444,6 +422,30 @@ function renderStats(){
   $('v-stats').innerHTML = h.join('');
 }
 
+/* 選択肢の記号は大問ごとに違う（A〜 / イロハ〜 / 1〜）。
+   正解と実際の提出値から、その設問で使われている体系を判定する。
+   集計画面と生徒カルテの両方で使う */
+function labelsFor(p){
+  const KANA=['イ','ロ','ハ','ニ','ホ','ヘ','ト','チ'];
+  const ALPHA=['A','B','C','D','E','F','G','H'];
+  const NUM=['1','2','3','4','5','6','7','8'];
+  const seen=[].concat(p.answer||[], Object.keys(p.dist||{}),
+    (DATA.students||[]).map(s=>(s.ans||{})[p.id]).filter(Boolean)).map(String);
+  if(seen.some(x=>KANA.indexOf(x)>=0)) return KANA;
+  if(seen.some(x=>ALPHA.indexOf(x)>=0)) return ALPHA;
+  if(seen.some(x=>NUM.indexOf(x)>=0))  return NUM;
+  return (DATA.exam||{}).kind==='choice' ? ALPHA : NUM;
+}
+/* 人数は提出データから数え直す。GAS 側の集計は記号体系が合わないことがある */
+function distFor(p){
+  const d={};
+  (DATA.students||[]).forEach(s=>{
+    const a=(s.ans||{})[p.id];
+    if(a!==undefined && a!==null && a!=='') d[a]=(d[a]||0)+1;
+  });
+  return Object.keys(d).length ? d : Object.assign({}, p.dist||{});
+}
+
 /* ================= 生徒カルテ ================= */
 function openCard(s){
   if(!s) return;
@@ -468,7 +470,21 @@ function openCard(s){
       return;
     }
     const a = s.ans[q.id], ok = s.ok[q.id], ans = [].concat(q.answer||[]);
-    const labels = DATA.exam.kind === 'choice' ? ['A','B','C','D'] : ['1','2','3','4','5','6','7','8'];
+
+    if(q.type === 'text'){
+      /* 記述・整序・複数選択。生徒が実際に書いたものをそのまま見せる */
+      h.push(`<div class="qb"><div class="qb-h"><b>設問${esc(q.id)}</b>
+        <span class="pill ${ok?'ok':'no'}">${ok?'正解':'誤答'}</span>
+        <span class="bar2"><span class="eb o">正解 ${esc(ans.join('・'))}</span></span></div>
+        <div class="qb-b">
+          ${q.ask ? `<p class="mini">${esc(q.ask)}</p>` : ''}
+          <div class="at">${esc(a || '（無回答）')}</div>
+          ${!ok && (q.why||{})[''] ? `<div class="ac">${esc(q.why[''])}</div>` : ''}
+        </div></div>`);
+      return;
+    }
+
+    const labels = labelsFor(q);
     const picked = (q.choices||[])[labels.indexOf(String(a))] || '';
     h.push(`<div class="qb"><div class="qb-h"><b>設問${esc(q.id)}</b>
       <span class="pill ${ok?'ok':'no'}">${esc(a||'—')}　${ok?'正解':'誤答'}</span>
