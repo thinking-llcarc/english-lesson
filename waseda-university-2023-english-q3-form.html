@@ -149,6 +149,60 @@ button.go[disabled]{opacity:.45;cursor:default;transform:none;}
   font-size:12.6px;line-height:1.85;color:var(--ink);}
 .hintbox b{color:var(--navy-ink);}
 
+
+/* ===== 解答フォーム UIキット ===== */
+
+/* 選択したものが、指を離しても一目で分かるようにする */
+label.op,label.opt-row{transition:border-color .12s,background .12s,box-shadow .12s;}
+label.op.on,label.opt-row.on{border-color:var(--gold);background:var(--gold-soft);
+  box-shadow:inset 0 0 0 1px var(--gold);}
+label.op.on .lt,label.opt-row.on .lt{color:var(--navy-ink);font-weight:600;}
+label.op.on::after,label.opt-row.on::after{content:'✓';flex:0 0 auto;align-self:center;margin-left:auto;
+  padding-left:10px;color:var(--gold-d);font-weight:700;font-size:16px;line-height:1;}
+
+/* キーボードでも、今どこにいるかが見えるように（入力欄は視覚的に隠してあるため） */
+label.op:focus-within,label.opt-row:focus-within{border-color:var(--gold);
+  box-shadow:0 0 0 3px rgba(184,149,74,.30);}
+
+/* スマホでは押せる面積を広げる */
+@media (max-width:560px){
+  label.op,label.opt-row{padding:13px 12px;}
+  label.op .ln{width:24px;height:24px;}
+}
+
+/* 回答済みの設問に印をつけて、残りが見えるようにする */
+.card.done > .qh .qn::after{content:'✓';margin-left:7px;color:#9fe3c8;font-weight:700;}
+.card.done{border-color:#d9e6df;}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .card.done{border-color:#2c4a3e;}
+}
+
+/* 未回答の設問へ飛ぶボタン */
+.jumpnext{position:fixed;right:16px;bottom:18px;z-index:60;border:none;cursor:pointer;
+  background:var(--navy);color:#f2eee2;font-family:"Noto Sans JP",sans-serif;
+  font-weight:700;font-size:13px;letter-spacing:.03em;padding:11px 17px;border-radius:999px;
+  box-shadow:0 6px 20px rgba(22,38,63,.30);display:none;align-items:center;gap:8px;}
+.jumpnext.show{display:inline-flex;}
+.jumpnext b{font-family:"Zilla Slab",serif;color:var(--gold);font-size:14px;}
+.jumpnext:hover{background:var(--navy-ink);}
+@media (max-width:560px){.jumpnext{right:12px;bottom:12px;padding:10px 15px;font-size:12.5px;}}
+
+/* 下書きが保存されたことを知らせる */
+.savedtip{position:fixed;left:50%;transform:translateX(-50%);bottom:20px;z-index:61;
+  background:var(--navy-ink);color:#f2eee2;font-size:12.5px;letter-spacing:.03em;
+  padding:9px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s;
+  box-shadow:0 6px 18px rgba(0,0,0,.22);}
+.savedtip.show{opacity:.95;}
+
+/* 進捗バーは上に貼り付いたままにして、残り数が常に見えるようにする */
+.prog{backdrop-filter:saturate(1.2) blur(6px);}
+.prog::after{content:'';display:block;height:1px;background:var(--line);margin-top:10px;opacity:.6;}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto !important;}
+  label.op,label.opt-row,.prog-fill,.savedtip{transition:none !important;}
+}
+
 </style>
 </head>
 <body>
@@ -178,62 +232,62 @@ button.go[disabled]{opacity:.45;cursor:default;transform:none;}
   <div class="grp"><span class="gl">設問1</span><span class="gd">空所（i）〜（iii）を埋めるのにもっとも適当なもの</span><span class="gline"></span></div>
   <div class="card" id="c-1_i">
     <div class="qh"><span class="qn">設問1(i)</span><div class="qt">A price change would typically be ( i ) a serving of humble pie.</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q1_i" value="A"><span class="ol">(a)</span><span class="ot">accompanied by</span></label><label class="op"><input type="radio" name="q1_i" value="B"><span class="ol">(b)</span><span class="ot">disgraced by</span></label><label class="op"><input type="radio" name="q1_i" value="C"><span class="ol">(c)</span><span class="ot">known for</span></label><label class="op"><input type="radio" name="q1_i" value="D"><span class="ol">(d)</span><span class="ot">welcomed with</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q1_i" value="A"><span class="ln">(a)</span><span class="lt">accompanied by</span></label><label class="op"><input type="radio" name="q1_i" value="B"><span class="ln">(b)</span><span class="lt">disgraced by</span></label><label class="op"><input type="radio" name="q1_i" value="C"><span class="ln">(c)</span><span class="lt">known for</span></label><label class="op"><input type="radio" name="q1_i" value="D"><span class="ln">(d)</span><span class="lt">welcomed with</span></label></div>
   </div>
   <div class="card" id="c-1_ii">
     <div class="qh"><span class="qn">設問1(ii)</span><div class="qt">( ii ) to acknowledge it was being less contrite than some might expect, it published a separate newspaper ad ...</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q1_ii" value="A"><span class="ol">(a)</span><span class="ot">As expected</span></label><label class="op"><input type="radio" name="q1_ii" value="B"><span class="ol">(b)</span><span class="ot">As if</span></label><label class="op"><input type="radio" name="q1_ii" value="C"><span class="ol">(c)</span><span class="ot">If ever</span></label><label class="op"><input type="radio" name="q1_ii" value="D"><span class="ol">(d)</span><span class="ot">If not</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q1_ii" value="A"><span class="ln">(a)</span><span class="lt">As expected</span></label><label class="op"><input type="radio" name="q1_ii" value="B"><span class="ln">(b)</span><span class="lt">As if</span></label><label class="op"><input type="radio" name="q1_ii" value="C"><span class="ln">(c)</span><span class="lt">If ever</span></label><label class="op"><input type="radio" name="q1_ii" value="D"><span class="ln">(d)</span><span class="lt">If not</span></label></div>
   </div>
   <div class="card" id="c-1_iii">
     <div class="qh"><span class="qn">設問1(iii)</span><div class="qt">... put up signs to show its ( iii ) raising the price of everything on its menu by 7 cents.</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q1_iii" value="A"><span class="ol">(a)</span><span class="ot">compensation for</span></label><label class="op"><input type="radio" name="q1_iii" value="B"><span class="ol">(b)</span><span class="ot">inaccuracy in</span></label><label class="op"><input type="radio" name="q1_iii" value="C"><span class="ol">(c)</span><span class="ot">remorse for</span></label><label class="op"><input type="radio" name="q1_iii" value="D"><span class="ol">(d)</span><span class="ot">surprise at</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q1_iii" value="A"><span class="ln">(a)</span><span class="lt">compensation for</span></label><label class="op"><input type="radio" name="q1_iii" value="B"><span class="ln">(b)</span><span class="lt">inaccuracy in</span></label><label class="op"><input type="radio" name="q1_iii" value="C"><span class="ln">(c)</span><span class="lt">remorse for</span></label><label class="op"><input type="radio" name="q1_iii" value="D"><span class="ln">(d)</span><span class="lt">surprise at</span></label></div>
   </div>
   <div class="grp"><span class="gl">設問2</span><span class="gd">下線部（1）〜（3）の意味にもっとも近いもの</span><span class="gline"></span></div>
   <div class="card" id="c-2_1">
     <div class="qh"><span class="qn">設問2(1)</span><div class="qt">Conversations ... are (1)littered with habitual apologies for trivial inconveniences.</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q2_1" value="A"><span class="ol">(a)</span><span class="ot">burdened</span></label><label class="op"><input type="radio" name="q2_1" value="B"><span class="ol">(b)</span><span class="ot">concerned</span></label><label class="op"><input type="radio" name="q2_1" value="C"><span class="ol">(c)</span><span class="ot">scattered</span></label><label class="op"><input type="radio" name="q2_1" value="D"><span class="ol">(d)</span><span class="ot">trashed</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q2_1" value="A"><span class="ln">(a)</span><span class="lt">burdened</span></label><label class="op"><input type="radio" name="q2_1" value="B"><span class="ln">(b)</span><span class="lt">concerned</span></label><label class="op"><input type="radio" name="q2_1" value="C"><span class="ln">(c)</span><span class="lt">scattered</span></label><label class="op"><input type="radio" name="q2_1" value="D"><span class="ln">(d)</span><span class="lt">trashed</span></label></div>
   </div>
   <div class="card" id="c-2_2">
     <div class="qh"><span class="qn">設問2(2)</span><div class="qt">... it was being less (2)contrite than some might expect ...</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q2_2" value="A"><span class="ol">(a)</span><span class="ot">courteous</span></label><label class="op"><input type="radio" name="q2_2" value="B"><span class="ol">(b)</span><span class="ot">forceful</span></label><label class="op"><input type="radio" name="q2_2" value="C"><span class="ol">(c)</span><span class="ot">regretful</span></label><label class="op"><input type="radio" name="q2_2" value="D"><span class="ol">(d)</span><span class="ot">sincere</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q2_2" value="A"><span class="ln">(a)</span><span class="lt">courteous</span></label><label class="op"><input type="radio" name="q2_2" value="B"><span class="ln">(b)</span><span class="lt">forceful</span></label><label class="op"><input type="radio" name="q2_2" value="C"><span class="ln">(c)</span><span class="lt">regretful</span></label><label class="op"><input type="radio" name="q2_2" value="D"><span class="ln">(d)</span><span class="lt">sincere</span></label></div>
   </div>
   <div class="card" id="c-2_3">
     <div class="qh"><span class="qn">設問2(3)</span><div class="qt">Instead of an apology, one (3)go-to strategy when raising prices is to ask for customers&#x27; &quot;understanding.&quot;</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q2_3" value="A"><span class="ol">(a)</span><span class="ot">aggressive</span></label><label class="op"><input type="radio" name="q2_3" value="B"><span class="ol">(b)</span><span class="ot">innovative</span></label><label class="op"><input type="radio" name="q2_3" value="C"><span class="ol">(c)</span><span class="ot">reliable</span></label><label class="op"><input type="radio" name="q2_3" value="D"><span class="ol">(d)</span><span class="ot">special</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q2_3" value="A"><span class="ln">(a)</span><span class="lt">aggressive</span></label><label class="op"><input type="radio" name="q2_3" value="B"><span class="ln">(b)</span><span class="lt">innovative</span></label><label class="op"><input type="radio" name="q2_3" value="C"><span class="ln">(c)</span><span class="lt">reliable</span></label><label class="op"><input type="radio" name="q2_3" value="D"><span class="ln">(d)</span><span class="lt">special</span></label></div>
   </div>
   <div class="grp"><span class="gl">設問3</span><span class="gd">（あ）〜（え）を埋めるのにもっとも適当なもの。各選択肢は一度しか使えない</span><span class="gline"></span></div>
   <div class="card" id="c-3_あ">
     <div class="qh"><span class="qn">設問3(あ)</span><div class="qt">( あ ), even for small issues such as failing to answer the phone quickly.</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q3_あ" value="A"><span class="ol">(a)</span><span class="ot">Apologies are an expected part of basic manners in Japan</span></label><label class="op"><input type="radio" name="q3_あ" value="B"><span class="ol">(b)</span><span class="ot">Apologies are no longer considered admirable social etiquette in Japan</span></label><label class="op"><input type="radio" name="q3_あ" value="C"><span class="ol">(c)</span><span class="ot">Businesses routinely apologize to customers</span></label><label class="op"><input type="radio" name="q3_あ" value="D"><span class="ol">(d)</span><span class="ot">Companies are now trying their best to lower their prices</span></label><label class="op"><input type="radio" name="q3_あ" value="E"><span class="ol">(e)</span><span class="ot">Companies are still making efforts to be sensitive</span></label><label class="op"><input type="radio" name="q3_あ" value="F"><span class="ol">(f)</span><span class="ot">It&#x27;s even considered good manners to apologize for problems that aren&#x27;t your fault</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q3_あ" value="A"><span class="ln">(a)</span><span class="lt">Apologies are an expected part of basic manners in Japan</span></label><label class="op"><input type="radio" name="q3_あ" value="B"><span class="ln">(b)</span><span class="lt">Apologies are no longer considered admirable social etiquette in Japan</span></label><label class="op"><input type="radio" name="q3_あ" value="C"><span class="ln">(c)</span><span class="lt">Businesses routinely apologize to customers</span></label><label class="op"><input type="radio" name="q3_あ" value="D"><span class="ln">(d)</span><span class="lt">Companies are now trying their best to lower their prices</span></label><label class="op"><input type="radio" name="q3_あ" value="E"><span class="ln">(e)</span><span class="lt">Companies are still making efforts to be sensitive</span></label><label class="op"><input type="radio" name="q3_あ" value="F"><span class="ln">(f)</span><span class="lt">It&#x27;s even considered good manners to apologize for problems that aren&#x27;t your fault</span></label></div>
   </div>
   <div class="card" id="c-3_い">
     <div class="qh"><span class="qn">設問3(い)</span><div class="qt">( い ), where work colleagues might see you as inconsiderate if you don&#x27;t apologize for taking a vacation.</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q3_い" value="A"><span class="ol">(a)</span><span class="ot">Apologies are an expected part of basic manners in Japan</span></label><label class="op"><input type="radio" name="q3_い" value="B"><span class="ol">(b)</span><span class="ot">Apologies are no longer considered admirable social etiquette in Japan</span></label><label class="op"><input type="radio" name="q3_い" value="C"><span class="ol">(c)</span><span class="ot">Businesses routinely apologize to customers</span></label><label class="op"><input type="radio" name="q3_い" value="D"><span class="ol">(d)</span><span class="ot">Companies are now trying their best to lower their prices</span></label><label class="op"><input type="radio" name="q3_い" value="E"><span class="ol">(e)</span><span class="ot">Companies are still making efforts to be sensitive</span></label><label class="op"><input type="radio" name="q3_い" value="F"><span class="ol">(f)</span><span class="ot">It&#x27;s even considered good manners to apologize for problems that aren&#x27;t your fault</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q3_い" value="A"><span class="ln">(a)</span><span class="lt">Apologies are an expected part of basic manners in Japan</span></label><label class="op"><input type="radio" name="q3_い" value="B"><span class="ln">(b)</span><span class="lt">Apologies are no longer considered admirable social etiquette in Japan</span></label><label class="op"><input type="radio" name="q3_い" value="C"><span class="ln">(c)</span><span class="lt">Businesses routinely apologize to customers</span></label><label class="op"><input type="radio" name="q3_い" value="D"><span class="ln">(d)</span><span class="lt">Companies are now trying their best to lower their prices</span></label><label class="op"><input type="radio" name="q3_い" value="E"><span class="ln">(e)</span><span class="lt">Companies are still making efforts to be sensitive</span></label><label class="op"><input type="radio" name="q3_い" value="F"><span class="ln">(f)</span><span class="lt">It&#x27;s even considered good manners to apologize for problems that aren&#x27;t your fault</span></label></div>
   </div>
   <div class="card" id="c-3_う">
     <div class="qh"><span class="qn">設問3(う)</span><div class="qt">( う ). In the early stages of the Covid-19 pandemic, the head of the national soccer association said he was &quot;deeply sorry ...&quot; by catching the virus.</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q3_う" value="A"><span class="ol">(a)</span><span class="ot">Apologies are an expected part of basic manners in Japan</span></label><label class="op"><input type="radio" name="q3_う" value="B"><span class="ol">(b)</span><span class="ot">Apologies are no longer considered admirable social etiquette in Japan</span></label><label class="op"><input type="radio" name="q3_う" value="C"><span class="ol">(c)</span><span class="ot">Businesses routinely apologize to customers</span></label><label class="op"><input type="radio" name="q3_う" value="D"><span class="ol">(d)</span><span class="ot">Companies are now trying their best to lower their prices</span></label><label class="op"><input type="radio" name="q3_う" value="E"><span class="ol">(e)</span><span class="ot">Companies are still making efforts to be sensitive</span></label><label class="op"><input type="radio" name="q3_う" value="F"><span class="ol">(f)</span><span class="ot">It&#x27;s even considered good manners to apologize for problems that aren&#x27;t your fault</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q3_う" value="A"><span class="ln">(a)</span><span class="lt">Apologies are an expected part of basic manners in Japan</span></label><label class="op"><input type="radio" name="q3_う" value="B"><span class="ln">(b)</span><span class="lt">Apologies are no longer considered admirable social etiquette in Japan</span></label><label class="op"><input type="radio" name="q3_う" value="C"><span class="ln">(c)</span><span class="lt">Businesses routinely apologize to customers</span></label><label class="op"><input type="radio" name="q3_う" value="D"><span class="ln">(d)</span><span class="lt">Companies are now trying their best to lower their prices</span></label><label class="op"><input type="radio" name="q3_う" value="E"><span class="ln">(e)</span><span class="lt">Companies are still making efforts to be sensitive</span></label><label class="op"><input type="radio" name="q3_う" value="F"><span class="ln">(f)</span><span class="lt">It&#x27;s even considered good manners to apologize for problems that aren&#x27;t your fault</span></label></div>
   </div>
   <div class="card" id="c-3_え">
     <div class="qh"><span class="qn">設問3(え)</span><div class="qt">( え ). Instead of an apology, one go-to strategy when raising prices is to ask for customers&#x27; &quot;understanding.&quot;</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q3_え" value="A"><span class="ol">(a)</span><span class="ot">Apologies are an expected part of basic manners in Japan</span></label><label class="op"><input type="radio" name="q3_え" value="B"><span class="ol">(b)</span><span class="ot">Apologies are no longer considered admirable social etiquette in Japan</span></label><label class="op"><input type="radio" name="q3_え" value="C"><span class="ol">(c)</span><span class="ot">Businesses routinely apologize to customers</span></label><label class="op"><input type="radio" name="q3_え" value="D"><span class="ol">(d)</span><span class="ot">Companies are now trying their best to lower their prices</span></label><label class="op"><input type="radio" name="q3_え" value="E"><span class="ol">(e)</span><span class="ot">Companies are still making efforts to be sensitive</span></label><label class="op"><input type="radio" name="q3_え" value="F"><span class="ol">(f)</span><span class="ot">It&#x27;s even considered good manners to apologize for problems that aren&#x27;t your fault</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q3_え" value="A"><span class="ln">(a)</span><span class="lt">Apologies are an expected part of basic manners in Japan</span></label><label class="op"><input type="radio" name="q3_え" value="B"><span class="ln">(b)</span><span class="lt">Apologies are no longer considered admirable social etiquette in Japan</span></label><label class="op"><input type="radio" name="q3_え" value="C"><span class="ln">(c)</span><span class="lt">Businesses routinely apologize to customers</span></label><label class="op"><input type="radio" name="q3_え" value="D"><span class="ln">(d)</span><span class="lt">Companies are now trying their best to lower their prices</span></label><label class="op"><input type="radio" name="q3_え" value="E"><span class="ln">(e)</span><span class="lt">Companies are still making efforts to be sensitive</span></label><label class="op"><input type="radio" name="q3_え" value="F"><span class="ln">(f)</span><span class="lt">It&#x27;s even considered good manners to apologize for problems that aren&#x27;t your fault</span></label></div>
   </div>
   <div class="grp"><span class="gl">設問4</span><span class="gd">本文の内容に合うもの</span><span class="gline"></span></div>
   <div class="card" id="c-4_1">
     <div class="qh"><span class="qn">設問4-1</span><div class="qt">What did a well-known Japanese popsicle maker do when it increased its sales price a few years ago?</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q4_1" value="A"><span class="ol">(a)</span><span class="ot">Executives and workers apologized in succession to TV viewers.</span></label><label class="op"><input type="radio" name="q4_1" value="B"><span class="ol">(b)</span><span class="ot">Executives and workers bowed deeply to popsicle vendors.</span></label><label class="op"><input type="radio" name="q4_1" value="C"><span class="ol">(c)</span><span class="ot">Executives and workers expressed their great regret on TV.</span></label><label class="op"><input type="radio" name="q4_1" value="D"><span class="ol">(d)</span><span class="ot">Executives and workers somberly confessed their mismanagement.</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q4_1" value="A"><span class="ln">(a)</span><span class="lt">Executives and workers apologized in succession to TV viewers.</span></label><label class="op"><input type="radio" name="q4_1" value="B"><span class="ln">(b)</span><span class="lt">Executives and workers bowed deeply to popsicle vendors.</span></label><label class="op"><input type="radio" name="q4_1" value="C"><span class="ln">(c)</span><span class="lt">Executives and workers expressed their great regret on TV.</span></label><label class="op"><input type="radio" name="q4_1" value="D"><span class="ln">(d)</span><span class="lt">Executives and workers somberly confessed their mismanagement.</span></label></div>
   </div>
   <div class="card" id="c-4_2">
     <div class="qh"><span class="qn">設問4-2</span><div class="qt">How did many people respond when they learned about Umaibo&#x27;s price hike?</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q4_2" value="A"><span class="ol">(a)</span><span class="ot">They were delighted to know that the price had not been raised for 42 years.</span></label><label class="op"><input type="radio" name="q4_2" value="B"><span class="ol">(b)</span><span class="ot">They were disappointed about the price hike as it was an amazingly popular snack.</span></label><label class="op"><input type="radio" name="q4_2" value="C"><span class="ol">(c)</span><span class="ot">They were overwhelmed by the news that its price was raised by 70%.</span></label><label class="op"><input type="radio" name="q4_2" value="D"><span class="ol">(d)</span><span class="ot">They were surprised to know the price had not changed since it went on sale.</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q4_2" value="A"><span class="ln">(a)</span><span class="lt">They were delighted to know that the price had not been raised for 42 years.</span></label><label class="op"><input type="radio" name="q4_2" value="B"><span class="ln">(b)</span><span class="lt">They were disappointed about the price hike as it was an amazingly popular snack.</span></label><label class="op"><input type="radio" name="q4_2" value="C"><span class="ln">(c)</span><span class="lt">They were overwhelmed by the news that its price was raised by 70%.</span></label><label class="op"><input type="radio" name="q4_2" value="D"><span class="ln">(d)</span><span class="lt">They were surprised to know the price had not changed since it went on sale.</span></label></div>
   </div>
   <div class="card" id="c-4_3">
     <div class="qh"><span class="qn">設問4-3</span><div class="qt">Which of the following best paraphrases one respondent&#x27;s opinion?</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q4_3" value="A"><span class="ol">(a)</span><span class="ot">Apologies make customers feel like continuing to support companies that offer them.</span></label><label class="op"><input type="radio" name="q4_3" value="B"><span class="ol">(b)</span><span class="ot">Better customer service or better products are just as important as apologies.</span></label><label class="op"><input type="radio" name="q4_3" value="C"><span class="ol">(c)</span><span class="ot">Businesses in Japan are raising prices much more frequently than in the past.</span></label><label class="op"><input type="radio" name="q4_3" value="D"><span class="ol">(d)</span><span class="ot">Companies offer better customer service or better products when they apologize.</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q4_3" value="A"><span class="ln">(a)</span><span class="lt">Apologies make customers feel like continuing to support companies that offer them.</span></label><label class="op"><input type="radio" name="q4_3" value="B"><span class="ln">(b)</span><span class="lt">Better customer service or better products are just as important as apologies.</span></label><label class="op"><input type="radio" name="q4_3" value="C"><span class="ln">(c)</span><span class="lt">Businesses in Japan are raising prices much more frequently than in the past.</span></label><label class="op"><input type="radio" name="q4_3" value="D"><span class="ln">(d)</span><span class="lt">Companies offer better customer service or better products when they apologize.</span></label></div>
   </div>
   <div class="card" id="c-4_4">
     <div class="qh"><span class="qn">設問4-4</span><div class="qt">The governor of the Bank of Japan was criticized recently because he said</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="q4_4" value="A"><span class="ol">(a)</span><span class="ot">consumers had started to become more open to price increases.</span></label><label class="op"><input type="radio" name="q4_4" value="B"><span class="ol">(b)</span><span class="ot">he intended to urge consumers to accept price increases.</span></label><label class="op"><input type="radio" name="q4_4" value="C"><span class="ol">(c)</span><span class="ot">mild inflation was what he had long sought.</span></label><label class="op"><input type="radio" name="q4_4" value="D"><span class="ol">(d)</span><span class="ot">price increases had confused consumers.</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="q4_4" value="A"><span class="ln">(a)</span><span class="lt">consumers had started to become more open to price increases.</span></label><label class="op"><input type="radio" name="q4_4" value="B"><span class="ln">(b)</span><span class="lt">he intended to urge consumers to accept price increases.</span></label><label class="op"><input type="radio" name="q4_4" value="C"><span class="ln">(c)</span><span class="lt">mild inflation was what he had long sought.</span></label><label class="op"><input type="radio" name="q4_4" value="D"><span class="ln">(d)</span><span class="lt">price increases had confused consumers.</span></label></div>
   </div>
   <div class="grp"><span class="gl">設問5</span><span class="gd">語を並べ替えて空所【A】を完成させる。足りない語が一語あるので補うこと</span><span class="gline"></span></div>
   <div class="card" id="c-5">
@@ -409,6 +463,84 @@ function showResult(p, d){
 }
 
 load(); counts(); prog();
+
+/* ===== 解答フォーム UIキット =====
+   選択済みの表示、回答済みの印、未回答へのジャンプ、下書き保存の通知。
+   各フォームの既存処理には触れず、見た目と補助だけを足す。 */
+(function(){
+  const $id = id => document.getElementById(id);
+
+  /* 任意回答のカードは「未回答」に数えない */
+  const optional = $id('c-sum');
+  if(optional) optional.dataset.optional = '1';
+
+  function syncOpts(){
+    document.querySelectorAll('label.op,label.opt-row').forEach(l=>{
+      const i = l.querySelector('input');
+      l.classList.toggle('on', !!(i && i.checked));
+    });
+  }
+
+  function answered(card){
+    if(card.dataset.optional === '1') return true;
+    const picks = card.querySelectorAll('input[type=radio],input[type=checkbox]');
+    if(picks.length) return [...picks].some(i=>i.checked);
+    const typed = card.querySelectorAll('textarea,input[type=text],input:not([type])');
+    if(typed.length) return [...typed].every(i=>i.value.trim().length > 0);
+    return true;
+  }
+
+  const btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'jumpnext'; btn.id = 'jumpnext';
+  btn.innerHTML = '未回答へ <b>&#9662;</b>';
+  document.body.appendChild(btn);
+  btn.addEventListener('click', ()=>{
+    if(btn._target) btn._target.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  const tip = document.createElement('div');
+  tip.className = 'savedtip'; tip.id = 'savedtip';
+  tip.textContent = '下書きを保存しました';
+  document.body.appendChild(tip);
+
+  let canSave = false;
+  try{ localStorage.setItem('__k','1'); localStorage.removeItem('__k'); canSave = true; }catch(e){}
+  let tipTimer = null;
+  function showTip(){
+    if(!canSave) return;
+    tip.classList.add('show');
+    clearTimeout(tipTimer);
+    tipTimer = setTimeout(()=>tip.classList.remove('show'), 1400);
+  }
+
+  function refresh(){
+    syncOpts();
+    const done = document.querySelector('.result.show');
+    let first = null;
+    document.querySelectorAll('.card').forEach(c=>{
+      if(done || c.offsetParent === null){ c.classList.remove('done'); return; }
+      const ok = answered(c);
+      c.classList.toggle('done', ok && c.dataset.optional !== '1');
+      if(!ok && !first) first = c;
+    });
+    btn._target = first;
+    btn.classList.toggle('show', !done && !!first);
+  }
+
+  let typeTimer = null;
+  document.addEventListener('change', ()=>{ refresh(); showTip(); });
+  document.addEventListener('input', ()=>{
+    refresh();
+    clearTimeout(typeTimer);
+    typeTimer = setTimeout(showTip, 700);
+  });
+
+  const result = $id('result');
+  if(result) new MutationObserver(refresh).observe(result, {attributes:true, attributeFilter:['class']});
+
+  refresh();
+})();
+
 </script>
 </body>
 </html>

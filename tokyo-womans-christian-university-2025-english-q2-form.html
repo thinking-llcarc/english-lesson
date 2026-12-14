@@ -126,6 +126,59 @@ button.go[disabled]{opacity:.45;cursor:default;transform:none;}
 .spin{display:inline-block;width:15px;height:15px;border:2px solid rgba(255,255,255,.35);
   border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite;vertical-align:-2px;margin-right:8px;}
 @keyframes sp{to{transform:rotate(360deg);}}
+
+/* ===== 解答フォーム UIキット ===== */
+
+/* 選択したものが、指を離しても一目で分かるようにする */
+label.op,label.opt-row{transition:border-color .12s,background .12s,box-shadow .12s;}
+label.op.on,label.opt-row.on{border-color:var(--gold);background:var(--gold-soft);
+  box-shadow:inset 0 0 0 1px var(--gold);}
+label.op.on .lt,label.opt-row.on .lt{color:var(--navy-ink);font-weight:600;}
+label.op.on::after,label.opt-row.on::after{content:'✓';flex:0 0 auto;align-self:center;margin-left:auto;
+  padding-left:10px;color:var(--gold-d);font-weight:700;font-size:16px;line-height:1;}
+
+/* キーボードでも、今どこにいるかが見えるように（入力欄は視覚的に隠してあるため） */
+label.op:focus-within,label.opt-row:focus-within{border-color:var(--gold);
+  box-shadow:0 0 0 3px rgba(184,149,74,.30);}
+
+/* スマホでは押せる面積を広げる */
+@media (max-width:560px){
+  label.op,label.opt-row{padding:13px 12px;}
+  label.op .ln{width:24px;height:24px;}
+}
+
+/* 回答済みの設問に印をつけて、残りが見えるようにする */
+.card.done > .qh .qn::after{content:'✓';margin-left:7px;color:#9fe3c8;font-weight:700;}
+.card.done{border-color:#d9e6df;}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .card.done{border-color:#2c4a3e;}
+}
+
+/* 未回答の設問へ飛ぶボタン */
+.jumpnext{position:fixed;right:16px;bottom:18px;z-index:60;border:none;cursor:pointer;
+  background:var(--navy);color:#f2eee2;font-family:"Noto Sans JP",sans-serif;
+  font-weight:700;font-size:13px;letter-spacing:.03em;padding:11px 17px;border-radius:999px;
+  box-shadow:0 6px 20px rgba(22,38,63,.30);display:none;align-items:center;gap:8px;}
+.jumpnext.show{display:inline-flex;}
+.jumpnext b{font-family:"Zilla Slab",serif;color:var(--gold);font-size:14px;}
+.jumpnext:hover{background:var(--navy-ink);}
+@media (max-width:560px){.jumpnext{right:12px;bottom:12px;padding:10px 15px;font-size:12.5px;}}
+
+/* 下書きが保存されたことを知らせる */
+.savedtip{position:fixed;left:50%;transform:translateX(-50%);bottom:20px;z-index:61;
+  background:var(--navy-ink);color:#f2eee2;font-size:12.5px;letter-spacing:.03em;
+  padding:9px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s;
+  box-shadow:0 6px 18px rgba(0,0,0,.22);}
+.savedtip.show{opacity:.95;}
+
+/* 進捗バーは上に貼り付いたままにして、残り数が常に見えるようにする */
+.prog{backdrop-filter:saturate(1.2) blur(6px);}
+.prog::after{content:'';display:block;height:1px;background:var(--line);margin-top:10px;opacity:.6;}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto !important;}
+  label.op,label.opt-row,.prog-fill,.savedtip{transition:none !important;}
+}
 </style>
 </head>
 <body>
@@ -382,6 +435,83 @@ function showResult(p, d){
 }
 
 load(); syncOpts(); counts(); prog();
+
+/* ===== 解答フォーム UIキット =====
+   選択済みの表示、回答済みの印、未回答へのジャンプ、下書き保存の通知。
+   各フォームの既存処理には触れず、見た目と補助だけを足す。 */
+(function(){
+  const $id = id => document.getElementById(id);
+
+  /* 任意回答のカードは「未回答」に数えない */
+  const optional = $id('c-sum');
+  if(optional) optional.dataset.optional = '1';
+
+  function syncOpts(){
+    document.querySelectorAll('label.op,label.opt-row').forEach(l=>{
+      const i = l.querySelector('input');
+      l.classList.toggle('on', !!(i && i.checked));
+    });
+  }
+
+  function answered(card){
+    if(card.dataset.optional === '1') return true;
+    const picks = card.querySelectorAll('input[type=radio],input[type=checkbox]');
+    if(picks.length) return [...picks].some(i=>i.checked);
+    const typed = card.querySelectorAll('textarea,input[type=text],input:not([type])');
+    if(typed.length) return [...typed].every(i=>i.value.trim().length > 0);
+    return true;
+  }
+
+  const btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'jumpnext'; btn.id = 'jumpnext';
+  btn.innerHTML = '未回答へ <b>&#9662;</b>';
+  document.body.appendChild(btn);
+  btn.addEventListener('click', ()=>{
+    if(btn._target) btn._target.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  const tip = document.createElement('div');
+  tip.className = 'savedtip'; tip.id = 'savedtip';
+  tip.textContent = '下書きを保存しました';
+  document.body.appendChild(tip);
+
+  let canSave = false;
+  try{ localStorage.setItem('__k','1'); localStorage.removeItem('__k'); canSave = true; }catch(e){}
+  let tipTimer = null;
+  function showTip(){
+    if(!canSave) return;
+    tip.classList.add('show');
+    clearTimeout(tipTimer);
+    tipTimer = setTimeout(()=>tip.classList.remove('show'), 1400);
+  }
+
+  function refresh(){
+    syncOpts();
+    const done = document.querySelector('.result.show');
+    let first = null;
+    document.querySelectorAll('.card').forEach(c=>{
+      if(done || c.offsetParent === null){ c.classList.remove('done'); return; }
+      const ok = answered(c);
+      c.classList.toggle('done', ok && c.dataset.optional !== '1');
+      if(!ok && !first) first = c;
+    });
+    btn._target = first;
+    btn.classList.toggle('show', !done && !!first);
+  }
+
+  let typeTimer = null;
+  document.addEventListener('change', ()=>{ refresh(); showTip(); });
+  document.addEventListener('input', ()=>{
+    refresh();
+    clearTimeout(typeTimer);
+    typeTimer = setTimeout(showTip, 700);
+  });
+
+  const result = $id('result');
+  if(result) new MutationObserver(refresh).observe(result, {attributes:true, attributeFilter:['class']});
+
+  refresh();
+})();
 </script>
 </body>
 </html>

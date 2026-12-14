@@ -11,7 +11,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@400;600;700;900&family=Zilla+Slab:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 
-
 :root{
   --navy:#16263f; --navy-ink:#1d3557; --gold:#b8954a; --gold-d:#8e6f2e;
   --verm:#c8431f; --verm-d:#a63515; --teal:#1f6b5c; --teal-d:#17544a;
@@ -131,27 +130,6 @@ button.go[disabled]{opacity:.45;cursor:default;transform:none;}
 @keyframes sp{to{transform:rotate(360deg);}}
 
 
-/* 設問番号が「設問3(あ)」のように長いので、札を広げる */
-.qn{min-width:74px !important;font-size:11.5px !important;letter-spacing:.02em;}
-/* 設問のまとまりの見出し */
-.grp{display:flex;align-items:center;gap:11px;margin:26px 0 2px;}
-.grp .gl{font-family:"Noto Serif JP",serif;font-weight:700;font-size:15px;color:var(--navy-ink);white-space:nowrap;}
-.grp .gd{font-size:12.3px;color:var(--muted);line-height:1.7;}
-.grp .gline{flex:1 1 auto;height:1px;background:var(--line);}
-/* 記述（整序）の入力欄 */
-.wtext{width:100%;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);
-  color:var(--ink);font-family:"Zilla Slab",Georgia,serif;font-size:15px;line-height:1.8;
-  padding:12px 13px;resize:vertical;min-height:84px;}
-.wtext:focus{outline:none;border-color:var(--gold);}
-.pool{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 11px;}
-.pool .pw{font-family:"Zilla Slab",Georgia,serif;font-size:13.5px;background:var(--surface2);
-  border:1px solid var(--line2);border-radius:7px;padding:3px 10px;color:var(--navy-ink);}
-.hintbox{background:var(--surface2);border-radius:10px;padding:11px 13px;margin:0 0 11px;
-  font-size:12.6px;line-height:1.85;color:var(--ink);}
-.hintbox b{color:var(--navy-ink);}
-
-
-
 .qn{min-width:62px !important;font-size:12px !important;}
 .grp{display:flex;align-items:center;gap:11px;margin:26px 0 2px;}
 .grp .gl{font-family:"Noto Serif JP",serif;font-weight:700;font-size:15px;color:var(--navy-ink);white-space:nowrap;}
@@ -172,6 +150,60 @@ button.go[disabled]{opacity:.45;cursor:default;transform:none;}
 .cntk{font-size:12.3px;color:var(--muted);margin:9px 0 0;text-align:right;}
 .cntk b{color:var(--navy-ink);}
 .cntk.over b{color:var(--verm-d);}
+
+
+/* ===== 解答フォーム UIキット ===== */
+
+/* 選択したものが、指を離しても一目で分かるようにする */
+label.op,label.opt-row{transition:border-color .12s,background .12s,box-shadow .12s;}
+label.op.on,label.opt-row.on{border-color:var(--gold);background:var(--gold-soft);
+  box-shadow:inset 0 0 0 1px var(--gold);}
+label.op.on .lt,label.opt-row.on .lt{color:var(--navy-ink);font-weight:600;}
+label.op.on::after,label.opt-row.on::after{content:'✓';flex:0 0 auto;align-self:center;margin-left:auto;
+  padding-left:10px;color:var(--gold-d);font-weight:700;font-size:16px;line-height:1;}
+
+/* キーボードでも、今どこにいるかが見えるように（入力欄は視覚的に隠してあるため） */
+label.op:focus-within,label.opt-row:focus-within{border-color:var(--gold);
+  box-shadow:0 0 0 3px rgba(184,149,74,.30);}
+
+/* スマホでは押せる面積を広げる */
+@media (max-width:560px){
+  label.op,label.opt-row{padding:13px 12px;}
+  label.op .ln{width:24px;height:24px;}
+}
+
+/* 回答済みの設問に印をつけて、残りが見えるようにする */
+.card.done > .qh .qn::after{content:'✓';margin-left:7px;color:#9fe3c8;font-weight:700;}
+.card.done{border-color:#d9e6df;}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .card.done{border-color:#2c4a3e;}
+}
+
+/* 未回答の設問へ飛ぶボタン */
+.jumpnext{position:fixed;right:16px;bottom:18px;z-index:60;border:none;cursor:pointer;
+  background:var(--navy);color:#f2eee2;font-family:"Noto Sans JP",sans-serif;
+  font-weight:700;font-size:13px;letter-spacing:.03em;padding:11px 17px;border-radius:999px;
+  box-shadow:0 6px 20px rgba(22,38,63,.30);display:none;align-items:center;gap:8px;}
+.jumpnext.show{display:inline-flex;}
+.jumpnext b{font-family:"Zilla Slab",serif;color:var(--gold);font-size:14px;}
+.jumpnext:hover{background:var(--navy-ink);}
+@media (max-width:560px){.jumpnext{right:12px;bottom:12px;padding:10px 15px;font-size:12.5px;}}
+
+/* 下書きが保存されたことを知らせる */
+.savedtip{position:fixed;left:50%;transform:translateX(-50%);bottom:20px;z-index:61;
+  background:var(--navy-ink);color:#f2eee2;font-size:12.5px;letter-spacing:.03em;
+  padding:9px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s;
+  box-shadow:0 6px 18px rgba(0,0,0,.22);}
+.savedtip.show{opacity:.95;}
+
+/* 進捗バーは上に貼り付いたままにして、残り数が常に見えるようにする */
+.prog{backdrop-filter:saturate(1.2) blur(6px);}
+.prog::after{content:'';display:block;height:1px;background:var(--line);margin-top:10px;opacity:.6;}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto !important;}
+  label.op,label.opt-row,.prog-fill,.savedtip{transition:none !important;}
+}
 
 </style>
 </head>
@@ -202,47 +234,47 @@ button.go[disabled]{opacity:.45;cursor:default;transform:none;}
   <div class="grp"><span class="gl">設問A〜C</span><span class="gd">指示語と内容整理</span><span class="gline"></span></div>
   <div class="card" id="c-A">
     <div class="qh"><span class="qn">設問A</span><div class="qt">下線部(1) <em>that is never the case</em> の意味に最も近いものを選ぶ。</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="qA" value="イ"><span class="ol">（イ）</span><span class="ot">Not all our waste disappears in the landfills.</span></label><label class="op"><input type="radio" name="qA" value="ロ"><span class="ol">（ロ）</span><span class="ot">Our knowledge of waste disposal is not entirely wrong.</span></label><label class="op"><input type="radio" name="qA" value="ハ"><span class="ol">（ハ）</span><span class="ot">Our waste does not necessarily reach the landfills.</span></label><label class="op"><input type="radio" name="qA" value="ニ"><span class="ol">（ニ）</span><span class="ot">We never consider where our waste goes.</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="qA" value="イ"><span class="ln">（イ）</span><span class="lt">Not all our waste disappears in the landfills.</span></label><label class="op"><input type="radio" name="qA" value="ロ"><span class="ln">（ロ）</span><span class="lt">Our knowledge of waste disposal is not entirely wrong.</span></label><label class="op"><input type="radio" name="qA" value="ハ"><span class="ln">（ハ）</span><span class="lt">Our waste does not necessarily reach the landfills.</span></label><label class="op"><input type="radio" name="qA" value="ニ"><span class="ln">（ニ）</span><span class="lt">We never consider where our waste goes.</span></label></div>
   </div>
   <div class="card" id="c-B">
     <div class="qh"><span class="qn">設問B</span><div class="qt">下線部(2) <em>our economy has been ‘linear’</em> が指す内容。（①）から（②）へ，（②）から（③）へ，（③）から（④）へという直線型経済。</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="qB" value="イ"><span class="ol">（イ）</span><span class="ot">consuming → using resources → reusing → disposing</span></label><label class="op"><input type="radio" name="qB" value="ロ"><span class="ol">（ロ）</span><span class="ot">disposing → consuming → manufacturing → reusing</span></label><label class="op"><input type="radio" name="qB" value="ハ"><span class="ol">（ハ）</span><span class="ot">manufacturing → reusing → consuming → using resources</span></label><label class="op"><input type="radio" name="qB" value="ニ"><span class="ol">（ニ）</span><span class="ot">using resources → manufacturing → consuming → disposing</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="qB" value="イ"><span class="ln">（イ）</span><span class="lt">consuming → using resources → reusing → disposing</span></label><label class="op"><input type="radio" name="qB" value="ロ"><span class="ln">（ロ）</span><span class="lt">disposing → consuming → manufacturing → reusing</span></label><label class="op"><input type="radio" name="qB" value="ハ"><span class="ln">（ハ）</span><span class="lt">manufacturing → reusing → consuming → using resources</span></label><label class="op"><input type="radio" name="qB" value="ニ"><span class="ln">（ニ）</span><span class="lt">using resources → manufacturing → consuming → disposing</span></label></div>
   </div>
   <div class="card" id="c-C">
     <div class="qh"><span class="qn">設問C</span><div class="qt">下線部(3) <em>This</em> simply can’t work long term. の <em>This</em> が指すものを選ぶ。</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="qC" value="イ"><span class="ol">（イ）</span><span class="ot">Our environment</span></label><label class="op"><input type="radio" name="qC" value="ロ"><span class="ol">（ロ）</span><span class="ot">Poisonous waste</span></label><label class="op"><input type="radio" name="qC" value="ハ"><span class="ol">（ハ）</span><span class="ot">The linear economy</span></label><label class="op"><input type="radio" name="qC" value="ニ"><span class="ol">（ニ）</span><span class="ot">Using any waste</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="qC" value="イ"><span class="ln">（イ）</span><span class="lt">Our environment</span></label><label class="op"><input type="radio" name="qC" value="ロ"><span class="ln">（ロ）</span><span class="lt">Poisonous waste</span></label><label class="op"><input type="radio" name="qC" value="ハ"><span class="ln">（ハ）</span><span class="lt">The linear economy</span></label><label class="op"><input type="radio" name="qC" value="ニ"><span class="ln">（ニ）</span><span class="lt">Using any waste</span></label></div>
   </div>
   <div class="grp"><span class="gl">設問D・E</span><span class="gd">空所と言い換え</span><span class="gline"></span></div>
   <div class="card" id="c-D">
     <div class="qh"><span class="qn">設問D</span><div class="qt">空所（ Ｘ ）に入る語句を選ぶ。</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="qD" value="イ"><span class="ol">（イ）</span><span class="ot">If</span></label><label class="op"><input type="radio" name="qD" value="ロ"><span class="ol">（ロ）</span><span class="ot">Since</span></label><label class="op"><input type="radio" name="qD" value="ハ"><span class="ol">（ハ）</span><span class="ot">When</span></label><label class="op"><input type="radio" name="qD" value="ニ"><span class="ol">（ニ）</span><span class="ot">Whereas</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="qD" value="イ"><span class="ln">（イ）</span><span class="lt">If</span></label><label class="op"><input type="radio" name="qD" value="ロ"><span class="ln">（ロ）</span><span class="lt">Since</span></label><label class="op"><input type="radio" name="qD" value="ハ"><span class="ln">（ハ）</span><span class="lt">When</span></label><label class="op"><input type="radio" name="qD" value="ニ"><span class="ln">（ニ）</span><span class="lt">Whereas</span></label></div>
   </div>
   <div class="card" id="c-E">
     <div class="qh"><span class="qn">設問E</span><div class="qt">下線部(4) <em>In this way</em> の意味に最も近いものを選ぶ。</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="qE" value="イ"><span class="ol">（イ）</span><span class="ot">By designing previously thrown away waste</span></label><label class="op"><input type="radio" name="qE" value="ロ"><span class="ol">（ロ）</span><span class="ot">By producing and selling as many products as possible</span></label><label class="op"><input type="radio" name="qE" value="ハ"><span class="ol">（ハ）</span><span class="ot">By reusing waste products or resources</span></label><label class="op"><input type="radio" name="qE" value="ニ"><span class="ol">（ニ）</span><span class="ot">By throwing away waste</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="qE" value="イ"><span class="ln">（イ）</span><span class="lt">By designing previously thrown away waste</span></label><label class="op"><input type="radio" name="qE" value="ロ"><span class="ln">（ロ）</span><span class="lt">By producing and selling as many products as possible</span></label><label class="op"><input type="radio" name="qE" value="ハ"><span class="ln">（ハ）</span><span class="lt">By reusing waste products or resources</span></label><label class="op"><input type="radio" name="qE" value="ニ"><span class="ln">（ニ）</span><span class="lt">By throwing away waste</span></label></div>
   </div>
   <div class="grp"><span class="gl">設問F</span><span class="gd">下線部の語義</span><span class="gline"></span></div>
   <div class="card" id="c-F">
     <div class="qh"><span class="qn">設問F</span><div class="qt">下線部(5) <em>contribute</em> の意味として最も適切なものを選ぶ。</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="qF" value="イ"><span class="ol">（イ）</span><span class="ot">account for</span></label><label class="op"><input type="radio" name="qF" value="ロ"><span class="ol">（ロ）</span><span class="ot">give to</span></label><label class="op"><input type="radio" name="qF" value="ハ"><span class="ol">（ハ）</span><span class="ot">help out</span></label><label class="op"><input type="radio" name="qF" value="ニ"><span class="ol">（ニ）</span><span class="ot">reduce by</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="qF" value="イ"><span class="ln">（イ）</span><span class="lt">account for</span></label><label class="op"><input type="radio" name="qF" value="ロ"><span class="ln">（ロ）</span><span class="lt">give to</span></label><label class="op"><input type="radio" name="qF" value="ハ"><span class="ln">（ハ）</span><span class="lt">help out</span></label><label class="op"><input type="radio" name="qF" value="ニ"><span class="ln">（ニ）</span><span class="lt">reduce by</span></label></div>
   </div>
   <div class="grp"><span class="gl">設問G</span><span class="gd">語句整序（2番目と4番目）</span><span class="gline"></span></div>
   <div class="card" id="c-G2">
     <div class="qh"><span class="qn">設問G2</span><div class="qt">下線部(6) を意味の通る正しい順序に並べ替えたとき、<b>2番目</b>に来る語を選ぶ。</div></div>
-    <div class="hintbox">Bangladesh does currently have ［ <b>a / few / follow / practices / that</b> ］ a CE approach.</div><div class="ops"><label class="op"><input type="radio" name="qG2" value="イ"><span class="ol">（イ）</span><span class="ot">a</span></label><label class="op"><input type="radio" name="qG2" value="ロ"><span class="ol">（ロ）</span><span class="ot">few</span></label><label class="op"><input type="radio" name="qG2" value="ハ"><span class="ol">（ハ）</span><span class="ot">follow</span></label><label class="op"><input type="radio" name="qG2" value="ニ"><span class="ol">（ニ）</span><span class="ot">practices</span></label><label class="op"><input type="radio" name="qG2" value="ホ"><span class="ol">（ホ）</span><span class="ot">that</span></label></div>
+    <div class="hintbox">Bangladesh does currently have ［ <b>a / few / follow / practices / that</b> ］ a CE approach.</div><div class="ops"><label class="op"><input type="radio" name="qG2" value="イ"><span class="ln">（イ）</span><span class="lt">a</span></label><label class="op"><input type="radio" name="qG2" value="ロ"><span class="ln">（ロ）</span><span class="lt">few</span></label><label class="op"><input type="radio" name="qG2" value="ハ"><span class="ln">（ハ）</span><span class="lt">follow</span></label><label class="op"><input type="radio" name="qG2" value="ニ"><span class="ln">（ニ）</span><span class="lt">practices</span></label><label class="op"><input type="radio" name="qG2" value="ホ"><span class="ln">（ホ）</span><span class="lt">that</span></label></div>
   </div>
   <div class="card" id="c-G4">
     <div class="qh"><span class="qn">設問G4</span><div class="qt">同じく、<b>4番目</b>に来る語を選ぶ。</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="qG4" value="イ"><span class="ol">（イ）</span><span class="ot">a</span></label><label class="op"><input type="radio" name="qG4" value="ロ"><span class="ol">（ロ）</span><span class="ot">few</span></label><label class="op"><input type="radio" name="qG4" value="ハ"><span class="ol">（ハ）</span><span class="ot">follow</span></label><label class="op"><input type="radio" name="qG4" value="ニ"><span class="ol">（ニ）</span><span class="ot">practices</span></label><label class="op"><input type="radio" name="qG4" value="ホ"><span class="ol">（ホ）</span><span class="ot">that</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="qG4" value="イ"><span class="ln">（イ）</span><span class="lt">a</span></label><label class="op"><input type="radio" name="qG4" value="ロ"><span class="ln">（ロ）</span><span class="lt">few</span></label><label class="op"><input type="radio" name="qG4" value="ハ"><span class="ln">（ハ）</span><span class="lt">follow</span></label><label class="op"><input type="radio" name="qG4" value="ニ"><span class="ln">（ニ）</span><span class="lt">practices</span></label><label class="op"><input type="radio" name="qG4" value="ホ"><span class="ln">（ホ）</span><span class="lt">that</span></label></div>
   </div>
   <div class="grp"><span class="gl">設問H・I</span><span class="gd">言い換えと空所</span><span class="gline"></span></div>
   <div class="card" id="c-H">
     <div class="qh"><span class="qn">設問H</span><div class="qt">下線部(7) <em>an environment-friendly circular one</em> の言い換えとして最も適切なものを選ぶ。</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="qH" value="イ"><span class="ol">（イ）</span><span class="ot">a system to change important roles in Bangladesh</span></label><label class="op"><input type="radio" name="qH" value="ロ"><span class="ol">（ロ）</span><span class="ot">a system to maintain the current legal framework</span></label><label class="op"><input type="radio" name="qH" value="ハ"><span class="ol">（ハ）</span><span class="ot">a system to promote the elimination of waste</span></label><label class="op"><input type="radio" name="qH" value="ニ"><span class="ol">（ニ）</span><span class="ot">a system to provide technological support</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="qH" value="イ"><span class="ln">（イ）</span><span class="lt">a system to change important roles in Bangladesh</span></label><label class="op"><input type="radio" name="qH" value="ロ"><span class="ln">（ロ）</span><span class="lt">a system to maintain the current legal framework</span></label><label class="op"><input type="radio" name="qH" value="ハ"><span class="ln">（ハ）</span><span class="lt">a system to promote the elimination of waste</span></label><label class="op"><input type="radio" name="qH" value="ニ"><span class="ln">（ニ）</span><span class="lt">a system to provide technological support</span></label></div>
   </div>
   <div class="card" id="c-I">
     <div class="qh"><span class="qn">設問I</span><div class="qt">空所（ Ｙ ）に入る語句を選ぶ。</div></div>
-    <div class="ops"><label class="op"><input type="radio" name="qI" value="イ"><span class="ol">（イ）</span><span class="ot">developed</span></label><label class="op"><input type="radio" name="qI" value="ロ"><span class="ol">（ロ）</span><span class="ot">developing</span></label><label class="op"><input type="radio" name="qI" value="ハ"><span class="ol">（ハ）</span><span class="ot">development</span></label><label class="op"><input type="radio" name="qI" value="ニ"><span class="ol">（ニ）</span><span class="ot">having developed</span></label></div>
+    <div class="ops"><label class="op"><input type="radio" name="qI" value="イ"><span class="ln">（イ）</span><span class="lt">developed</span></label><label class="op"><input type="radio" name="qI" value="ロ"><span class="ln">（ロ）</span><span class="lt">developing</span></label><label class="op"><input type="radio" name="qI" value="ハ"><span class="ln">（ハ）</span><span class="lt">development</span></label><label class="op"><input type="radio" name="qI" value="ニ"><span class="ln">（ニ）</span><span class="lt">having developed</span></label></div>
   </div>
   <div class="grp"><span class="gl">設問J</span><span class="gd">記述（15字以内）</span><span class="gline"></span></div>
   <div class="card" id="c-J">
@@ -257,7 +289,7 @@ button.go[disabled]{opacity:.45;cursor:default;transform:none;}
   <div class="card" id="c-K">
     <div class="qh"><span class="qn">設問K</span><div class="qt">本文の内容と一致するものを<b>2つ</b>選ぶ。</div></div>
     <div class="hintbox"><b>ちょうど2つ</b>を選んでください。本試験では3つ以上マークすると得点が認められません。</div>
-    <div class="ops"><label class="op"><input type="checkbox" name="qK" value="イ"><span class="ol">（イ）</span><span class="ot">Most people don&#x27;t think carefully about how their waste is handled.</span></label><label class="op"><input type="checkbox" name="qK" value="ロ"><span class="ol">（ロ）</span><span class="ot">Nature reuses or recycles all the products we use.</span></label><label class="op"><input type="checkbox" name="qK" value="ハ"><span class="ol">（ハ）</span><span class="ot">In a circular economy (CE), products are designed to be thrown away as waste.</span></label><label class="op"><input type="checkbox" name="qK" value="ニ"><span class="ol">（ニ）</span><span class="ot">Plastics are eco-friendly and cost-effective materials.</span></label><label class="op"><input type="checkbox" name="qK" value="ホ"><span class="ol">（ホ）</span><span class="ot">In Bangladesh, environmental pollution by plastics is a serious problem.</span></label><label class="op"><input type="checkbox" name="qK" value="ヘ"><span class="ol">（ヘ）</span><span class="ot">In Bangladesh, a support system for CE is not in place.</span></label><label class="op"><input type="checkbox" name="qK" value="ト"><span class="ol">（ト）</span><span class="ot">Many developed countries have provided resources for Mother Earth.</span></label></div>
+    <div class="ops"><label class="op"><input type="checkbox" name="qK" value="イ"><span class="ln">（イ）</span><span class="lt">Most people don&#x27;t think carefully about how their waste is handled.</span></label><label class="op"><input type="checkbox" name="qK" value="ロ"><span class="ln">（ロ）</span><span class="lt">Nature reuses or recycles all the products we use.</span></label><label class="op"><input type="checkbox" name="qK" value="ハ"><span class="ln">（ハ）</span><span class="lt">In a circular economy (CE), products are designed to be thrown away as waste.</span></label><label class="op"><input type="checkbox" name="qK" value="ニ"><span class="ln">（ニ）</span><span class="lt">Plastics are eco-friendly and cost-effective materials.</span></label><label class="op"><input type="checkbox" name="qK" value="ホ"><span class="ln">（ホ）</span><span class="lt">In Bangladesh, environmental pollution by plastics is a serious problem.</span></label><label class="op"><input type="checkbox" name="qK" value="ヘ"><span class="ln">（ヘ）</span><span class="lt">In Bangladesh, a support system for CE is not in place.</span></label><label class="op"><input type="checkbox" name="qK" value="ト"><span class="ln">（ト）</span><span class="lt">Many developed countries have provided resources for Mother Earth.</span></label></div>
     <p class="cntk" id="kc"><b>0</b> / 2つ選択</p>
   </div>
 
@@ -446,6 +478,84 @@ function showResult(p, d){
 }
 
 load(); counts(); prog();
+
+/* ===== 解答フォーム UIキット =====
+   選択済みの表示、回答済みの印、未回答へのジャンプ、下書き保存の通知。
+   各フォームの既存処理には触れず、見た目と補助だけを足す。 */
+(function(){
+  const $id = id => document.getElementById(id);
+
+  /* 任意回答のカードは「未回答」に数えない */
+  const optional = $id('c-sum');
+  if(optional) optional.dataset.optional = '1';
+
+  function syncOpts(){
+    document.querySelectorAll('label.op,label.opt-row').forEach(l=>{
+      const i = l.querySelector('input');
+      l.classList.toggle('on', !!(i && i.checked));
+    });
+  }
+
+  function answered(card){
+    if(card.dataset.optional === '1') return true;
+    const picks = card.querySelectorAll('input[type=radio],input[type=checkbox]');
+    if(picks.length) return [...picks].some(i=>i.checked);
+    const typed = card.querySelectorAll('textarea,input[type=text],input:not([type])');
+    if(typed.length) return [...typed].every(i=>i.value.trim().length > 0);
+    return true;
+  }
+
+  const btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'jumpnext'; btn.id = 'jumpnext';
+  btn.innerHTML = '未回答へ <b>&#9662;</b>';
+  document.body.appendChild(btn);
+  btn.addEventListener('click', ()=>{
+    if(btn._target) btn._target.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  const tip = document.createElement('div');
+  tip.className = 'savedtip'; tip.id = 'savedtip';
+  tip.textContent = '下書きを保存しました';
+  document.body.appendChild(tip);
+
+  let canSave = false;
+  try{ localStorage.setItem('__k','1'); localStorage.removeItem('__k'); canSave = true; }catch(e){}
+  let tipTimer = null;
+  function showTip(){
+    if(!canSave) return;
+    tip.classList.add('show');
+    clearTimeout(tipTimer);
+    tipTimer = setTimeout(()=>tip.classList.remove('show'), 1400);
+  }
+
+  function refresh(){
+    syncOpts();
+    const done = document.querySelector('.result.show');
+    let first = null;
+    document.querySelectorAll('.card').forEach(c=>{
+      if(done || c.offsetParent === null){ c.classList.remove('done'); return; }
+      const ok = answered(c);
+      c.classList.toggle('done', ok && c.dataset.optional !== '1');
+      if(!ok && !first) first = c;
+    });
+    btn._target = first;
+    btn.classList.toggle('show', !done && !!first);
+  }
+
+  let typeTimer = null;
+  document.addEventListener('change', ()=>{ refresh(); showTip(); });
+  document.addEventListener('input', ()=>{
+    refresh();
+    clearTimeout(typeTimer);
+    typeTimer = setTimeout(showTip, 700);
+  });
+
+  const result = $id('result');
+  if(result) new MutationObserver(refresh).observe(result, {attributes:true, attributeFilter:['class']});
+
+  refresh();
+})();
+
 </script>
 </body>
 </html>
