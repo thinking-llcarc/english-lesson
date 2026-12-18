@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>英語精読｜甲南大学 2026 大問1（制服かカジュアルか）｜THINKING</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@400;600;700;900&family=Zilla+Slab:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+
+
+
+
+
+
+
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --navy:#16263f; --navy2:#22344f; --navy-ink:#0f1c30;
+  --gold:#b8954a; --gold-d:#8f7031; --gold-soft:#f3ecda;
+  --verm:#c8431f; --verm-d:#9e3417; --verm-soft:#fbe9e2;
+  --teal:#1f6b5c; --teal-d:#155346; --teal-soft:#e2f1ed;
+  --blue:#2f5c86; --blue-soft:#e7eef6;
+  --ink:#232830; --muted:#6c6a61; --faint:#9a978c;
+  --paper:#faf7f0; --surface:#ffffff; --surface2:#f5f1e8;
+  --line:#e6dfce; --line2:#d8cfb8;
+  --ok:#1f6b5c; --ng:#c8431f;
+  --shadow:0 1px 2px rgba(22,38,63,.05),0 8px 24px rgba(22,38,63,.06);
+}
+html{scroll-behavior:smooth;}
+body{font-family:"Noto Sans JP",sans-serif;background:var(--paper);color:var(--ink);line-height:1.85;font-size:15.5px;-webkit-font-smoothing:antialiased;padding-bottom:60px;}
+.en{font-family:"Zilla Slab",serif;font-weight:600;letter-spacing:.01em;}
+em{font-style:normal;color:var(--verm);font-weight:600;}
+strong{font-weight:700;}
+
+/* HEADER */
+.top{position:sticky;top:0;z-index:200;background:var(--navy);color:#f4efe3;border-bottom:2px solid var(--gold);}
+.top-in{max-width:1080px;margin:0 auto;padding:11px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+.mark{width:40px;height:40px;border-radius:9px;flex:none;background:linear-gradient(135deg,var(--gold),var(--gold-d));color:var(--navy);font-family:"Noto Serif JP",serif;font-weight:900;font-size:20px;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);}
+.ttl{display:flex;flex-direction:column;line-height:1.3;}
+.ttl b{font-family:"Noto Serif JP",serif;font-size:15px;font-weight:700;letter-spacing:.02em;}
+.ttl span{font-size:10.5px;color:var(--gold);letter-spacing:.14em;font-weight:500;}
+.top-meta{margin-left:auto;font-size:10.5px;color:#c9c2b0;text-align:right;letter-spacing:.03em;}
+
+/* NAV */
+.nav{position:sticky;top:63px;z-index:190;background:rgba(250,247,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav-in{max-width:1080px;margin:0 auto;padding:0 14px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;}
+.nav-in::-webkit-scrollbar{display:none;}
+.tab{flex:none;border:none;background:none;cursor:pointer;padding:12px 15px 10px;font-family:"Noto Sans JP",sans-serif;font-size:13px;font-weight:700;color:var(--muted);border-bottom:2.5px solid transparent;letter-spacing:.02em;white-space:nowrap;transition:.15s;display:flex;flex-direction:column;align-items:flex-start;gap:1px;position:relative;}
+.tab small{font-size:9px;color:var(--faint);font-weight:500;letter-spacing:.1em;}
+.tab .dot{position:absolute;top:9px;right:7px;width:6px;height:6px;border-radius:50%;background:var(--gold);opacity:0;transition:.2s;}
+.tab.done .dot{opacity:1;}
+.tab:hover{color:var(--navy);}
+.tab.on{color:var(--navy);border-bottom-color:var(--gold);}
+.tab.on small{color:var(--gold-d);}
+
+/* LAYOUT */
+.wrap{max-width:1080px;margin:0 auto;padding:30px 22px 40px;}
+.panel{display:none;animation:fade .4s ease;}
+.panel.on{display:block;}
+@keyframes fade{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+@media (prefers-reduced-motion:reduce){.panel.on{animation:none;} html{scroll-behavior:auto;}}
+
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.22em;color:var(--gold-d);text-transform:uppercase;margin-bottom:8px;}
+h1.head{font-family:"Noto Serif JP",serif;font-size:26px;font-weight:900;color:var(--navy);line-height:1.35;letter-spacing:.01em;}
+h1.head .sub{display:block;font-size:14px;font-weight:500;color:var(--muted);margin-top:8px;letter-spacing:.02em;}
+.rule{height:1px;background:linear-gradient(90deg,var(--gold) 0,var(--gold) 46px,var(--line) 46px);margin:16px 0 26px;}
+h2.sec{font-family:"Noto Serif JP",serif;font-size:19px;font-weight:700;color:var(--navy);margin:34px 0 14px;padding-left:13px;border-left:4px solid var(--gold);line-height:1.4;}
+h2.sec:first-child{margin-top:6px;}
+p{margin:0 0 12px;}
+p.lead{font-size:16px;color:#39404a;}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px;}
+.box{border-radius:11px;padding:15px 17px;margin:14px 0;font-size:14.5px;line-height:1.8;}
+.box .lab{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;padding:2px 9px;border-radius:20px;margin-bottom:7px;}
+.box.gold{background:var(--gold-soft);border:1px solid var(--line2);} .box.gold .lab{background:var(--gold);color:#fff;}
+.box.verm{background:var(--verm-soft);border:1px solid #f0cdc0;} .box.verm .lab{background:var(--verm);color:#fff;}
+.box.teal{background:var(--teal-soft);border:1px solid #bfe0d7;} .box.teal .lab{background:var(--teal);color:#fff;}
+.box.navy{background:#eef1f6;border:1px solid #d5ddea;} .box.navy .lab{background:var(--navy);color:#fff;}
+
+/* HERO (overview) */
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#f3efe4;border-radius:16px;padding:30px 30px 26px;position:relative;overflow:hidden;margin-bottom:26px;}
+.hero::after{content:"設計";position:absolute;right:-6px;bottom:-24px;font-family:"Noto Serif JP",serif;font-weight:900;font-size:150px;color:rgba(184,149,74,.10);writing-mode:vertical-rl;letter-spacing:0;line-height:.8;}
+.hero .eyebrow{color:var(--gold);}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:29px;font-weight:900;line-height:1.4;position:relative;z-index:1;}
+.hero p{color:#d5cfc0;font-size:14.5px;max-width:660px;position:relative;z-index:1;margin-top:10px;}
+.thesis{position:relative;z-index:1;margin-top:16px;background:rgba(184,149,74,.14);border:1px solid rgba(184,149,74,.4);border-radius:10px;padding:11px 15px;font-size:13.5px;color:#f0e8d5;}
+.thesis b{color:var(--gold);}
+.stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:20px;position:relative;z-index:1;}
+.stat b{display:block;font-family:"Zilla Slab",serif;font-size:30px;font-weight:700;color:var(--gold);line-height:1;}
+.stat span{font-size:11px;color:#c9c2b0;letter-spacing:.05em;}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+@media (max-width:720px){.grid2{grid-template-columns:1fr;}}
+
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:12px 0 4px;}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;}
+th{background:var(--navy);color:#f2eee2;font-weight:700;font-size:12.5px;letter-spacing:.03em;}
+tr:last-child td{border-bottom:none;}
+td.c{white-space:nowrap;font-weight:700;color:var(--navy);}
+tbody tr:nth-child(even){background:var(--surface2);}
+
+/* PARA MAP */
+.para{display:grid;grid-template-columns:52px 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:13px;overflow:hidden;margin-bottom:14px;box-shadow:var(--shadow);}
+.para-n{background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:16px;gap:3px;}
+.para-n b{font-family:"Zilla Slab",serif;font-size:24px;font-weight:700;color:var(--gold);}
+.para-n span{writing-mode:vertical-rl;font-size:9.5px;letter-spacing:.14em;color:#b9c0cc;margin-top:2px;}
+.para-b{padding:15px 18px;}
+.para-b .theme{font-family:"Noto Serif JP",serif;font-weight:700;color:var(--navy);font-size:15px;margin-bottom:6px;}
+.para-b .theme .k{color:var(--verm);}
+.para-b p{font-size:14px;color:#3a4048;margin-bottom:8px;}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;}
+.utag{font-family:"Zilla Slab",serif;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--gold-soft);color:var(--gold-d);border:1px solid var(--line2);}
+.utag.blank{background:var(--verm-soft);color:var(--verm);border-color:#f0cdc0;}
+
+/* FLOW */
+.flow{display:flex;flex-direction:column;gap:0;margin:14px 0;}
+.fnode{display:grid;grid-template-columns:34px 1fr;gap:12px;position:relative;padding-bottom:16px;}
+.fnode:not(:last-child)::before{content:"";position:absolute;left:16px;top:34px;bottom:-2px;width:2px;background:var(--line2);}
+.fdot{width:34px;height:34px;border-radius:50%;background:var(--surface);border:2px solid var(--gold);color:var(--navy);font-family:"Zilla Slab",serif;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;z-index:1;}
+.fbody{padding-top:3px;}
+.fbody b{font-family:"Noto Serif JP",serif;color:var(--navy);font-size:14.5px;}
+.fbody p{font-size:13.5px;color:#4a5058;margin:3px 0 0;}
+
+.sci{display:grid;grid-template-columns:1fr;gap:12px;}
+.sci .who{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:11px;padding:14px 16px;box-shadow:var(--shadow);}
+.sci .yr{font-family:"Zilla Slab",serif;font-weight:700;color:var(--gold-d);font-size:13px;text-align:right;line-height:1.4;padding-top:2px;min-width:78px;}
+.sci .yr b{display:block;font-size:15px;color:var(--navy);font-family:"Noto Serif JP",serif;}
+.sci .desc b{font-family:"Noto Serif JP",serif;color:var(--navy);}
+.sci .desc p{font-size:13.5px;color:#4a5058;margin:3px 0 0;}
+
+/* QUESTION INDEX */
+.qindex{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 22px;}
+.qjump{font-family:"Zilla Slab",serif;font-weight:700;font-size:13px;width:34px;height:34px;border-radius:8px;border:1px solid var(--line2);background:var(--surface);color:var(--navy);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.15s;}
+.qjump:hover{background:var(--navy);color:#fff;border-color:var(--navy);}
+
+/* QUESTION CARD */
+.q{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:0;margin-bottom:20px;box-shadow:var(--shadow);overflow:hidden;scroll-margin-top:120px;}
+.q-head{display:flex;align-items:center;gap:12px;padding:15px 20px;background:var(--surface2);border-bottom:1px solid var(--line);flex-wrap:wrap;}
+.q-no{font-family:"Zilla Slab",serif;font-weight:700;font-size:15px;background:var(--navy);color:#fff;width:38px;height:38px;border-radius:9px;display:flex;align-items:center;justify-content:center;flex:none;}
+.q-focus{flex:1;min-width:180px;}
+.q-focus .lbl{font-size:10.5px;font-weight:700;letter-spacing:.1em;color:var(--gold-d);}
+.q-focus .en{display:block;font-size:15px;color:var(--navy);line-height:1.5;}
+.q-type{font-size:10.5px;font-weight:700;padding:3px 10px;border-radius:20px;background:#fff;border:1px solid var(--line2);color:var(--muted);letter-spacing:.03em;flex:none;}
+.q-body{padding:18px 20px;}
+.q-body .askjp{font-size:13.5px;color:var(--muted);margin-bottom:12px;}
+
+.choices{display:flex;flex-direction:column;gap:8px;margin-bottom:6px;}
+.ch{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;text-align:left;width:100%;background:var(--surface);border:1.5px solid var(--line2);border-radius:10px;padding:11px 13px;cursor:pointer;font-family:inherit;font-size:14px;color:var(--ink);line-height:1.6;transition:.15s;}
+.ch:hover{border-color:var(--gold);background:#fffdf8;}
+.ch .num{font-family:"Zilla Slab",serif;font-weight:700;color:var(--navy);font-size:15px;width:26px;height:26px;border-radius:6px;background:var(--surface2);display:flex;align-items:center;justify-content:center;flex:none;}
+.ch .mk{font-weight:900;font-size:17px;opacity:0;flex:none;width:20px;text-align:center;}
+.ch.reveal{cursor:default;}
+.ch.reveal.correct{border-color:var(--ok);background:#eef7f4;}
+.ch.reveal.correct .mk{opacity:1;color:var(--ok);}
+.ch.reveal.correct .num{background:var(--ok);color:#fff;}
+.ch.reveal.wrong{border-color:#e9d5cd;background:#fdf6f3;color:#7a6b64;}
+.ch.reveal.wrong .mk{opacity:1;color:var(--ng);}
+.ch.picked{box-shadow:0 0 0 2px var(--navy) inset;}
+
+.reveal-btn{margin-top:12px;background:var(--navy);color:#fff;border:none;border-radius:9px;padding:10px 18px;font-family:inherit;font-size:13.5px;font-weight:700;cursor:pointer;letter-spacing:.03em;transition:.15s;}
+.reveal-btn:hover{background:var(--navy2);}
+
+.solution{display:none;margin-top:16px;border-top:1px dashed var(--line2);padding-top:16px;}
+.solution.show{display:block;animation:fade .3s;}
+.ans-badge{display:inline-flex;align-items:center;gap:8px;background:var(--gold-soft);border:1px solid var(--gold);border-radius:9px;padding:7px 14px;font-weight:700;color:var(--navy);font-size:14px;margin-bottom:12px;}
+.ans-badge .c{font-family:"Zilla Slab",serif;font-size:18px;color:var(--verm);font-weight:700;}
+
+/* EVIDENCE BOX (根拠) */
+.ev{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:12px 0;}
+.ev-hd{background:var(--navy);color:#f2eee2;padding:7px 14px;font-size:10.5px;font-weight:700;letter-spacing:.1em;display:flex;align-items:center;gap:8px;}
+.ev-hd::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);}
+.ev-bd{padding:12px 15px;font-size:13.5px;line-height:1.8;}
+.ev-q{font-family:"Zilla Slab",serif;font-style:italic;color:var(--navy);background:var(--surface2);padding:9px 13px;border-radius:8px;border-left:3px solid var(--gold);margin-bottom:8px;font-size:13.5px;line-height:1.7;}
+.ev-q .h{background:#fbe9c9;font-style:normal;font-weight:700;padding:0 3px;border-radius:3px;color:var(--navy-ink);}
+
+/* CHOICE ANALYSIS */
+.chy-h{font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--faint);text-transform:uppercase;margin:14px 0 7px;}
+.ca-row{display:flex;background:var(--surface);border:1px solid var(--line);border-radius:9px;margin-bottom:6px;overflow:hidden;}
+.ca-mark{flex:none;width:34px;display:flex;align-items:center;justify-content:center;font-family:"Zilla Slab",serif;font-size:16px;font-weight:700;color:#fff;}
+.ca-mark.ok{background:var(--ok);} .ca-mark.ng{background:var(--ng);}
+.ca-bd{padding:9px 13px;font-size:13px;line-height:1.75;flex:1;}
+.ca-bd .k{font-weight:700;} .ca-bd .k.o{color:var(--teal-d);} .ca-bd .k.x{color:var(--verm-d);}
+
+/* CALLOUTS */
+.co{border-radius:9px;padding:11px 14px;margin:10px 0;font-size:13.5px;line-height:1.78;}
+.co .co-lbl{font-size:9.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin-bottom:3px;}
+.co.nav{background:var(--blue-soft);border-left:3px solid var(--navy);} .co.nav .co-lbl{color:var(--navy);}
+.co.gold{background:var(--gold-soft);border-left:3px solid var(--gold);} .co.gold .co-lbl{color:var(--gold-d);}
+.co.teal{background:var(--teal-soft);border-left:3px solid var(--teal);} .co.teal .co-lbl{color:var(--teal-d);}
+.co.verm{background:var(--verm-soft);border-left:3px solid var(--verm);} .co.verm .co-lbl{color:var(--verm-d);}
+
+/* DESCRIPTIVE */
+.desc-write{background:var(--teal-soft);border:1px solid #bfe0d7;border-radius:10px;padding:14px 16px;margin:6px 0;}
+.desc-write .modelans{font-family:"Noto Serif JP",serif;font-weight:600;color:var(--navy);font-size:15px;line-height:1.7;padding:8px 12px;background:#fff;border-radius:8px;border:1px solid #bfe0d7;margin:6px 0;}
+.desc-write .cnt{font-family:"Zilla Slab",serif;font-size:11px;color:var(--teal);font-weight:700;float:right;}
+
+/* READING MAP */
+.tmap{background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:18px 20px;margin-bottom:14px;box-shadow:var(--shadow);}
+.tmap .h{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.tmap .h b{font-family:"Zilla Slab",serif;font-size:20px;color:var(--gold);}
+.tmap .h span{font-family:"Noto Serif JP",serif;font-weight:700;color:var(--navy);font-size:15px;}
+.tmap .key{font-size:11px;font-weight:700;color:var(--gold-d);letter-spacing:.05em;margin:10px 0 4px;}
+.tmap ul{margin:0;padding-left:20px;}
+.tmap li{font-size:13.5px;color:#3a4048;margin-bottom:5px;line-height:1.7;}
+.tmap li em{color:var(--verm);}
+.qbadge{font-family:"Zilla Slab",serif;font-size:10.5px;font-weight:700;color:#fff;background:var(--navy);padding:1px 7px;border-radius:5px;margin-left:4px;}
+
+/* SUMMARY */
+.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px;margin:14px 0;}
+.acell{background:var(--surface);border:1px solid var(--line2);border-radius:9px;padding:8px;text-align:center;box-shadow:var(--shadow);}
+.acell .qn{font-size:10px;color:var(--muted);font-weight:700;letter-spacing:.05em;}
+.acell .av{font-family:"Zilla Slab",serif;font-size:19px;font-weight:700;color:var(--verm);line-height:1.2;}
+.acell.txt .av{font-size:12px;color:var(--navy);font-family:"Noto Sans JP";font-weight:700;line-height:1.35;}
+.route{display:grid;grid-template-columns:36px 1fr;gap:12px;margin-bottom:12px;}
+.route .rn{width:36px;height:36px;border-radius:9px;background:var(--gold-soft);border:1px solid var(--line2);color:var(--gold-d);font-family:"Zilla Slab",serif;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;flex:none;}
+.route b{color:var(--navy);font-family:"Noto Serif JP",serif;}
+.route p{font-size:13.5px;color:#4a5058;margin:2px 0 0;}
+
+/* PANEL NAV */
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:30px;padding-top:18px;border-top:1px solid var(--line);flex-wrap:wrap;}
+.btnp{display:inline-flex;align-items:center;gap:6px;padding:11px 22px;background:var(--navy);color:#fff;border:none;border-radius:10px;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:.15s;}
+.btnp:hover{background:var(--navy2);}
+.btns{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;background:var(--surface);color:var(--navy);border:1px solid var(--line2);border-radius:10px;font-family:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:.15s;}
+.btns:hover{background:var(--surface2);}
+.pnav .sp{flex:1;}
+
+/* FOOTER */
+.foot{border-top:1px solid var(--line);margin-top:40px;padding:22px 22px 6px;text-align:center;color:var(--muted);font-size:12px;}
+.foot a{color:var(--gold-d);text-decoration:none;font-weight:700;}
+.foot .brand{font-family:"Noto Serif JP",serif;font-weight:700;color:var(--navy);font-size:13.5px;letter-spacing:.03em;}
+.foot .cr{font-size:10.5px;color:var(--faint);margin-top:6px;}
+
+.jump-top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;border:none;cursor:pointer;box-shadow:0 6px 18px rgba(22,38,63,.28);font-size:18px;z-index:150;display:none;}
+.jump-top.show{display:block;}
+
+@media (max-width:600px){
+  body{font-size:15px;}
+  .wrap{padding:22px 16px 30px;}
+  h1.head{font-size:21px;} .hero h1{font-size:22px;}
+  .q-head{padding:13px 15px;} .q-body{padding:15px;}
+  .ch{grid-template-columns:26px 1fr auto;font-size:13.5px;}
+}
+
+/* ===== 記述問題 専用コンポーネント ===== */
+.dsteps{margin:14px 0 6px;}
+.dstep{display:grid;grid-template-columns:32px 1fr;gap:12px;position:relative;padding-bottom:14px;}
+.dstep:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:var(--line2);}
+.dstep .dn{width:32px;height:32px;border-radius:8px;background:var(--navy);color:#fff;font-family:"Zilla Slab",serif;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;z-index:1;flex:none;}
+.dstep .db{padding-top:2px;}
+.dstep .db b{display:block;font-family:"Noto Serif JP",serif;color:var(--navy);font-size:14px;margin-bottom:2px;}
+.dstep .db p{font-size:13.5px;color:#414851;margin:0;line-height:1.75;}
+.dstep .db .cite{font-family:"Zilla Slab",serif;font-style:italic;background:var(--surface2);border-left:3px solid var(--gold);border-radius:6px;padding:7px 11px;margin-top:6px;font-size:13px;color:var(--navy);line-height:1.7;}
+.dstep .db .cite .h{background:#fbe9c9;font-style:normal;font-weight:700;padding:0 3px;border-radius:3px;}
+
+.model{background:linear-gradient(160deg,#eef7f4,#e2f1ed);border:1px solid #bfe0d7;border-radius:11px;padding:15px 17px;margin:12px 0;}
+.model .mlab{font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--teal-d);margin-bottom:7px;}
+.model .mtext{font-family:"Noto Serif JP",serif;font-weight:600;color:var(--navy);font-size:15.5px;line-height:1.9;background:#fff;border-radius:8px;padding:11px 14px;border:1px solid #bfe0d7;}
+.model .mtext + .mtext{margin-top:8px;}
+.model .mnote{font-size:12.5px;color:var(--teal-d);margin-top:8px;line-height:1.7;}
+
+/* ルーブリック（要素点・自己採点） */
+.rub{border:1px solid var(--line);border-radius:11px;overflow:hidden;margin:12px 0;background:var(--surface);}
+.rub-hd{background:var(--gold);color:#fff;padding:8px 14px;font-size:11px;font-weight:700;letter-spacing:.08em;display:flex;align-items:center;justify-content:space-between;gap:10px;}
+.rub-hd .sc{background:rgba(255,255,255,.22);border-radius:20px;padding:2px 11px;font-family:"Zilla Slab",serif;font-size:13px;font-weight:700;white-space:nowrap;}
+.rub-row{display:grid;grid-template-columns:auto 1fr auto;gap:11px;align-items:flex-start;padding:11px 14px;border-bottom:1px solid var(--line);cursor:pointer;transition:.15s;}
+.rub-row:last-child{border-bottom:none;}
+.rub-row:hover{background:#fffdf8;}
+.rub-row.on{background:var(--teal-soft);}
+.rub-cb{width:20px;height:20px;border-radius:5px;border:2px solid var(--line2);background:#fff;flex:none;margin-top:2px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;color:#fff;transition:.15s;}
+.rub-row.on .rub-cb{background:var(--teal);border-color:var(--teal);}
+.rub-row.on .rub-cb::after{content:"✓";}
+.rub-el{font-size:13.5px;line-height:1.7;}
+.rub-el b{color:var(--navy);}
+.rub-el .must{display:inline-block;font-size:9.5px;font-weight:700;padding:1px 7px;border-radius:20px;background:var(--verm);color:#fff;margin-left:6px;vertical-align:1px;}
+.rub-el .plus{display:inline-block;font-size:9.5px;font-weight:700;padding:1px 7px;border-radius:20px;background:var(--surface2);color:var(--muted);border:1px solid var(--line2);margin-left:6px;vertical-align:1px;}
+.rub-pt{font-family:"Zilla Slab",serif;font-weight:700;font-size:14px;color:var(--gold-d);white-space:nowrap;padding-top:1px;}
+.rub-foot{padding:9px 14px;background:var(--surface2);font-size:12px;color:var(--muted);border-top:1px solid var(--line);}
+
+/* NG解答例 */
+.ng{background:var(--verm-soft);border:1px solid #f0cdc0;border-radius:11px;padding:14px 16px;margin:12px 0;}
+.ng .nlab{font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--verm-d);margin-bottom:8px;}
+.ng-row{display:grid;grid-template-columns:auto 1fr;gap:10px;margin-bottom:9px;align-items:flex-start;}
+.ng-row:last-child{margin-bottom:0;}
+.ng-row .x{color:var(--verm);font-weight:900;font-size:14px;line-height:1.6;flex:none;}
+.ng-row .nb{font-size:13.5px;line-height:1.75;}
+.ng-row .nb .bad{display:block;font-family:"Noto Serif JP",serif;color:var(--verm-d);background:#fff;border:1px dashed #e5b8a6;border-radius:6px;padding:6px 10px;margin-bottom:4px;font-size:13.5px;}
+.ng-row .nb .why{color:#6b5c56;font-size:12.5px;}
+
+/* 語尾テンプレ表 */
+.mtx{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0 6px;}
+.mtx th,.mtx td{border:1px solid var(--line2);padding:10px 12px;vertical-align:middle;}
+.mtx thead th{background:var(--navy);color:#f2eee2;font-weight:700;font-size:12.5px;}
+.mtx td.cond{background:var(--surface2);font-weight:700;color:var(--navy);font-size:12.5px;white-space:nowrap;}
+.mtx td.tr{background:#fdf6f3;} .mtx td.so{background:#eef7f4;}
+
+/* 対比マトリクス */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0;}
+@media(max-width:720px){.vs{grid-template-columns:1fr;}}
+.vs-col{border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.vs-hd{padding:11px 15px;color:#fff;font-family:"Noto Serif JP",serif;font-weight:700;font-size:15px;}
+.vs-hd small{display:block;font-family:"Zilla Slab",serif;font-size:11px;font-weight:600;opacity:.8;letter-spacing:.05em;}
+.vs-col.t .vs-hd{background:var(--verm);} .vs-col.s .vs-hd{background:var(--teal);}
+.vs-bd{background:var(--surface);padding:13px 15px;}
+.vs-bd .r{font-size:13.5px;line-height:1.7;padding:7px 0;border-bottom:1px dashed var(--line);}
+.vs-bd .r:last-child{border-bottom:none;}
+.vs-bd .r b{display:block;font-size:10.5px;letter-spacing:.06em;color:var(--faint);font-weight:700;margin-bottom:1px;}
+
+/* ===== 対訳（全訳マップ）― 中央大版レイアウト準拠 ===== */
+.tr-sec{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--faint);margin:26px 0 10px;display:flex;align-items:center;gap:9px;}
+.tr-sec::before{content:"";width:26px;height:1px;background:var(--line2);}
+.tr-sec::after{content:"";flex:1;height:1px;background:var(--line2);}
+.tr-sec b{color:var(--navy);font-family:"Noto Serif JP",serif;font-size:14px;font-weight:700;letter-spacing:.02em;}
+.tr-row{display:grid;grid-template-columns:1fr;border-radius:12px;overflow:hidden;border:1px solid var(--line);margin-bottom:12px;box-shadow:var(--shadow);}
+.tr-en{font-family:"Zilla Slab",serif;font-size:14px;line-height:1.95;padding:15px 18px;background:var(--surface);color:var(--ink);}
+.tr-jp{font-family:"Noto Sans JP",sans-serif;font-size:13.5px;line-height:2;padding:15px 18px;background:var(--surface2);color:var(--ink);border-top:1px solid var(--line);}
+.tr-en em,.tr-jp em{color:var(--verm);font-weight:600;}
+.tr-en .ul{border-bottom:1.5px solid var(--gold);padding-bottom:1px;font-weight:700;}
+.tr-en .uln{font-size:9px;font-weight:700;color:var(--gold-d);vertical-align:super;margin-right:1px;line-height:0;font-family:"Noto Sans JP",sans-serif;}
+.tr-slot{min-height:74px;display:flex;align-items:center;justify-content:center;color:var(--faint);font-family:"Noto Sans JP",sans-serif;font-size:12.5px;text-align:center;border:1px dashed var(--line2);border-radius:8px;background:#fdfbf6;padding:12px;line-height:1.7;}
+.tr-jp .tr-slot{background:#f2eee4;}
+.tr-points{margin:0 0 22px;padding:12px 15px;background:var(--gold-soft);border-radius:9px;border-left:3px solid var(--gold);font-size:13px;line-height:1.8;}
+.tr-points .pl{font-size:9.5px;font-weight:700;letter-spacing:.09em;color:var(--gold-d);margin-bottom:4px;}
+.tr-points ul{margin:0;padding-left:18px;}
+.tr-points li{margin-bottom:4px;}
+.tr-points li b{color:var(--navy);}
+.tr-points li em{color:var(--verm);font-weight:600;}
+@media(min-width:760px){
+  .tr-row{grid-template-columns:1fr 1fr;}
+  .tr-jp{border-top:none;border-left:1px solid var(--line);}
+}
+/* 貼り付けパネル */
+.paste{background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:18px 20px;margin-bottom:20px;box-shadow:var(--shadow);}
+.paste h4{font-family:"Noto Serif JP",serif;color:var(--navy);font-size:15px;margin-bottom:6px;}
+.paste p{font-size:13px;color:var(--muted);margin-bottom:10px;}
+.paste .pgrid{display:grid;grid-template-columns:1fr;gap:10px;}
+@media(min-width:760px){.paste .pgrid{grid-template-columns:1fr 1fr;}}
+.paste label{display:block;font-size:11px;font-weight:700;letter-spacing:.05em;color:var(--gold-d);margin-bottom:4px;}
+.paste textarea{width:100%;min-height:110px;border:1px solid var(--line2);border-radius:9px;padding:10px 12px;font-family:inherit;font-size:13px;line-height:1.7;resize:vertical;background:var(--paper);color:var(--ink);}
+.paste textarea:focus{outline:none;border-color:var(--gold);background:#fff;}
+.paste .prow{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap;}
+.paste .msg{font-size:12.5px;color:var(--teal-d);font-weight:700;}
+
+/* ===== 和訳のみ 1カラム表示 ===== */
+.jpbox{background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:6px 20px 14px;margin-bottom:12px;box-shadow:var(--shadow);}
+.jpline{display:grid;grid-template-columns:26px 1fr;gap:10px;padding:11px 0;border-bottom:1px dashed var(--line);align-items:start;}
+.jpline:last-child{border-bottom:none;}
+.jpline .n{font-family:"Zilla Slab",serif;font-weight:700;font-size:14px;color:var(--gold-d);background:var(--gold-soft);border:1px solid var(--line2);border-radius:6px;width:26px;height:26px;display:flex;align-items:center;justify-content:center;margin-top:2px;}
+.jpline .s{font-size:14.5px;line-height:2;color:var(--ink);}
+.jpline .s em{color:var(--verm);font-weight:600;font-style:normal;}
+
+/* ===== 同志社 追加：正答率バッジ・整序・内容一致 ===== */
+.rate{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;}
+.rate.low{background:var(--verm);color:#fff;}
+.rate.mid{background:var(--gold);color:#fff;}
+.rate.hi{background:var(--teal-soft);color:var(--teal-d);border:1px solid #bfe0d7;}
+.ratebar{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:5px;}
+.ratebar i{display:block;height:100%;border-radius:3px;}
+.ratebar i.low{background:var(--verm);} .ratebar i.mid{background:var(--gold);} .ratebar i.hi{background:var(--teal);}
+
+/* 語句整序 */
+.pool{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0;}
+.pw{font-family:"Zilla Slab",serif;font-weight:600;font-size:14px;padding:6px 12px;border-radius:8px;background:var(--surface2);border:1px solid var(--line2);color:var(--navy);}
+.pw.used{background:var(--teal-soft);border-color:var(--teal);color:var(--teal-d);}
+.pw.unused{opacity:.45;text-decoration:line-through;}
+.slots{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;}
+.slot{border:1.5px solid var(--line2);border-radius:9px;padding:8px 12px;text-align:center;background:var(--surface);min-width:88px;}
+.slot .k{font-size:10.5px;font-weight:700;color:var(--muted);}
+.slot .v{font-family:"Zilla Slab",serif;font-weight:700;font-size:15px;color:var(--navy);}
+.slot.hit{border-color:var(--verm);background:var(--verm-soft);}
+.slot.hit .k{color:var(--verm-d);} .slot.hit .v{color:var(--verm-d);}
+.full{background:var(--navy);color:#f2eee2;border-radius:10px;padding:13px 16px;margin:10px 0;font-family:"Zilla Slab",serif;font-size:15px;line-height:1.8;}
+.full b{color:var(--gold);}
+.full .jp{display:block;font-family:"Noto Sans JP",sans-serif;font-size:13.5px;color:#c9c2b0;margin-top:7px;}
+.full .jp b{color:#fff;}
+
+/* 内容一致 8択 */
+.mi{border:1px solid var(--line);border-radius:11px;overflow:hidden;margin-bottom:9px;background:var(--surface);}
+.mi-h{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;padding:11px 13px;cursor:pointer;transition:.15s;}
+.mi-h:hover{background:#fffdf8;}
+.mi .num{font-family:"Zilla Slab",serif;font-weight:700;font-size:14px;width:28px;height:28px;border-radius:7px;background:var(--surface2);color:var(--navy);display:flex;align-items:center;justify-content:center;}
+.mi .st{font-size:13.5px;line-height:1.7;}
+.mi .mk{font-weight:900;font-size:16px;width:22px;text-align:center;opacity:0;}
+.mi.on.ok{border-color:var(--ok);} .mi.on.ok .mi-h{background:#eef7f4;} .mi.on.ok .num{background:var(--ok);color:#fff;} .mi.on.ok .mk{opacity:1;color:var(--ok);}
+.mi.on.ng{border-color:#e9d5cd;} .mi.on.ng .mi-h{background:#fdf6f3;} .mi.on.ng .mk{opacity:1;color:var(--ng);}
+.mi-d{display:none;padding:0 13px 12px;border-top:1px dashed var(--line);}
+.mi.on .mi-d{display:block;padding-top:11px;}
+.mi-d .src{font-size:12.5px;color:var(--muted);background:var(--surface2);border-left:3px solid var(--gold);border-radius:6px;padding:8px 11px;margin-bottom:7px;line-height:1.7;}
+.mi-d .jd{font-size:13px;line-height:1.75;}
+
+
+/* ===== 会話フロー表示（大問2） ===== */
+.conv{margin:14px 0;}
+.cturn{display:grid;grid-template-columns:70px 1fr;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);align-items:start;}
+.cturn:last-child{border-bottom:none;}
+.cturn .who{font-family:"Zilla Slab",serif;font-weight:700;font-size:13px;color:#fff;background:var(--navy);border-radius:6px;padding:3px 0;text-align:center;height:fit-content;}
+.cturn.john .who{background:var(--blue,#2f5c86);}
+.cturn.sarah .who{background:var(--verm);}
+.cturn.david .who{background:var(--teal);}
+.cturn.setup .who{background:var(--gold);}
+.cturn .say{font-size:14px;line-height:1.85;color:var(--ink);}
+.cturn .say b{background:#fbe9c9;color:var(--navy);padding:0 3px;border-radius:3px;font-weight:700;}
+.cturn .memo{display:block;margin-top:4px;font-size:11.5px;color:var(--gold-d);font-weight:700;}
+.cturn.setup{background:var(--surface2);border-radius:9px;padding:11px 13px;border-bottom:none;margin-bottom:6px;}
+.cturn.setup .say{font-size:13px;color:var(--muted);}
+
+
+/* ==== ダークモード無効化：端末がダークでも文字が消えないよう配色を固定 ==== */
+:root{ color-scheme: light; }
+@media (prefers-color-scheme: dark){
+  :root{
+    --navy:#16263f; --navy2:#22344f; --navy-ink:#0f1c30;
+    --gold:#b8954a; --gold-d:#8f7031; --gold-soft:#f3ecda;
+    --verm:#c8431f; --verm-d:#9e3417; --verm-soft:#fbe9e2;
+    --teal:#1f6b5c; --teal-d:#155346; --teal-soft:#e2f1ed;
+    --blue:#2f5c86; --blue-soft:#e7eef6;
+    --ink:#232830; --muted:#6c6a61; --faint:#9a978c;
+    --paper:#faf7f0; --surface:#ffffff; --surface2:#f5f1e8;
+    --line:#e6dfce; --line2:#d8cfb8;
+    --ok:#1f6b5c; --ng:#c8431f;
+  }
+  html, body{ background:var(--paper) !important; color:var(--ink) !important; }
+  /* 明るいセル上の本文は必ず濃色に固定（白文字化による消失を防ぐ） */
+  table, .mtx, .mtx td, .mtx th tbody tr, .box, .para, .para-b, .tr-points, .jpbox,
+  .q, .ch, .ev, .ca-row, .rub, .conv, .cturn, .theme, p, li, span, td, div{
+    -webkit-text-fill-color: currentColor;
+  }
+  .mtx td{ color:var(--ink); }
+  .mtx tbody tr:nth-child(even){ background:var(--surface2); }
+  .box.navy{ background:#eef1f6; }
+}
+
+
+/* ==== 文字消え防止：明色背景セル・本文の文字色を濃色で明示固定 ==== */
+.mtx td{ color:var(--ink); }                 /* 通常セル（2・3列目）を濃紺で固定 */
+.mtx td.cond{ color:var(--navy); }
+.mtx td.tr, .mtx td.so{ color:var(--ink); }
+.mtx td b, .mtx td strong{ color:var(--navy); }   /* 表内の太字も濃色 */
+.box{ color:var(--ink); }                    /* 明色ボックス本文 */
+.box.navy{ color:var(--ink); }
+.para-b, .para-b p, .theme{ color:var(--ink); }
+.para-b .theme{ color:var(--navy); }
+.tr-points, .tr-points li, .tr-points ul{ color:var(--ink); }
+.jpbox, .jpline .s{ color:var(--ink); }
+.conv .say{ color:var(--ink); }
+.route > div{ color:var(--ink); }
+.q, .ch{ color:var(--ink); }
+/* 濃色背景に乗る白系文字は従来どおり（ここで上書きしない） */
+
+
+/* ==== 表セルの背景・文字色をセル自身に直接固定（透過事故を根絶） ==== */
+.mtx thead th{ background:var(--navy) !important; color:#f2eee2 !important; }
+.mtx tbody td{ background:var(--surface) !important; color:var(--ink) !important; }
+.mtx tbody tr:nth-child(even) td{ background:var(--surface2) !important; }
+.mtx tbody td.cond{ background:var(--surface2) !important; color:var(--navy) !important; }
+.mtx tbody td b, .mtx tbody td strong{ color:var(--navy) !important; }
+@media (prefers-color-scheme: dark){
+  .mtx thead th{ background:var(--navy) !important; color:#f2eee2 !important; }
+  .mtx tbody td{ background:var(--surface) !important; color:var(--ink) !important; }
+  .mtx tbody tr:nth-child(even) td{ background:var(--surface2) !important; }
+  .mtx tbody td.cond{ background:var(--surface2) !important; color:var(--navy) !important; }
+  .mtx tbody td b, .mtx tbody td strong{ color:var(--navy) !important; }
+}
+
+
+
+
+
+/* 設問文：英文＋和訳 */
+.q-body .askjp .aen{display:block;font-size:13.5px;color:var(--ink);line-height:1.8;margin-bottom:9px;font-weight:500;}
+.q-body .askjp .ajp{display:block;font-size:13px;color:var(--ink);line-height:1.8;padding:9px 12px;background:var(--surface2);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;}
+.q-body .askjp .ajp b{color:var(--gold-d);}
+/* 選択肢の和訳 */
+.ch .cjp{display:block;margin-top:5px;padding-top:5px;border-top:1px dashed var(--line2);font-size:12.5px;color:var(--muted);line-height:1.72;font-family:"Noto Sans JP",sans-serif;}
+.ch.reveal.correct .cjp{color:var(--teal-d);border-top-color:#bfe0d6;}
+.ch.reveal.wrong .cjp{color:#8d7b73;}
+.mi .st .cjp{display:block;margin-top:5px;padding-top:5px;border-top:1px dashed var(--line2);font-size:12.5px;color:var(--muted);line-height:1.72;font-family:"Noto Sans JP",sans-serif;}
+/* 全選択肢照合ブロックの構造化 */
+.ca-bd .cj{display:block;margin:6px 0 7px;padding:7px 11px;background:var(--surface2);border-radius:7px;font-size:12.5px;color:var(--navy);line-height:1.72;}
+.ca-bd .cj b{color:var(--gold-d);}
+.ca-bd .tag,.jd .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:4px;margin-right:7px;vertical-align:1px;white-space:nowrap;}
+.ca-bd .tag.g,.jd .tag.g{background:var(--teal-soft);color:var(--teal-d);}
+.ca-bd .tag.v,.jd .tag.v{background:var(--verm-soft);color:var(--verm-d);}
+.ca-bd .tag.n,.jd .tag.n{background:var(--blue-soft);color:var(--navy);}
+/* 解答プロセス：見出しの<b>だけブロック、本文中の<b>はインラインに */
+.dstep .db p b{display:inline;font-family:"Noto Sans JP",sans-serif;font-size:inherit;color:var(--navy-ink);margin:0;font-weight:700;}
+/* 責任の移動図 */
+.flow{margin:16px 0 8px;}
+.flow-row{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:11px 0 11px 16px;border-left:3px solid var(--gold);border-bottom:1px dashed var(--line2);align-items:baseline;}
+.flow-row:last-child{border-bottom:0;}
+.flow-row .ph{font-family:"Noto Serif JP",serif;font-weight:700;color:var(--navy);font-size:13.5px;}
+.flow-row .bd{font-size:13.5px;color:var(--ink);line-height:1.75;}
+@media (max-width:520px){
+  .q-body .askjp .aen{font-size:13px;}
+  .ch .cjp{font-size:12px;}
+  .flow-row{grid-template-columns:1fr;gap:3px;padding-left:12px;}
+}
+@media (prefers-color-scheme: dark){
+  .q-body .askjp .aen{color:var(--ink) !important;}
+  .q-body .askjp .ajp{background:var(--surface2) !important;color:var(--ink) !important;}
+  .ch .cjp,.mi .st .cjp{color:var(--muted) !important;}
+  .ch.reveal.correct .cjp{color:var(--teal-d) !important;}
+  .ch.reveal.wrong .cjp{color:#8d7b73 !important;}
+  .ca-bd .cj{background:var(--surface2) !important;color:var(--navy) !important;}
+  .ca-bd .tag.g,.jd .tag.g{background:var(--teal-soft) !important;color:var(--teal-d) !important;}
+  .ca-bd .tag.v,.jd .tag.v{background:var(--verm-soft) !important;color:var(--verm-d) !important;}
+  .ca-bd .tag.n,.jd .tag.n{background:var(--blue-soft) !important;color:var(--navy) !important;}
+  .dstep .db p b{color:var(--navy-ink) !important;}
+  .flow-row .ph{color:var(--navy) !important;}
+  .flow-row .bd{color:var(--ink) !important;}
+}
+
+/* 長い文を入れる条件セルは折り返す（既定の cond は nowrap のため） */
+.mtx td.cond.wrap{white-space:normal !important;line-height:1.75;}
+
+/* ===== 手順カード ===== */
+.proc{display:grid;grid-template-columns:52px 1fr;gap:0 14px;background:var(--surface);
+  border:1px solid var(--line);border-radius:13px;padding:15px 17px 14px;margin:13px 0 0;}
+.proc .pn{grid-row:1 / span 3;font-family:"Zilla Slab",serif;font-weight:700;font-size:15px;
+  color:#f2eee2;background:var(--navy);border-radius:10px;height:40px;
+  display:flex;align-items:center;justify-content:center;}
+.proc .ph{font-family:"Noto Serif JP",serif;font-weight:700;font-size:15px;color:var(--navy-ink);
+  line-height:1.6;margin:0 0 7px;align-self:center;}
+.proc .pb{font-size:13.6px;line-height:1.95;color:var(--ink);margin:0;}
+.proc .pb b{color:var(--navy-ink);}
+.proc .pb u{text-decoration:none;border-bottom:2px solid #e3d6b4;padding-bottom:1px;}
+.proc .pb em{font-style:normal;color:var(--teal-d);font-weight:600;}
+.proc .px{margin:10px 0 0;padding:10px 12px;background:var(--surface2);border-radius:9px;
+  font-size:12.9px;line-height:1.9;color:var(--ink);}
+.proc .px .xl{display:block;font-family:"Zilla Slab",serif;font-size:11px;font-weight:700;
+  letter-spacing:.08em;color:var(--gold-d);margin-bottom:4px;}
+.proc .px b{color:var(--navy-ink);}
+.proc .px u{text-decoration:none;border-bottom:2px solid #e3d6b4;}
+@media (max-width:560px){
+  .proc{grid-template-columns:1fr;gap:0;}
+  .proc .pn{grid-row:auto;width:46px;margin-bottom:9px;}
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .proc{background:var(--surface) !important;border-color:var(--line2) !important;}
+  :root:not([data-theme="light"]) .proc .pn{background:#2d4a73 !important;color:#eaf1fa !important;}
+  :root:not([data-theme="light"]) .proc .px{background:var(--surface2) !important;}
+  :root:not([data-theme="light"]) .proc .pb,:root:not([data-theme="light"]) .proc .px{color:var(--ink) !important;}
+}
+
+/* 設問IDが「1-iii」「3-あ」のように長いので、丸ではなく角丸の札にする */
+.q-no{font-family:"Zilla Slab",serif !important;font-size:13.5px !important;
+  width:auto !important;min-width:46px;height:34px !important;padding:0 10px;border-radius:9px !important;
+  letter-spacing:.01em;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;}
+
+/* ===== 咀嚼訳ブロック ===== */
+.chew{margin:10px 0 0;padding:14px 16px 13px;background:linear-gradient(180deg,#fdfaf3 0%,#faf6ec 100%);
+  border:1px solid #e8dcc0;border-left:4px solid var(--gold);border-radius:0 11px 11px 0;}
+.chew .cl{display:block;font-family:"Noto Serif JP",serif;font-size:11.5px;font-weight:700;letter-spacing:.1em;
+  color:var(--gold-d);margin-bottom:8px;}
+.chew .cl i{font-style:normal;font-weight:500;letter-spacing:.02em;color:var(--muted);margin-left:8px;font-size:11px;
+  font-family:"Noto Sans JP",sans-serif;}
+.chew p{margin:0;font-size:13.8px;line-height:2.0;color:var(--ink);font-family:"Noto Sans JP",sans-serif;}
+.chew p b{color:var(--navy-ink);font-weight:700;}
+.chew p u{text-decoration:none;border-bottom:2px solid #f0deb4;padding-bottom:1px;}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .chew{background:var(--surface2) !important;border-color:var(--line2) !important;
+    border-left-color:var(--gold) !important;}
+  :root:not([data-theme="light"]) .chew p{color:var(--ink) !important;}
+  :root:not([data-theme="light"]) .chew p b{color:var(--navy-ink) !important;}
+  :root:not([data-theme="light"]) .chew .cl{color:var(--gold-d) !important;}
+  :root:not([data-theme="light"]) .chew .cl i{color:var(--muted) !important;}
+}
+:root[data-theme="dark"] .chew{background:var(--surface2) !important;border-color:var(--line2) !important;}
+:root[data-theme="dark"] .chew p{color:var(--ink) !important;}
+
+/* ===== 文挿入の確定順序表（.pmap：.para と名前がぶつからないようにする） ===== */
+table.pmap{width:100%;border-collapse:collapse;margin:13px 0 0;font-size:13px;display:table;}
+table.pmap thead th{background:var(--navy) !important;color:#f2eee2 !important;
+  font-family:"Noto Serif JP",serif;font-size:12px;padding:9px 11px;text-align:left;font-weight:700;}
+table.pmap tbody td{border:1px solid var(--line2);padding:10px 11px;vertical-align:top;line-height:1.78;
+  background:var(--surface) !important;color:var(--ink) !important;}
+table.pmap td.ord{font-family:"Zilla Slab",serif;font-weight:700;text-align:center;white-space:nowrap;
+  background:var(--surface2) !important;color:var(--navy-ink) !important;width:58px;}
+table.pmap td.blk{font-family:"Noto Serif JP",serif;font-weight:700;text-align:center;white-space:nowrap;
+  color:var(--verm-d) !important;width:56px;}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) table.pmap tbody td{background:var(--surface) !important;color:var(--ink) !important;}
+  :root:not([data-theme="light"]) table.pmap td.ord{background:var(--surface2) !important;color:var(--navy-ink) !important;}
+}
+
+/* ===== 段落要旨カード ===== */
+.pg{background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:16px 18px 15px;margin:13px 0 0;}
+.pg-h{display:flex;align-items:center;gap:11px;margin:0 0 10px;flex-wrap:wrap;}
+.pg-n{font-family:"Zilla Slab",serif;font-weight:700;font-size:12.5px;background:var(--navy);color:#f2eee2;
+  border-radius:7px;padding:3px 9px;white-space:nowrap;}
+.pg-t{font-family:"Noto Serif JP",serif;font-weight:700;font-size:14.5px;color:var(--navy-ink);}
+.pg-b{font-family:"Zilla Slab",serif;font-size:11.5px;font-weight:600;color:var(--gold-d);
+  border:1px solid var(--line2);border-radius:999px;padding:2px 9px;white-space:nowrap;}
+.pg .ln{margin:0 0 7px;font-size:13.6px;line-height:1.95;color:var(--ink);}
+.pg .ln:last-of-type{margin-bottom:0;}
+.pg .ln b{color:var(--navy-ink);}
+.pg .ln u{text-decoration:none;border-bottom:2px solid #e3d6b4;padding-bottom:1px;}
+.pg .ln em{font-style:normal;color:var(--teal-d);font-weight:600;}
+.pg .pts{margin:11px 0 0;padding:11px 13px;background:var(--surface2);border-radius:10px;}
+.pg .pts ul{margin:0;padding-left:17px;}
+.pg .pts li{font-size:12.8px;line-height:1.9;color:var(--ink);margin:0 0 6px;}
+.pg .pts li:last-child{margin-bottom:0;}
+.pg .pts li b{color:var(--navy-ink);}
+.pg .pts li u{text-decoration:none;border-bottom:2px solid #e3d6b4;padding-bottom:1px;}
+.pg .pts li em{font-style:normal;color:var(--verm-d);font-weight:600;}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .pg{background:var(--surface) !important;border-color:var(--line2) !important;}
+  :root:not([data-theme="light"]) .pg .pts{background:var(--surface2) !important;}
+  :root:not([data-theme="light"]) .pg .ln,:root:not([data-theme="light"]) .pg .pts li{color:var(--ink) !important;}
+  :root:not([data-theme="light"]) .pg-n{background:#2d4a73 !important;color:#eaf1fa !important;}
+}
+
+.q-no{min-width:40px !important;}
+table.pmap td.blk{color:var(--teal-d) !important;width:70px;}
+
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <div class="mark">甲</div>
+    <div class="ttl"><b>英語精読・完全解説</b><span>甲南大学 2026 ／ 英語 大問1</span></div>
+    <div class="top-meta">職場の服装 ― 制服かカジュアルか<br>設問1〜13・全13問</div>
+  </div>
+</header>
+<nav class="nav">
+  <div class="nav-in">
+    <button class="tab on" data-p="0"><span class="dot"></span><small>STRATEGY</small>この大問の攻略</button>
+    <button class="tab" data-p="1"><span class="dot"></span><small>MAP</small>7段落の流れ</button>
+    <button class="tab" data-p="2"><span class="dot"></span><small>CORE</small>設問は段落順</button>
+    <button class="tab" data-p="3"><span class="dot"></span><small>METHOD</small>知らない熟語の処理</button>
+    <button class="tab" data-p="4"><span class="dot"></span><small>設問1〜3</small>第1段落</button>
+    <button class="tab" data-p="5"><span class="dot"></span><small>設問4・5</small>内容一致</button>
+    <button class="tab" data-p="6"><span class="dot"></span><small>設問6・7</small>熟語の言い換え</button>
+    <button class="tab" data-p="7"><span class="dot"></span><small>設問8〜11</small>第4・5段落</button>
+    <button class="tab" data-p="8"><span class="dot"></span><small>設問12・13</small>まとめと結論</button>
+    <button class="tab" data-p="9"><span class="dot"></span><small>READING</small>要旨＋咀嚼訳</button>
+    <button class="tab" data-p="10"><span class="dot"></span><small>REVIEW</small>総まとめ</button>
+  </div>
+</nav>
+<div class="wrap">
+<section class="panel on" id="p0">
+  <div class="hero">
+    <div class="eyebrow">Reading Strategy</div>
+    <h1>段落をひとつ読むごとに、<br>設問をひとつ解ける。<br>そういう作りの問題。</h1>
+    <p><b>13問のうち6問が「このパラグラフの内容と一致するもの」です</b>。<u>設問1は第1段落、設問4は第2段落、設問5は第3段落、設問8は第4段落、設問9は第5段落、設問12は第6段落</u>。<em>しかも出題順と段落順が完全に一致しています</em>。だから、<b>本文を最後まで読んでから設問に戻る必要がありません</b>。段落を読み終えるたびに、その段落の設問を片づけていく。それがこの大問の正しい解き方です。</p>
+    <div class="thesis"><b>この文章の骨格：</b>①制服を着ると自分が変わる（第1段落・シェフのミューズ）。②<u>制服は「仲間である印」になる</u>（第2段落・心理学者2人）。③<b>だが本当に仕事に良いのか。最近の研究はカジュアル有利</b>（第3段落・スターバックス）。④大企業も緩め始めた（第4段落・ハリデー）。⑤<u>服装は、見られ方と自己認識の両方を変える</u>（第5段落・航空会社の実験）。⑥結局は業界による（第6段落）。⑦<b>だから答えは複雑だ</b>（第7段落）。</div>
+    <div class="stats">
+      <div class="stat"><b>7</b><span>段落</span></div>
+      <div class="stat"><b>13</b><span>設問数</span></div>
+      <div class="stat"><b>6</b><span>段落内容一致</span></div>
+      <div class="stat"><b>4</b><span>熟語の言い換え</span></div>
+    </div>
+  </div>
+
+  <h2 class="sec">設問の並びと攻め方</h2>
+  <table class="mtx">
+    <thead><tr><th style="width:13%">設問</th><th style="width:21%">種類</th><th>攻め方</th></tr></thead>
+    <tbody>
+      <tr><td class="cond">1</td><td>第1段落の内容一致</td><td><b>ミューズの発言を写した選択肢を選ぶ</b>。<u>band を音楽のバンドと読むと丸ごと外す</u>。</td></tr>
+      <tr><td class="cond">2</td><td>空所・熟語</td><td><b>go so far as to do</b>。<u>as long as の記憶に引っ張られない</u>。</td></tr>
+      <tr><td class="cond">3</td><td>下線部・語義</td><td><b>adopt an attitude</b>。<u>答えと同じ take on が第2段落に出てくる</u>。</td></tr>
+      <tr><td class="cond">4</td><td>第2段落の内容一致</td><td><b>キーワードは「所属」ひとつ</b>。<u>group mentality を含むものが答え</u>。</td></tr>
+      <tr><td class="cond">5</td><td>第3段落の内容一致</td><td><b>40パーセントが何の数字か</b>。<u>invite + 人 + to do の形も問われている</u>。</td></tr>
+      <tr><td class="cond">6</td><td>下線部・熟語</td><td><b>in light of</b>。<u>前後が順接か逆接かで in spite of が落ちる</u>。</td></tr>
+      <tr><td class="cond">7</td><td>下線部・熟語</td><td><b>do away with</b>。<u>緩めたのか、なくしたのかを直後で判定</u>。</td></tr>
+      <tr><td class="cond">8</td><td>第4段落から2つ</td><td><b>ハリデーの発言は過去の自分と雇用主の方針に分かれる</b>。<u>そこから1つずつ</u>。</td></tr>
+      <tr><td class="cond">9</td><td>第5段落の内容一致</td><td><b>最終文が結論</b>。<u>although の後ろだけ反転させた誤答に注意</u>。</td></tr>
+      <tr><td class="cond">10</td><td>下線部・熟語</td><td><b>expect A from B</b>。<u>「期待する」ではなく「結びつける」</u>。</td></tr>
+      <tr><td class="cond">11</td><td>下線部・指示語</td><td><b>見ている側はどちらか</b>。<u>後ろの述語で決まる</u>。</td></tr>
+      <tr><td class="cond">12</td><td>第6段落の内容一致</td><td><b>第1文がそのまま答え</b>。<u>誤答3つは本文の語を別の意味で使っている</u>。</td></tr>
+      <tr><td class="cond">13</td><td>空所・要約</td><td><b>コロンの後ろは「複雑さ」の中身</b>。<u>要素を3つ並べたものを選ぶ</u>。</td></tr>
+    </tbody>
+  </table>
+
+  <h2 class="sec" style="margin-top:26px;">まず知っておくべき3つのこと</h2>
+  <div class="box navy"><span class="lab">1. 読み切ってから解く、をやめる</span>
+  <b>段落と設問が1対1で並んでいます</b>。<u>第1段落を読んだら設問1。第2段落を読んだら設問4。そのまま最後まで</u>。<em>全部読んでから設問に戻ると、どの段落に何が書いてあったかを探し直すことになり、二度読みになります</em>。この大問では、その時間がまるごと無駄になります。</div>
+  <div class="box teal" style="margin-top:11px;"><span class="lab">2. 熟語が4問。しかも単語帳に載りにくいものばかり</span>
+  <b>go so far as to／in light of／do away with／expect A from B</b>。<u>どれも語そのものは簡単で、組み合わせで意味が決まる型</u>。<em>知らない場合にどう処理するかは、METHODのタブにまとめました</em>。知識がなくても、前後の向きと代入で3つまでは落とせます。</div>
+  <div class="box gold" style="margin-top:11px;"><span class="lab">3. この文章は、どちらが良いとも言っていない</span>
+  <b>制服派（第1・2段落）とカジュアル派（第3・4段落）を並べ、最後に「業界による」で閉じます</b>。<u>結論は出ません</u>。<em>設問13で「自由を重んじるべきだ」「いずれ分かる」といった片方に寄せた選択肢が用意されているのは、ここを読み違える人がいるからです</em>。</div>
+
+  <div class="pnav"><span></span><span class="sp"></span><button class="btnp" data-go="1">7段落の流れ →</button></div>
+</section>
+<section class="panel" id="p1">
+  <h2 class="sec">7段落の流れ</h2>
+  <div class="box navy"><span class="lab">読む前に</span>この文章は<b>「制服はいい → でも本当か → カジュアルもいい → どちらとも言えない」</b>という順に進みます。<u>途中で論の向きが一度反転します。その転換点が第3段落の But is wearing a uniform actually better for business?</u>。<em>ここより前が制服派、ここより後がカジュアル派だと分けて読むと、人物と主張を取り違えません</em>。</div>
+  <table class="mtx" style="margin-top:13px;">
+    <thead><tr><th style="width:13%">段落</th><th style="width:26%">役割</th><th>中身</th><th style="width:19%">設問</th></tr></thead>
+    <tbody>
+<tr><td class="cond">第1段落</td><td><b>制服を着ると、自分が変わる</b></td><td>シェフのミューズ。白衣を着ると論理的になり、特権的な仲間の一員だと感じる</td><td style="white-space:nowrap;font-size:12.3px;">設問1・2・3</td></tr>
+<tr><td class="cond">第2段落</td><td><b>制服は「仲間である印」</b></td><td>パインとメア。所属意識が高い成果につながる。集団心理が服装規定を好ませる</td><td style="white-space:nowrap;font-size:12.3px;">設問4</td></tr>
+<tr><td class="cond">第3段落</td><td><b>だが本当に良いのか</b></td><td>研究ははっきりしない。最近はカジュアル有利。スターバックスが規定を廃止</td><td style="white-space:nowrap;font-size:12.3px;">設問5・6・7</td></tr>
+<tr><td class="cond">第4段落</td><td><b>大企業も緩め始めた</b></td><td>レノボ、ユニリーバ。ハリデーは「カジュアルのほうが生産的」</td><td style="white-space:nowrap;font-size:12.3px;">設問8</td></tr>
+<tr><td class="cond">第5段落</td><td><b>服装は見られ方と自己認識を変える</b></td><td>航空会社の実験。カジュアルにしたら乗務員も客も態度が変わった</td><td style="white-space:nowrap;font-size:12.3px;">設問9・10・11</td></tr>
+<tr><td class="cond">第6段落</td><td><b>結局は業界による</b></td><td>メア。制服を好む人も嫌がる人もいる。要素が多く複雑</td><td style="white-space:nowrap;font-size:12.3px;">設問12</td></tr>
+<tr><td class="cond">第7段落</td><td><b>だから答えは複雑だ</b></td><td>コロンの後ろで、複雑さの中身を示して終わる</td><td style="white-space:nowrap;font-size:12.3px;">設問13</td></tr>
+    </tbody>
+  </table>
+
+  <h2 class="sec" style="margin-top:26px;">登場人物を取り違えない</h2>
+  <div class="box teal"><span class="lab">制服の側</span><b>レイチェル・ミューズ</b>（シェフ・第1段落）＝白衣を着ると論理的になり、特権的な仲間の一員だと感じる。<br><b>カレン・パイン</b>（ファッション心理学者・第2、5段落）＝制服は所属意識を与える。ただし第5段落では「仕事に合った服が一番」と中立に寄る。<br><b>キャロリン・メア</b>（心理学者・第2、6段落）＝集団に属する感覚が成果につながる。第6段落では「業界による」とまとめる。</div>
+  <div class="box verm" style="margin-top:11px;"><span class="lab">カジュアルの側</span><b>アンドリュー・ハリデー</b>（インディゴ・メディア経営者・第4段落）＝好きな服のほうが生産的。スタッフにも制服を着せない。<u>ただし顧客との会議では正装している</u>。<em>この例外が設問8の誤答（C）になっている</em>。</div>
+  <div class="box gold" style="margin-top:11px;"><span class="lab">パインとメアは2回ずつ登場する</span><b>前半では制服を肯定し、後半では中立になります</b>。<u>同じ人の発言でも、段落によって立ち位置が違う</u>。<em>設問4と設問9、設問12はすべてこの2人の発言を聞いています。どの段落の発言かを必ず確認してください</em>。</div>
+
+  <div class="pnav"><button class="btns" data-go="0">← 攻略</button><span class="sp"></span><button class="btnp" data-go="2">設問は段落順 →</button></div>
+</section>
+<section class="panel" id="p2">
+  <div class="hero">
+    <div class="eyebrow">Core</div>
+    <h1>設問の順番が、<br>段落の順番と<br>完全に一致している。</h1>
+    <p><b>これがこの大問の最大の特徴です</b>。<u>段落内容一致の6問（設問1・4・5・8・9・12）が、第1段落から第6段落まで順番どおりに並んでいます</u>。<em>残りの7問も、すべて該当する段落の中にあります</em>。つまり、<b>設問は本文の進行に沿って置かれている</b>。これを知っているかどうかで、解答時間が大きく変わります。</p>
+  </div>
+
+  <h2 class="sec">設問と段落の対応表</h2>
+  <table class="pmap">
+    <thead><tr><th style="width:70px">段落</th><th style="width:22%">内容一致</th><th style="width:28%">その段落の他の設問</th><th>読み終えた時点で解けること</th></tr></thead>
+    <tbody>
+      <tr><td class="blk">第1段落</td><td><b>設問1</b></td><td>設問2（空所）・設問3（語義）</td><td><u>3問</u>。<em>段落を読み終えた時点で、ここまで片づく</em></td></tr>
+      <tr><td class="blk">第2段落</td><td><b>設問4</b></td><td>—</td><td><u>1問</u>。<em>キーワードは「所属」ひとつ</em></td></tr>
+      <tr><td class="blk">第3段落</td><td><b>設問5</b></td><td>設問6（in light of）・設問7（do away with）</td><td><u>3問</u>。<em>熟語2つが同じ段落に集まっている</em></td></tr>
+      <tr><td class="blk">第4段落</td><td><b>設問8</b></td><td>—</td><td><u>1問</u>。<em>ただし2つ選ぶので配点は重い</em></td></tr>
+      <tr><td class="blk">第5段落</td><td><b>設問9</b></td><td>設問10（expect from）・設問11（指示語）</td><td><u>3問</u>。<em>この段落がいちばん密度が高い</em></td></tr>
+      <tr><td class="blk">第6段落</td><td><b>設問12</b></td><td>—</td><td><u>1問</u>。<em>第1文で決まる</em></td></tr>
+      <tr><td class="blk">第7段落</td><td>—</td><td>設問13（空所・要約）</td><td><u>1問</u>。<em>第5・第6段落の内容を集める</em></td></tr>
+    </tbody>
+  </table>
+
+  <h2 class="sec" style="margin-top:28px;">だから、解く順番はこうする</h2>
+  <div class="proc">
+    <div class="pn">1</div>
+    <div class="ph">設問にひととおり目を通してから本文に入る</div>
+    <p class="pb"><b>読むのは設問文だけで、選択肢は読みません</b>。<u>「第1段落、第2段落……と順に聞かれるんだな」と確認し、下線部の番号が本文のどこにあるかを押さえる</u>。<em>ここにかける時間は1分で十分です</em>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span><b>下線部は(1)から(12)まで、本文に順番どおり打たれています</b>。<u>(1)(4)(5)(8)(9)(12)が段落の先頭にあり、それが内容一致の設問</u>。<em>残りの番号が語義や指示語。この構造が見えれば、あとは流すだけ</em>。</div>
+  </div>
+
+  <div class="proc">
+    <div class="pn">2</div>
+    <div class="ph">1段落読んだら、その段落の設問を全部解く</div>
+    <p class="pb"><b>内容が頭に残っているうちに解くのが、いちばん速くて正確です</b>。<u>段落の記憶が新しいので、選択肢を本文に照らす作業が一瞬で終わる</u>。<em>時間をおくと、どこに何が書いてあったかを探し直すことになります</em>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span><b>第1段落を読んだら、設問1・2・3を解く</b>。<u>第3段落を読んだら、設問5・6・7を解く</u>。<em>第5段落を読んだら、設問9・10・11。この3つの段落で9問、つまり全体の7割が片づきます</em>。</div>
+  </div>
+
+  <div class="proc">
+    <div class="pn">3</div>
+    <div class="ph">最後の設問13だけ、読み終えてから解く</div>
+    <p class="pb"><b>設問13は文章全体の要約です</b>。<u>第5段落と第6段落の両方から要素を集める必要がある</u>。<em>ここだけは、最後まで読んでから手をつけます</em>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span><b>正解の要素は3つ</b>。<u>industry は第6段落第1文、the work と what everyone else is wearing は第5段落のパインの発言</u>。<em>段落をまたいで集められるかが問われています</em>。</div>
+  </div>
+
+  <h2 class="sec" style="margin-top:28px;">段落内容一致の6問は、どれも同じ手順で解ける</h2>
+  <div class="box navy"><span class="lab">手順</span><b>①段落のキーワードを1語決める → ②選択肢の中で、そのキーワードの話をしているものを探す → ③残りは「どこが違うか」を言いながら消す</b>。<u>選択肢を4つとも訳してから比べるのは、いちばん遅い解き方です</u>。</div>
+  <table class="mtx" style="margin-top:13px;">
+    <thead><tr><th style="width:13%">設問</th><th style="width:24%">段落のキーワード</th><th>正解の決まり方</th></tr></thead>
+    <tbody>
+      <tr><td class="cond">1</td><td><b>ミューズの発言</b></td><td><u>enjoy と cooking clothes がそのまま使われている選択肢</u></td></tr>
+      <tr><td class="cond">4</td><td><b>所属（belonging）</b></td><td><u>group mentality を含むのは1つだけ</u></td></tr>
+      <tr><td class="cond">5</td><td><b>スターバックスの方針</b></td><td><u>髪の色で自己主張、が本文そのまま</u></td></tr>
+      <tr><td class="cond">8</td><td><b>ハリデーの過去と方針</b></td><td><u>used to hate と no need to の2文から1つずつ</u></td></tr>
+      <tr><td class="cond">9</td><td><b>自己認識が行動を変える</b></td><td><u>最終文の後半がそのまま正解になる</u></td></tr>
+      <tr><td class="cond">12</td><td><b>業界による</b></td><td><u>第1文の depends on が varies according to に化ける</u></td></tr>
+    </tbody>
+  </table>
+  <div class="box gold" style="margin-top:13px;"><span class="lab">共通する誤答の作り方</span><b>この6問の誤答は、ほぼすべて「本文の語を使って、意味だけ変える」型です</b>。<u>設問5の40%（幅を割合に）、設問9の although の後ろ（自信の有無を反転）、設問12の in the morning（午前と午後の比較を捏造）</u>。<em>本文にある語が見つかっても安心せず、その語がどういう文の中にあったかまで戻ってください</em>。</div>
+
+  <div class="pnav"><button class="btns" data-go="1">← 7段落の流れ</button><span class="sp"></span><button class="btnp" data-go="3">知らない熟語の処理 →</button></div>
+</section>
+<section class="panel" id="p3">
+  <div class="hero">
+    <div class="eyebrow">Method</div>
+    <h1>熟語を知らなくても、<br>3つまでは落とせる。</h1>
+    <p><b>この大問の熟語問題は4つ</b>。<u>go so far as to（設問2）、in light of（設問6）、do away with（設問7）、expect A from B（設問10）</u>。<em>どれも単語そのものは簡単で、組み合わせではじめて意味が決まる型です</em>。だから単語帳では対策しきれません。<b>知らなかったときにどう処理するか、その手順のほうが点になります</b>。</p>
+    <div class="thesis"><b>4問が証明していること：</b><u>設問6は、前後が順接か逆接かを決めるだけで in spite of が落ちます</u>。<b>設問7は、and でつながる次の行動を見るだけで developed と got on with が落ちます</b>。<em>設問10は、関係代名詞の省略を戻して目的語を取るだけで、望ましさを含む選択肢が落ちます</em>。知識ゼロから、形と向きだけでここまで絞れます。</div>
+  </div>
+
+  <h2 class="sec">知らない語・熟語が出たときの6手順</h2>
+  <div class="box navy"><span class="lab">大原則</span><b>訳そうとするのを、いちばん最後にする</b>。<u>先に訳そうとすると、思い出せなかった時点で手が止まります</u>。<em>訳語を思い出す作業ではなく、周りから条件を集めて候補を削る作業に切り替えてください</em>。</div>
+
+  <div class="proc">
+    <div class="pn">1</div>
+    <div class="ph">形を見る ― どの語とつながっているか</div>
+    <p class="pb"><b>品詞と、前置詞があるか、目的語は何か</b>。<u>これを先に決めます</u>。<em>形が決まると、その形で使えない選択肢が自動的に落ちます</em>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span><b>設問10は、関係代名詞の省略を戻すのが先</b>。<u>clothes (which) you don't expect from that profession</u>。<em>戻すと expect A from B の形が見える。Aは服、Bは職業。この関係が見えないと、意味も決められない</em>。</div>
+  </div>
+
+  <div class="proc">
+    <div class="pn">2</div>
+    <div class="ph">向きを決める ― 順接か逆接か、プラスかマイナスか</div>
+    <p class="pb"><b>中身より先に、向きだけを決めます</b>。<u>前後の文がどちらを向いているか</u>。<em>向きが決まるだけで、半分落ちることがよくあります</em>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span><b>設問6は、これだけで決着に近づく</b>。<u>前が「カジュアルは生産性を上げる」、後ろが「カジュアルを導入した」。順接です</u>。<em>だから逆接を作る in spite of は消える。熟語を1つも知らなくても、ここまでは来られます</em>。</div>
+  </div>
+
+  <div class="proc">
+    <div class="pn">3</div>
+    <div class="ph">同じ文章の中を探す ― 答えが本文に落ちていることがある</div>
+    <p class="pb"><b>長文中の語義問題は、同じ語や同じ表現が別の場所に出ていることがあります</b>。<u>詰まったら、前後の段落を探す</u>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span><b>設問3の答え take on は、第2段落に出てきます</b>。<u>they feel ready to <b>take on</b> their new role（新しい役割を担う準備ができたと感じる）</u>。<em>「役割・態度を引き受ける」という同じ使い方。前から読んでいれば、見覚えのある形になっている</em>。</div>
+  </div>
+
+  <div class="proc">
+    <div class="pn">4</div>
+    <div class="ph">直後の具体例・接続詞・記号を使う</div>
+    <p class="pb"><b>and、but、コロン、ダッシュの前後は、意味の向きを教えてくれます</b>。<u>and でつながれた2つの行動は、同じ方向を向く</u>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span><b>設問7は and で決まる</b>。<u>did away with their strict dress code <b>and</b> encouraged employees to show off "personal expression"</u>。<em>後ろが「個性を促す」なら、前は「規定をなくす」。developed（築き上げた）と got on with（続けた）は、この and と噛み合わない</em>。</div>
+  </div>
+
+  <div class="proc">
+    <div class="pn">5</div>
+    <div class="ph">選択肢を文に戻して、壊れるものを捨てる</div>
+    <p class="pb"><b>訳が近いかどうかでは選びません</b>。<u>その文に入れて成立するかで選びます</u>。<em>主語との相性、目的語との相性を見る</em>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span><b>設問11は代入だけで終わります</b>。<u>「乗務員が制服姿の乗務員を見たとき」「制服が乗務員を見たとき」。声に出せば、どちらもおかしいと分かる</u>。<em>残るのは customers だけ</em>。</div>
+  </div>
+
+  <div class="proc">
+    <div class="pn">6</div>
+    <div class="ph">最後に、語の作りで割る</div>
+    <p class="pb"><b>ここまでで残った2つを決めるときだけ、語の形に戻ります</b>。<u>最初にこれをやってはいけません。当たれば速いが、外れたときに戻れなくなる</u>。</p>
+    <div class="px"><span class="xl">THIS EXAM</span><b>do away with の away は「離す・消し去る」方向</b>。<u>get rid of の rid も「除く」</u>。<em>方向が一致する。revised（手直し）には、この「消し去る」が入っていない</em>。</div>
+  </div>
+
+  <h2 class="sec" style="margin-top:28px;">in ___ of はまとめて持っておく</h2>
+  <div class="box teal"><span class="lab">設問6の4択は、すべてこの枠</span><b>in light of（〜に照らして）／ in view of（〜を考慮して）／ in spite of（〜にもかかわらず）／ in case of（〜の場合）／ in aid of（〜のために）／ in favor of（〜に賛成して）／ in terms of（〜の観点から）／ in charge of（〜を担当して）</b>。<u>選択肢がこの枠で揃えられているということは、出題者はこの一覧を持っているかを見ています</u>。<em>まとめて覚えておけば、次に出たときは数秒で終わります</em>。</div>
+
+  <h2 class="sec" style="margin-top:28px;">間違えたときの自己診断</h2>
+  <div class="box verm"><span class="lab">「熟語を知らなかった」で終わらせない</span><b>どの手順で止まったのかを特定してください</b>。<u>原因が分からないままだと、次も同じところで止まります</u>。</div>
+  <table class="mtx" style="margin-top:13px;">
+    <thead><tr><th style="width:34%">間違え方</th><th style="width:15%">手順</th><th>やるべきこと</th></tr></thead>
+    <tbody>
+      <tr><td class="cond wrap">下線部がどの語とつながっているか取れていなかった</td><td><b>手順1</b></td><td><u>熟語ではなく文構造の問題</u>。<em>関係代名詞の省略を戻す練習に戻る</em></td></tr>
+      <tr><td class="cond wrap">前後が順接か逆接かを取り違えた</td><td><b>手順2</b></td><td><u>前の文の結論を読んでいない</u>。<em>下線部の前1文を必ず読む</em></td></tr>
+      <tr><td class="cond wrap">同じ表現が別の段落にあるのを見落とした</td><td><b>手順3</b></td><td><u>前から読んで蓄積できていない</u>。<em>知らない語に印をつけながら読む</em></td></tr>
+      <tr><td class="cond wrap">and や but の働きを見ていなかった</td><td><b>手順4</b></td><td><u>接続詞を飛ばして読んでいる</u>。<em>接続詞が出たら、前後の向きを確認する</em></td></tr>
+      <tr><td class="cond wrap">訳語がいちばん近いものを選んだ</td><td><b>手順5</b></td><td><u>文に戻していない</u>。<em>選んだ語を入れて、声に出して確かめる</em></td></tr>
+    </tbody>
+  </table>
+  <div class="box navy" style="margin-top:13px;"><span class="lab">結論</span><b>「語彙力が足りない」は、原因ではなく結果です</b>。<u>上の5つのどれかで止まっている</u>。<em>止まった場所が分かれば、次に何を練習すればいいかも決まります。単語帳を1冊増やすのは、たいてい答えになりません</em>。</div>
+
+  <div class="pnav"><button class="btns" data-go="2">← 設問は段落順</button><span class="sp"></span><button class="btnp" data-go="4">設問1〜3 →</button></div>
+</section>
+<section class="panel" id="p4">
+  <h2 class="sec">設問1・2・3　第1段落</h2>
+  <div class="box navy"><span class="lab">この3問に共通すること</span><b>すべて第1段落の中で完結します</b>。<u>設問1はミューズの発言、設問2は第5文の空所、設問3は第6文の下線部</u>。<em>段落を読み終えた時点で、3問とも片づけられます。これがこの大問の解き方です</em>。</div>
+  <div class="qidx" id="qidxAB"></div>
+  <div id="qWrapAB"></div>
+
+  <div class="pnav"><button class="btns" data-go="3">← 知らない熟語の処理</button><span class="sp"></span><button class="btnp" data-go="5">設問4・5 →</button></div>
+</section>
+<section class="panel" id="p5">
+  <h2 class="sec">設問4・5　第2・第3段落の内容一致</h2>
+  <div class="box teal"><span class="lab">この2問に共通すること</span><b>どちらも、段落のキーワードを1語決めれば終わります</b>。<u>第2段落は「所属」、第3段落は「スターバックスの方針転換」</u>。<em>そして誤答はどれも、本文の語を使いながら意味だけ変えてあります。語が見つかっても安心しないでください</em>。</div>
+  <div class="qidx" id="qidxCD"></div>
+  <div id="qWrapCD"></div>
+
+  <div class="pnav"><button class="btns" data-go="4">← 設問1〜3</button><span class="sp"></span><button class="btnp" data-go="6">設問6・7 →</button></div>
+</section>
+<section class="panel" id="p6">
+  <h2 class="sec">設問6・7　熟語の言い換え</h2>
+  <div class="box gold"><span class="lab">この2問に共通すること</span><b>どちらも第3段落の中にあり、どちらも知識なしで3つまで落とせます</b>。<u>設問6は前後の向き、設問7は and でつながる次の行動</u>。<em>熟語を知っていれば数秒、知らなくても手順を踏めば届く。そういう作りになっています</em>。</div>
+  <div class="qidx" id="qidxEF"></div>
+  <div id="qWrapEF"></div>
+
+  <div class="pnav"><button class="btns" data-go="5">← 設問4・5</button><span class="sp"></span><button class="btnp" data-go="7">設問8〜11 →</button></div>
+</section>
+<section class="panel" id="p7">
+  <h2 class="sec">設問8〜11　第4・第5段落</h2>
+  <div class="box verm"><span class="lab">この4問に共通すること</span><b>この大問でいちばん密度の高い区画です</b>。<u>設問8は2つ選ぶ問題、設問9は長い選択肢の後半に罠、設問10は熟語、設問11は指示語</u>。<em>とくに設問9の（C）は前半が本文どおりなので、最後まで読まないと外します</em>。</div>
+  <div class="qidx" id="qidxGH"></div>
+  <div id="qWrapGH"></div>
+
+  <div class="pnav"><button class="btns" data-go="6">← 設問6・7</button><span class="sp"></span><button class="btnp" data-go="8">設問12・13 →</button></div>
+</section>
+<section class="panel" id="p8">
+  <h2 class="sec">設問12・13　まとめと結論</h2>
+  <div class="box navy"><span class="lab">この2問に共通すること</span><b>どちらも「この文章は結論を出していない」と分かっているかを聞いています</b>。<u>設問12は「業界による」、設問13は「複雑だ」</u>。<em>どちらかに決着をつける選択肢は、すべて誤りです</em>。</div>
+  <div class="qidx" id="qidxIJ"></div>
+  <div id="qWrapIJ"></div>
+
+  <div class="pnav"><button class="btns" data-go="7">← 設問8〜11</button><span class="sp"></span><button class="btnp" data-go="9">要旨＋咀嚼訳 →</button></div>
+</section>
+<section class="panel" id="p9">
+  <h2 class="sec">段落ごとの要旨と咀嚼訳</h2>
+  <div class="pg">
+    <div class="pg-h"><span class="pg-n">第1段落</span><span class="pg-t">制服を着ると、自分が変わる</span><span class="pg-b">設問1・2・3</span></div>
+    <p class="ln"><b>要旨</b>｜今朝あなたは何を着ただろうか。カジュアルな服での出勤を認める会社が増えているが、この流れに反対する人もいる。シェフのレイチェル・ミューズは「シェフホワイトを着るのが大好きだ」と言う。(2)制服を着ると自分の性格が少し変わるとさえ言える、より論理的で集中した態度を(3)取るようになる、と。そして制服は自分の地位の象徴であり、それを着ることで特権的なシェフ仲間の一員になった気がする、と語る。</p>
+    <p class="ln"><em>設問1の根拠</em>｜第4文 <u>"I very much enjoy wearing my chef whites ... " says Rachel Muse, who wears her chef's coat in the kitchen.</u>＝「私はシェフホワイトを着るのが大好きだ、とキッチンでシェフコートを着るレイチェル・ミューズは語る」。</p>
+    <p class="ln"><em>設問2の根拠</em>｜<u>I'd even go so ( 2 ) as to say having my uniform on slightly alters my personality.</u> go so far as to do で「〜しさえする」。</p>
+    <p class="ln"><em>設問3の根拠</em>｜<u>I (3)adopt a more logical, focused, attitude.</u>＝「より論理的で集中した態度を取る」。</p>
+    <div class="chew"><span class="cl">咀嚼訳<i>つまり、こういう話</i></span><p>書き出しは問いかけだ。<b>今朝あなたは何を着て家を出たか</b>。<u>かっちりしたスーツか、白衣か、ジーンズとTシャツか</u>。<em>カジュアルで出勤していい会社は増えているが、それに反対する人もいる</em>。<b>その代表として、シェフのミューズさんが出てくる</b>。彼女は白いコック服が好きで、<u>あれを着ると自分の性格まで少し変わる、頭が切り替わって論理的になると言う</u>。そして「これは自分の地位の印で、着るとシェフという特別な集団の一員になった気がする」。<em>制服には人を変える力がある、というのがこの段落の主張</em>。</p></div>
+    <div class="pts"><ul><li><b>第1段落は「問いかけ→一般論→具体例」の型</b>｜<u>第1〜2文で問いかけ、第3文で「増えているが反対もいる」、第4文以降が具体例のミューズさん</u>。<em>設問1はその具体例の中身を聞いている</em>。</li><li><b>chef whites＝シェフの白い制服</b>｜<u>cooking clothes、chef's coat と3通りに言い換えられている</u>。<em>設問1の正解 cooking clothes は本文の語そのもの</em>。</li><li><b>go so far as to do＝〜しさえする</b>｜<u>「そこまで遠くへ行く」が直訳。程度が極端なところまで進む、という比喩</u>。<em>even と一緒に使われることが多い。設問2はこれを知っているかの一本勝負</em>。</li><li><b>no jewelry は「宝石をつけない」</b>｜<u>including wearing my hair up, no jewelry and cooking clothes＝髪をアップにし、宝石をつけず、調理服を着ること</u>。<em>設問1の選択肢Bは、ここを真逆にしている</em>。</li></ul></div>
+  </div>
+  <div class="pg">
+    <div class="pg-h"><span class="pg-n">第2段落</span><span class="pg-t">制服は「仲間である印」になる</span><span class="pg-b">設問4</span></div>
+    <p class="ln"><b>要旨</b>｜ミューズのような例は珍しくない。ファッション心理学者カレン・パインによれば、制服は同僚となじんでいる感覚を与える。服装規定は所属を示す手段として働き、新しい仕事を始める人の多くが服装規定に安心感を得て、着たとたんに新しい役割を担う準備ができたと感じるという。心理学者キャロリン・メアは、制服を着ると自分より大きな何かに属している感じになり、それがより高い成果につながると述べる。人は社会的集団に属し、そこに自分を認めたい。だから状況によって振る舞いも服装も変える。この集団心理こそが、人が服装規定に従いたくなる理由である。</p>
+    <p class="ln"><em>設問4の根拠</em>｜第1文 <u>uniforms help people feel like they fit in with co-workers</u>、第2文 <u>A dress code can act as a way of signaling belonging, of being part of the tribe.</u>、最終文 <u>It is this group mentality that makes people like following a dress code</u>。</p>
+    <div class="chew"><span class="cl">咀嚼訳<i>つまり、こういう話</i></span><p>ここから専門家の話になる。<b>制服が効くのは、ミューズさんが特別だからではない</b>。<u>ファッション心理学者のパインによれば、制服を着ると「自分はここの一員だ」と感じられる</u>。<em>新しい職場に入った人の多くが、制服を着た瞬間に「よし、やるぞ」と切り替わると言う</em>。<b>もう一人の心理学者メアはこう説明する。人は自分より大きな集団に属したい生き物で、どの集団にいるかによって振る舞いも服装も変える</b>。<u>その「集団に属したい」という気持ちがあるから、人は服装規定に従いたくなる</u>。</p></div>
+    <div class="pts"><ul><li><b>第2段落のキーワードは belonging（所属）</b>｜<u>fit in、signaling belonging、being part of the tribe、belong to something bigger、group mentality と、同じ考えが5通りに言い換えられている</u>。<em>設問4の正解 group mentality は最終文の語そのもの</em>。</li><li><b>設問4は誤答が1語で切れる</b>｜<u>A は healthier、B は appear larger、C は contrasts with</u>。<em>どれも本文にない語。本文にあるのは fit in、belong、group mentality の系統だけ</em>。</li><li><b>It is ... that の強調構文</b>｜<u>It is this group mentality that makes people like following a dress code</u>。<em>「まさにこの集団心理こそが〜」。段落の結論を強調している</em>。</li><li><b>tribe＝部族、仲間うち</b>｜<u>ここでは職場の仲間集団のこと</u>。<em>being part of the tribe で「仲間の一員であること」</em>。</li></ul></div>
+  </div>
+  <div class="pg">
+    <div class="pg-h"><span class="pg-n">第3段落</span><span class="pg-t">ではビジネスには本当に良いのか</span><span class="pg-b">設問5・6・7</span></div>
+    <p class="ln"><b>要旨</b>｜だが制服は本当に仕事に良いのか。服装規定が生産性を高めるかどうかの研究ははっきりしていない。以前の研究ではカジュアルな服装はリラックスした態度を促し生産性を下げるとされていたが、より最近の研究は、カジュアルな服が実際には生産性を最大40パーセント高める可能性を示している。この研究に(6)照らして、カジュアルな服装規定を導入する会社が増えた。7月にはスターバックスが厳しい服装規定を(7)廃止し、バリスタに自分のスタイルを反映した服を着ること、髪の色で自己主張することを促して、職場での「個性」の発揮を奨励した。</p>
+    <p class="ln"><em>設問5の根拠</em>｜最終文 <u>Starbucks ... encouraged employees to show off "personal expression" ... and to "make a statement with their hair color"</u>。employees＝baristas。</p>
+    <p class="ln"><em>設問6の根拠</em>｜<u>In (6)light of this research</u>。in light of 〜 で「〜に照らして、〜を考慮して」。</p>
+    <p class="ln"><em>設問7の根拠</em>｜<u>Starbucks (7)did away with their strict dress code</u>＝「厳しい服装規定を廃止した」。</p>
+    <div class="chew"><span class="cl">咀嚼訳<i>つまり、こういう話</i></span><p>ここで話が反転する。<b>制服はいいものだ、という流れが続いたあとで「でも本当に仕事に良いのか」と問い直す</b>。<u>答えははっきりしていない。昔の研究は「カジュアルだと気が緩んで生産性が落ちる」だったが、最近の研究は逆に「カジュアルのほうが最大40パーセント生産性が上がる」と言っている</u>。<em>そこで、カジュアルを認める会社が増えた</em>。<b>その代表がスターバックスで、7月に厳しい服装規定をやめた</b>。<u>自分らしい服を着ていい、髪の色で自己主張してもいい、と会社のほうから言い出した</u>。</p></div>
+    <div class="pts"><ul><li><b>この段落で論の向きが変わる</b>｜<u>第1〜2段落＝制服はいい。第3段落＝でも本当か</u>。<em>But is wearing a uniform actually better for business? が転換点</em>。</li><li><b>設問5は数字と人の取り違えを狙っている</b>｜<u>40パーセントは「生産性の上昇幅」であって「労働者の割合」ではない</u>。<em>選択肢Bはそこをすり替えている</em>。</li><li><b>invite + 人 + to do＝(人)に〜するよう促す</b>｜<u>by inviting baristas to wear clothes ...＝バリスタに〜を着るよう促すことで</u>。<em>「講演に招待する」ではない。選択肢Cはこの誤読を誘っている</em>。</li><li><b>employees と baristas は同じ人を指す</b>｜<u>encouraged employees ... by inviting baristas ...</u>。<em>主語が入れ替わっているだけ。設問5の正解Dは employees を使っている</em>。</li></ul></div>
+  </div>
+  <div class="pg">
+    <div class="pg-h"><span class="pg-n">第4段落</span><span class="pg-t">大企業も緩め始めた</span><span class="pg-b">設問8</span></div>
+    <p class="ln"><b>要旨</b>｜企業組織でさえ服装規定を緩め始めている。テクノロジー企業のレノボや、ユニリーバの支社は、かっちりしたビジネスウェアをTシャツ・ワンピース・カジュアルなズボンに置き換えた。インディゴ・メディアのオーナーであるアンドリュー・ハリデーは、好きな服を着られるときのほうが生産的だと感じると語る。「以前はスマートウェアやビジネスウェアで出勤するのが嫌だった。カジュアルな服だとストレスが減り、生産性が上がる。顧客との会議では正装しなければならず、そのときは明らかに生産性が落ちる」。雇用主としても、スタッフはリラックスした服装のときに最もよく働くと考えている。「スタッフに制服は着せない。全員カジュアルだ。略装は生産性を高めると思う。全員が同じ服を着る必要はない」。</p>
+    <p class="ln"><em>設問8Bの根拠</em>｜第3文 <u>"I used to hate having to go to work in smart or business wear."</u>＝「以前は仕事にビジネスウェアを着て行かねばならないのが嫌だった」。</p>
+    <p class="ln"><em>設問8Eの根拠</em>｜最終文 <u>there is no need to make them dress all the same</u>＝「全員に同じ服を着せる必要はない」。</p>
+    <div class="chew"><span class="cl">咀嚼訳<i>つまり、こういう話</i></span><p><b>大きな会社まで動き出した</b>。<u>レノボやユニリーバの支社が、スーツをTシャツやワンピースに置き換えた</u>。<em>そしてここから、カジュアル派の実例としてハリデーさんが登場する</em>。<b>彼は「昔はスーツで出勤するのが本当に嫌だった」と言う</b>。<u>カジュアルだとストレスが減って仕事がはかどる。逆に顧客との打ち合わせで正装する日は、はっきり生産性が落ちる</u>。<em>そして経営者としても、スタッフに制服を着せていない。みんな好きな服だ</em>。「全員が同じ服を着る必要なんてない」というのが彼の立場。</p></div>
+    <div class="pts"><ul><li><b>設問8は2つ選ぶ問題</b>｜<u>ハリデーの発言は、過去の自分の話と、雇用主としての方針の2つに分かれている</u>。<em>正解のBとEは、その2つからそれぞれ1つずつ取られている</em>。</li><li><b>used to do＝以前は〜だった（今は違う）</b>｜<u>I used to hate ...＝以前は嫌だった</u>。<em>今はカジュアルなので嫌ではない。設問8Bはこの時制を正しく写している</em>。</li><li><b>選択肢Cは本文と正反対</b>｜<u>When I have client meetings I have to dress formally＝顧客との会議では正装しなければならない</u>。<em>「会議でカジュアルを着る」は逆</em>。</li><li><b>Lenovo と Unilever は別の会社</b>｜<u>technology company Lenovo, and branches of Unilever と並列されているだけ</u>。<em>選択肢Aは「ユニリーバはレノボの一部」と関係を捏造している</em>。</li></ul></div>
+  </div>
+  <div class="pg">
+    <div class="pg-h"><span class="pg-n">第5段落</span><span class="pg-t">服装は、見られ方と自己認識を変える</span><span class="pg-b">設問9・10・11</span></div>
+    <p class="ln"><b>要旨</b>｜では答えは何か。制服とカジュアル、どちらが良いのか。パインは「一般に人は仕事に合った服装で最もよく働く。それは仕事の性質と、同僚が何を着ているかで決まる」と説明する。つまり、その職業から(10)想像できない服を着ている人は、その職種において他より劣ると見なされる。例えばある研究で、航空会社がスタッフの服装規定を、通常のフォーマルなスーツからTシャツとコットンパンツというカジュアルな制服に変えた。カジュアルな服装では客室乗務員の態度はプロらしくなくなり、自分の職務遂行能力について否定的になった。客室乗務員に対する客の態度も変わり、(11)客は制服姿の乗務員に対してのほうがより礼儀正しく敬意を払った。パインは言う。「これが服装の力です。服装は人がどう見られるかだけでなく、着ている本人が自分をどう感じるかにも影響し、それが行動に影響する」。</p>
+    <p class="ln"><em>設問9の根拠</em>｜最終文 <u>it also affects how the person wearing the clothes feels about themselves, and this influences their behavior</u>。</p>
+    <p class="ln"><em>設問10の根拠</em>｜<u>when someone wears clothes you don't (10)expect from that profession</u>。expect A from B で「AをBに期待する・AからBを想像する」。</p>
+    <p class="ln"><em>設問11の根拠</em>｜<u>The customers' behavior towards the flight attendants also changed — (11)they were more polite and respectful when they saw attendants in uniform.</u></p>
+    <div class="chew"><span class="cl">咀嚼訳<i>つまり、こういう話</i></span><p><b>ここが文章の核心だ</b>。<u>パインの答えは「仕事に合った服が一番いい」。何が合うかは、仕事の中身と、まわりが何を着ているかで決まる</u>。<em>逆に言うと、その職業らしくない服を着ていると、腕が落ちると思われる</em>。<b>証拠として航空会社の実験が出てくる</b>。<u>スーツをTシャツとコットンパンツに変えたら、客室乗務員の態度がプロらしくなくなり、本人たちも「自分はちゃんとできているだろうか」と自信をなくした</u>。<em>そして客のほうも、制服を着ている乗務員に対してのほうが丁寧に接した</em>。<b>服装は、まわりからの見られ方と、本人の自己認識の両方を変える。そしてそれが行動を変える</b>。</p></div>
+    <div class="pts"><ul><li><b>設問11の they は customers</b>｜<u>直前が The customers' behavior towards the flight attendants also changed</u>。<em>そして「制服姿の乗務員を見たとき」とあるので、見ている側＝客。乗務員が自分を見るわけではない</em>。</li><li><b>expect A from B の意味の幅</b>｜<u>「BにAを期待する」から「Bから連想する」まで</u>。<em>ここは「その職業から想像される服」。だから associate A with B（AをBと結びつける）に近い</em>。</li><li><b>Not only ... but also ... の倒置</b>｜<u>Not only does clothing affect ... but it also affects ...</u>。<em>否定語が文頭に出たので does が前に出ている。「〜だけでなく…も」</em>。</li><li><b>設問9は最終文がそのまま根拠</b>｜<u>服装が本人の自己認識に影響し、それが行動に影響する</u>。<em>正解Dはこれを言い換えただけ。残り3つは本文にない語で作られている</em>。</li></ul></div>
+  </div>
+  <div class="pg">
+    <div class="pg-h"><span class="pg-n">第6段落</span><span class="pg-t">結局は業界による</span><span class="pg-b">設問12</span></div>
+    <p class="ln"><b>要旨</b>｜全体として、カジュアルと制服のどちらが仕事に良いかに明確な答えはない。業界による。メアは言う。「朝に何を着るか決める負担をなくしてくれるから制服が好きだという人もいる。一方で、服装は自分の個性やアイデンティティを表すと考えるから、みんなと同じ服を着るのを嫌がる人もいる。関係する要素は多く、どれも複雑だ」。</p>
+    <p class="ln"><em>設問12の根拠</em>｜第1文 <u>Overall there isn't a definite answer as to whether casual dress or uniforms are better for work — it depends on the industry.</u></p>
+    <div class="chew"><span class="cl">咀嚼訳<i>つまり、こういう話</i></span><p><b>まとめの段落</b>。<u>どちらが良いかに決まった答えはない。業界による</u>。<em>制服を好む人は「朝に服を選ばなくて済むから楽」と言う</em>。<b>嫌がる人は「服は自分らしさの表現なのに、みんなと同じでは困る」と言う</b>。<u>どちらが正しいという話ではなく、関係する要素が多すぎて単純には決まらない</u>、というのがメアの結論。</p></div>
+    <div class="pts"><ul><li><b>it depends on 〜＝〜による</b>｜<u>この一文が設問12の答えそのもの</u>。<em>正解Aは industry を the particular line of work と言い換えている</em>。</li><li><b>remove the burden of doing＝〜する負担をなくす</b>｜<u>朝に服を決めるという毎日の手間のこと</u>。<em>選択肢Bはこれを「午前と午後の比較」にねじ曲げている</em>。</li><li><b>On the other hand で立場が切り替わる</b>｜<u>前半＝制服が好きな人、後半＝嫌な人</u>。<em>両論が並んでいるだけで、どちらかに軍配は上がっていない</em>。</li><li><b>選択肢Dの definitive に注意</b>｜<u>メアが言っているのは「明確な答えはない」</u>。<em>「明確な答えがあるべきだ」とは言っていない。正反対</em>。</li></ul></div>
+  </div>
+  <div class="pg">
+    <div class="pg-h"><span class="pg-n">第7段落</span><span class="pg-t">だから、答えは複雑だ</span><span class="pg-b">設問13</span></div>
+    <p class="ln"><b>要旨</b>｜だから、厳しい服装規定とカジュアルな服装規定のどちらがビジネスに良いかという問いへの答えは複雑なものになる。（ 13 ）</p>
+    <p class="ln"><em>設問13の根拠</em>｜空所の直前が <u>is a complex one:</u>。コロンの後ろには、その「複雑さ」の中身が来る。第5段落のパインの発言と第6段落のメアの発言が、そのまま答えになる。</p>
+    <div class="chew"><span class="cl">咀嚼訳<i>つまり、こういう話</i></span><p><b>最後の1文で締める</b>。<u>どちらが良いかの答えは「複雑だ」</u>。<em>そしてコロンのあとで、その複雑さの中身を言う</em>。<b>ここまで読んできた人なら、中身は分かっているはずだ</b>。<u>業界による（第6段落）、仕事の性質による、まわりが何を着ているかによる（第5段落）</u>。この3つが並んだものが入る。</p></div>
+    <div class="pts"><ul><li><b>コロンの後ろは、直前の語の中身を説明する</b>｜<u>a complex one: の後ろには、何が複雑なのかが来る</u>。<em>新しい主張ではなく、本文で言ってきたことのまとめ</em>。</li><li><b>設問13は文章全体の要約問題</b>｜<u>1つの段落ではなく、第5段落と第6段落の両方から要素を取る</u>。<em>industry（第6段落）、the work と what everyone else is wearing（第5段落のパインの発言）</em>。</li><li><b>要素の数を数える</b>｜<u>正解Cは3つの要素を並べている</u>。<em>他の選択肢はどれも要素が1つだけ。「複雑だ」と言ったあとに1つしか挙げないのは、論理が合わない</em>。</li></ul></div>
+  </div>
+
+  <div class="pnav"><button class="btns" data-go="8">← 設問12・13</button><span class="sp"></span><button class="btnp" data-go="10">総まとめ →</button></div>
+</section>
+<section class="panel" id="p10">
+  <h2 class="sec">13問の正解一覧</h2>
+  <table class="mtx">
+    <thead><tr><th style="width:12%">設問</th><th style="width:26%">正解</th><th>一言で</th></tr></thead>
+    <tbody>
+      <tr><td class="cond">1</td><td><b>C</b> is pleased to wear her cooking clothes</td><td>enjoy wearing の言い換え。<u>band は「仲間」で楽団ではない</u></td></tr>
+      <tr><td class="cond">2</td><td><b>B</b> far</td><td>go so far as to do＝<u>〜しさえする</u></td></tr>
+      <tr><td class="cond">3</td><td><b>C</b> take on</td><td>adopt an attitude。<u>答えが第2段落にも出てくる</u></td></tr>
+      <tr><td class="cond">4</td><td><b>D</b> building a group mentality</td><td>段落のキーワードは<u>所属</u>ひとつ</td></tr>
+      <tr><td class="cond">5</td><td><b>D</b> express ... through their hair color</td><td>40%は<u>上昇幅</u>。invite+人+to do は<u>促す</u></td></tr>
+      <tr><td class="cond">6</td><td><b>D</b> view</td><td>in light of＝in view of。<u>順接なので in spite of は落ちる</u></td></tr>
+      <tr><td class="cond">7</td><td><b>C</b> got rid of</td><td>do away with＝廃止する。<u>改訂ではない</u></td></tr>
+      <tr><td class="cond">8</td><td><b>B・E</b></td><td>used to hate と no need to。<u>過去の自分と雇用主の方針から1つずつ</u></td></tr>
+      <tr><td class="cond">9</td><td><b>D</b> ... can change the way they act</td><td>最終文の後半。<u>（C）は although の後ろだけ反転</u></td></tr>
+      <tr><td class="cond">10</td><td><b>A</b> associate with</td><td>expect A from B。<u>「期待」ではなく「結びつける」</u></td></tr>
+      <tr><td class="cond">11</td><td><b>B</b> customers</td><td>見ている側。<u>後ろの saw で決まる</u></td></tr>
+      <tr><td class="cond">12</td><td><b>A</b> varies according to the particular line of work</td><td>第1文の it depends on the industry</td></tr>
+      <tr><td class="cond">13</td><td><b>C</b> the industry, the work, and what everyone else is wearing</td><td>コロンの後ろ。<u>要素が3つ</u></td></tr>
+    </tbody>
+  </table>
+
+  <h2 class="sec" style="margin-top:26px;">この1題から持ち帰るもの</h2>
+  <div class="box navy"><span class="lab">1. 設問の並びを先に見る</span><b>段落順に設問が並んでいる大問では、読みながら解くのが最速です</b>。<u>この問題は6問が段落順に並んでいました</u>。<em>1分かけて設問文に目を通すだけで、二度読みが消えます。試験が始まったら、まず設問の形を確認してください</em>。</div>
+  <div class="box teal" style="margin-top:11px;"><span class="lab">2. 本文の語が入っている選択肢を疑う</span><b>誤答のほとんどが、本文の語を使って意味だけ変えてあります</b>。<u>40%（幅→割合）、in the morning（時刻→午前と午後の比較）、behavior became less professional（前半だけ正しい）</u>。<em>語が一致したら、その語が本文でどういう文の中にあったかまで戻る。これが内容一致の精度を決めます</em>。</div>
+  <div class="box gold" style="margin-top:11px;"><span class="lab">3. 熟語は、知識がなくても向きで削れる</span><b>順接か逆接か、and の前後が同じ方向か</b>。<u>設問6と設問7は、これだけで3つ落とせました</u>。<em>熟語を知っているに越したことはありませんが、知らないときに手が止まらないことのほうが、本番では効きます</em>。</div>
+  <div class="box verm" style="margin-top:11px;"><span class="lab">4. 結論の出ない文章がある</span><b>この記事は、制服派とカジュアル派を並べたまま終わります</b>。<u>「業界による」「複雑だ」が結論です</u>。<em>どちらかに決着をつける選択肢（設問13のBとD）は、そのために用意されています。筆者が結論を出していない文章に、結論を補ってはいけません</em>。</div>
+
+  <h2 class="sec" style="margin-top:26px;">この文章が言っていること</h2>
+  <div class="box gold"><span class="lab">THINKING の答案</span>
+  <strong>制服には、着る人を変える力がある</strong>。<u>所属意識を与え、仕事モードへの切り替えを助け、それが成果につながる</u>。<em>一方で、カジュアルな服のほうが生産性が上がるという研究もあり、スターバックスや大企業は規定を緩め始めた</em>。<b>ただし航空会社の実験が示すように、その職業から想像される服から外れると、本人の自信も、周囲からの評価も下がる</b>。<u>服装は、見られ方と自己認識の両方を変え、それが行動を変える</u>。<em>だからどちらが良いかに一般解はなく、業界と仕事の性質、そして同僚が何を着ているかによって決まる</em>。
+  </div>
+
+  <div class="box navy" style="margin-top:13px;"><span class="lab">受験生へ</span>
+  <b>この文章の面白さは、途中で向きが変わるところにあります</b>。<u>前半は「制服はいい」で進むのに、第3段落の But is wearing a uniform actually better for business? で問い直し、後半はカジュアル側の話になる</u>。<em>そして最後まで、どちらが正しいとは言わない</em>。<br>
+  <b>英語の記事では、この「問い直し」がよく起こります</b>。<u>前半を読んで「筆者は制服派だな」と決めてしまうと、後半で混乱します</u>。<em>But や However で始まる文に出会ったら、そこまでの理解をいったん保留にする。筆者の立場を決めつけるのは、最後の段落まで待ってください</em>。
+  </div>
+
+  <div class="pnav"><button class="btns" data-go="9">← 要旨＋咀嚼訳</button><span class="sp"></span><button class="btnp" data-go="0">攻略に戻る ↑</button></div>
+</section></div>
+<footer class="foot">
+  <div class="brand">THINKING</div>
+  <div class="fmeta">学部別・逆転合格設計塾 THINKING ／ 受験は根性じゃなく、設計。<br>
+  本資料は甲南大学2026年度英語（大問1）の学習用教材です。英文・設問の著作権は出題者および原著者に帰属します。要旨・咀嚼訳・解説はTHINKINGによるオリジナルです。</div>
+</footer>
+<button class="jump" id="jumpTop">▲</button>
+
+<script>
+const Q=[
+
+/* ========== 1 第1段落の内容一致 ========== */
+{
+id:"1", grp:"AB", type:"段落内容一致", rate:68,
+lbl:"第1段落のミューズの発言を写す", en:"enjoy wearing my chef whites ＝ pleased to wear her cooking clothes",
+ask:'<span class="aen">下線部(1)What did you put on で始まるパラグラフの内容と一致するものを選べ。</span><span class="ajp">第1段落（問いかけ → カジュアル化の流れ → シェフのミューズの発言）の内容に合うものを1つ選ぶ。</span>',
+kind:"choice", answer:"C",
+choices:[
+ {t:'More companies than before have a strict rule that requires their employees to wear formal suits and ties.<span class="cjp">以前より多くの企業が、従業員にスーツとネクタイを義務づける厳しい規則を設けている。</span>'},
+ {t:'Rachel Muse enjoys wearing expensive accessories when she works at the restaurant.<span class="cjp">レイチェル・ミューズは、店で働くとき高価なアクセサリーをつけるのを楽しんでいる。</span>'},
+ {t:'Rachel Muse is pleased to wear her cooking clothes when she is at work.<span class="cjp">レイチェル・ミューズは、仕事のときに調理服を着るのを喜んでいる。</span>', ok:true},
+ {t:'Rachel Muse is planning to play music with her band at the restaurant.<span class="cjp">レイチェル・ミューズは、店で自分のバンドと演奏する予定である。</span>'}],
+steps:[
+ {t:"段落の中で、人物の発言が始まる場所を探す", d:"第1〜3文は問いかけと一般論。<b>第4文から Rachel Muse の発言が始まる</b>。<u>選択肢4つのうち3つが Rachel Muse について聞いているので、見るべきはここ</u>。", cite:"第1段落 第4文"},
+ {t:"第4文をそのまま読む", d:"<b>\"I very much enjoy wearing my chef whites — including wearing my hair up, no jewelry and cooking clothes,\"</b><u>「シェフホワイトを着るのが大好きだ。髪をアップにし、宝石はつけず、調理服を着ることを含めて」</u>。<em>enjoy と cooking clothes の2語がそのまま使える</em>。", cite:"第1段落 第4文"},
+ {t:"言い換えを確認する", d:"<b>enjoy wearing → is pleased to wear</b>。<u>chef whites／cooking clothes → her cooking clothes</u>。<em>本文の語をほぼそのまま使った、最も素直な選択肢</em>。"}],
+ev:{q:"\"I very much <b>enjoy wearing</b> my chef whites — including wearing my hair up, <b>no jewelry</b> and <b>cooking clothes</b>,\" says Rachel Muse.",
+ jp:"「シェフホワイトを<b>着るのが大好きです</b>。髪をアップにし、<b>宝石はつけず</b>、<b>調理服</b>を着ることも含めて」とレイチェル・ミューズは語る。"},
+sol:[
+ {m:"x", n:"A", t:'<span class="tag v">向きが逆</span>More companies than before have a strict rule ...<span class="cj">以前より多くの企業が厳しい規則を設けている。</span>本文は <u>More companies are <b>allowing</b> employees to wear <b>casual</b> clothes to work</u>（カジュアルな服での出勤を<b>許す</b>会社が増えている）。<em>増えているのは「許す会社」であって「厳しくする会社」ではない</em>。<b>More companies だけ合っていて、中身が正反対。冒頭の数語だけ照合すると引っかかる</b>。'},
+ {m:"x", n:"B", t:'<span class="tag v">本文が明確に否定している</span>Rachel Muse enjoys wearing expensive accessories ...<span class="cj">高価なアクセサリーをつけるのを楽しんでいる。</span>本文にはっきり <u><b>no jewelry</b></u>（宝石類はつけない）と書いてある。<em>enjoy wearing という語の並びが同じなので、そこだけ見ると合っているように見える</em>。<b>enjoy の目的語が何かまで読む</b>。'},
+ {m:"o", n:"C", t:'<span class="tag g">正解</span>Rachel Muse is pleased to wear her cooking clothes when she is at work.<span class="cj">仕事のときに調理服を着るのを喜んでいる。</span><b>第4文の言い換えとして過不足がない</b>。<u>enjoy wearing → is pleased to wear、cooking clothes はそのまま</u>。<em>そして who wears her chef\'s coat in the kitchen（キッチンでシェフコートを着る）が when she is at work に対応する</em>。'},
+ {m:"x", n:"D", t:'<span class="tag v">band を音楽のバンドと読んだ</span>Rachel Muse is planning to play music with her band ...<span class="cj">店でバンドと演奏する予定である。</span>本文の band は <u>one of the privileged <b>band</b> of chefs</u>（特権的なシェフ<b>仲間</b>の一員）。<em>band には「楽団」のほかに「一団・仲間」の意味がある</em>。<b>a band of 〜 で「〜の一団」。知っている訳語で突っ込むと、まるごと作り話の選択肢を選んでしまう</b>。'}],
+co:[
+ {c:"verm", l:"〈（D）を選びがちな人〉band を楽団の意味しか持っていない人", h:"<b>a band of 〜 で「〜の一団、〜の仲間」です</b>。<u>a band of robbers（盗賊の一団）のように使います</u>。<em>そもそも、シェフの話をしている段落に突然バンド演奏の予定が出てくるのは不自然です</em>。<b>多義語は、段落の話題に合うほうを取る。それだけで防げます</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>選択肢の冒頭だけで判断していないか</b>。<u>（A）は More companies、（B）は Rachel Muse enjoys wearing と、どれも本文と同じ出だしで始まります</u>。<em>最後まで読んで、目的語や形容詞まで照合できるかを見ています</em>。"}]
+},
+
+/* ========== 2 空所（2） ========== */
+{
+id:"2", grp:"AB", type:"空所補充・熟語", rate:54,
+lbl:"go so far as to do を知っているか", en:"「〜しさえする」。even と一緒に使われる",
+ask:'<span class="aen">"I\'d even go so ( 2 ) as to say having my uniform on slightly alters my personality."</span><span class="ajp">「制服を着ると自分の性格が少し変わるとさえ（ 2 ）」</span>',
+kind:"choice", answer:"B",
+choices:[
+ {t:'direct<span class="cjp">直接の</span>'},
+ {t:'far<span class="cjp">遠く（go so far as to do で「〜しさえする」）</span>', ok:true},
+ {t:'long<span class="cjp">長い</span>'},
+ {t:'simple<span class="cjp">単純な</span>'}],
+steps:[
+ {t:"空所の前後を型として見る", d:"<b>go so ( ) as to do</b> という形。<u>go so ___ as to say となっていて、as to do が続いている</u>。<em>この枠に入る語は限られる。意味より先に、この形を取る熟語を思い出す</em>。", cite:"第1段落 第5文"},
+ {t:"go so far as to do を当てる", d:"<b>go so far as to do＝〜しさえする、〜とまで言う</b>。<u>「そこまで遠くへ行く」が直訳で、程度が極端なところまで進むという比喩</u>。<em>直前に even（〜さえ）があるのも、この熟語と相性がよい</em>。", cite:"第1段落 第5文"},
+ {t:"意味で確認する", d:"<b>「制服を着ると自分の性格が少し変わるとさえ言える」</b>。<u>前の文で「シェフホワイトを着るのが大好き」と言ったあと、さらに踏み込んでいる</u>。<em>話を一段強める流れになっていて、自然につながる</em>。"}],
+ev:{q:"\"I'd even <b>go so far as to say</b> having my uniform on slightly alters my personality.\"",
+ jp:"「制服を着ると自分の性格が少し変わる<b>とさえ言えます</b>」"},
+sol:[
+ {m:"x", n:"A", t:'<span class="tag v">そういう熟語がない</span>direct<span class="cj">直接の</span>go so direct as to という形は存在しない。<u>direct は形容詞または動詞で、この枠に入れても意味をなさない</u>。<em>4択のうち、語として最も関係が薄い</em>。'},
+ {m:"o", n:"B", t:'<span class="tag g">正解</span>far<span class="cj">go so far as to do＝〜しさえする</span><b>程度の極端さを表す決まった形</b>。<u>She went so far as to call him a liar.（彼を嘘つき呼ばわりまでした）のように使う</u>。<em>直前の even と呼応して、「そこまで言ってしまうが」というニュアンスになる</em>。'},
+ {m:"x", n:"C", t:'<span class="tag v">別の熟語と混同している</span>long<span class="cj">長い</span><b>最も多い誤答</b>。<u>as long as（〜する限り）や so long as（〜しさえすれば）を知っていると、so ___ as の枠に long を入れたくなる</u>。<em>だがそれらは as long as / so long as であって、go so long as to という形はない。go が前に付いている点が違う</em>。'},
+ {m:"x", n:"D", t:'<span class="tag v">そういう熟語がない</span>simple<span class="cj">単純な</span>go so simple as to という形は存在しない。<u>意味の上でも「単純なところまで行く」では文が通らない</u>。<em>前の文からの流れ（さらに踏み込む）とも合わない</em>。'}],
+co:[
+ {c:"verm", l:"〈（C）を選びがちな人〉as long as の記憶に引っ張られる人", h:"<b>so ___ as の枠を見た瞬間に long を入れるのは危険です</b>。<u>決め手は、その前に go があるかどうか</u>。<em>go so far as to do は「行為」の程度、as long as は「条件」。別の熟語です</em>。<b>空所の前の語（go）まで含めて型を取ってください</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>熟語を、前後の語とセットで覚えているか</b>。<u>far という単語の意味を知っているかではありません。go so far as to という4語のかたまりを持っているかです</u>。<em>単語帳で far を覚えても、この問題は解けません</em>。"}]
+},
+
+/* ========== 3 下線部(3) adopt ========== */
+{
+id:"3", grp:"AB", type:"下線部・語義", rate:57,
+lbl:"同じ文章の第2段落にヒントがある", en:"adopt an attitude＝態度を取る。take on がそのまま置き換わる",
+ask:'<span class="aen">I (3)<u>adopt</u> a more logical, focused, attitude.</span><span class="ajp">私はより論理的で集中した態度を(3)取る。</span>',
+kind:"choice", answer:"C",
+choices:[
+ {t:'look up<span class="cjp">見上げる・調べる</span>'},
+ {t:'reject<span class="cjp">拒む・はねつける</span>'},
+ {t:'take on<span class="cjp">（態度・役割などを）帯びる、引き受ける</span>', ok:true},
+ {t:'value<span class="cjp">評価する・重んじる</span>'}],
+steps:[
+ {t:"【手順1：形】目的語を確認する", d:"目的語は <b>a more logical, focused, attitude</b>（より論理的で集中した態度）。<u>つまり「態度を〜する」という形</u>。<em>態度と組み合わせて自然な動詞に絞られる</em>。", cite:"第1段落 第6文"},
+ {t:"【手順2：符号】前後の流れを見る", d:"直前は「制服を着ると性格が少し変わる」。<u>つまりこの文は、変化の中身を説明している</u>。<em>「より論理的で集中した態度」はプラスの方向。拒む（reject）では逆になる</em>。", cite:"第1段落 第5文"},
+ {t:"【手順3：本文内を探す】同じ表現が後ろに出てくる", d:"第2段落に <b>they feel ready to <u>take on</u> their new role</b>（新しい役割を担う準備ができたと感じる）がある。<u>take on が「役割・態度を引き受ける、帯びる」の意味で使われている</u>。<em>同じ文章の中に答えが落ちている</em>。", cite:"第2段落 第3文"},
+ {t:"【手順5：代入】入れて読む", d:"<b>I take on a more logical, focused attitude.</b><u>「より論理的で集中した態度を取る」</u>。<em>adopt an attitude ＝ take on an attitude。どちらも「ある態度を身につける」</em>。"}],
+ev:{q:"I <b>adopt</b> a more logical, focused, attitude. ... they feel ready to <b>take on</b> their new role",
+ jp:"より論理的で集中した態度を<b>取る</b>。……新しい役割を<b>担う</b>準備ができたと感じる"},
+sol:[
+ {m:"x", n:"A", t:'<span class="tag v">目的語と合わない</span>look up<span class="cj">見上げる・調べる</span>look up は辞書などを「調べる」、または文字どおり「見上げる」。<u>「態度を調べる」「態度を見上げる」では意味をなさない</u>。<em>look up to 〜 なら「〜を尊敬する」だが、to がないうえ目的語が人ではない</em>。'},
+ {m:"x", n:"B", t:'<span class="tag v">符号が逆</span>reject<span class="cj">拒む・はねつける</span>「より論理的で集中した態度を拒む」。<u>直前の文で「制服を着ると性格がよい方向に変わる」と言っているので、正反対</u>。<em>adopt を「採用する」と覚えていれば、その反対語を選ぶことはない</em>。'},
+ {m:"o", n:"C", t:'<span class="tag g">正解</span>take on<span class="cj">（態度・役割などを）帯びる</span><b>adopt an attitude ＝ take on an attitude</b>。<u>どちらも「ある態度を身につける」</u>。<em>第2段落の take on their new role と同じ使い方。文章を前から読んでいれば、見覚えがある形になっている</em>。'},
+ {m:"x", n:"D", t:'<span class="tag v">意味がずれる</span>value<span class="cj">評価する・重んじる</span>「より論理的で集中した態度を重んじる」。<u>一見まともだが、本文は「制服を着ると自分がそうなる」という変化の話</u>。<em>value は価値を認めることであって、自分がその態度になることではない。主語の状態が変わるという文脈に合わない</em>。'}],
+co:[
+ {c:"teal", l:"〈adopt を知らなかった場合の道筋〉", h:"<b>目的語と、前後の流れだけで届きます</b>。<u>目的語は attitude。前の文は「制服を着ると性格が変わる」という変化の話</u>。<em>だから「態度がそうなる」という意味の語が入る。reject と value は、その形に当てはまりません</em>。<b>そして第2段落まで読めば take on their new role が目に入ります</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>動詞を、目的語とセットで処理できるか</b>。<u>adopt は「採用する」と覚えている人が多いが、attitude と組むと「（態度を）取る」になる</u>。<em>単語の訳語を1つだけ持っていると、目的語に合わせて調整できません。中核は「自分のものとして取り入れる」です</em>。"}]
+},
+
+/* ========== 4 第2段落の内容一致 ========== */
+{
+id:"4", grp:"CD", type:"段落内容一致", rate:61,
+lbl:"段落の結論文がそのまま答え", en:"It is this group mentality that ... ＝ 集団心理を築くのに役立つ",
+ask:'<span class="aen">下線部(4)And Muse isn\'t で始まるパラグラフの内容と一致するものを選べ。</span><span class="ajp">第2段落（パインとメアによる、制服と所属意識の説明）の内容に合うものを1つ選ぶ。</span>',
+kind:"choice", answer:"D",
+choices:[
+ {t:'Karen Pine argues that wearing uniforms makes workers feel healthier than when they wear whatever they want to.<span class="cjp">カレン・パインは、制服を着ると好きな服のときより健康的に感じると論じている。</span>'},
+ {t:'Workers in uniforms tend to appear larger than they actually are.<span class="cjp">制服を着た労働者は、実際より大きく見える傾向がある。</span>'},
+ {t:'Carolyn Mair says that the way people dress contrasts with the social group they wish to belong to.<span class="cjp">キャロリン・メアは、人の服装は属したい社会的集団と対照をなすと述べている。</span>'},
+ {t:'Dress codes are helpful in building a group mentality among people.<span class="cjp">服装規定は、人々の間に集団心理を築くのに役立つ。</span>', ok:true}],
+steps:[
+ {t:"段落のキーワードを1つに絞る", d:"この段落には <b>fit in / signaling belonging / being part of the tribe / belong to something bigger / group mentality</b> が並ぶ。<u>すべて「所属」の言い換え</u>。<em>つまりこの段落の主題は所属意識ひとつ</em>。", cite:"第2段落 第1〜7文"},
+ {t:"結論文を読む", d:"最終文が <b>It is this group mentality that makes people like following a dress code</b>（まさにこの集団心理が、人に服装規定を好ませる）。<u>強調構文で、段落の結論が明示されている</u>。", cite:"第2段落 第7文"},
+ {t:"選択肢の中から、所属の話をしているものを探す", d:"<b>group mentality という語を含むのは（D）だけ</b>。<u>残り3つは healthier、larger、contrasts with と、本文にない語を軸にしている</u>。<em>キーワードが一致しているかを見るだけで決まる</em>。"}],
+ev:{q:"uniforms help people <b>fit in</b> with co-workers ... a way of <b>signaling belonging</b>, of being part of the <b>tribe</b> ... It is this <b>group mentality</b> that makes people like following a dress code.",
+ jp:"制服は同僚と<b>なじむ</b>のに役立つ……<b>所属を示す</b>方法、<b>仲間</b>の一員であることを示す方法……まさにこの<b>集団心理</b>が、人に服装規定を好ませるのである。"},
+sol:[
+ {m:"x", n:"A", t:'<span class="tag v">healthier が本文にない</span>Karen Pine argues ... makes workers feel healthier ...<span class="cj">好きな服のときより健康的に感じる。</span>パインが述べているのは <u>uniforms help people <b>fit in</b> with co-workers</u>（同僚となじむ）。<em>健康の話は段落のどこにも出てこない</em>。<b>話者名（Karen Pine）が合っているので正しく見えるが、述べている中身が差し替えられている</b>。'},
+ {m:"x", n:"B", t:'<span class="tag v">bigger を体の大きさと読んだ</span>Workers in uniforms tend to appear larger than they actually are.<span class="cj">実際より大きく見える。</span>本文は <u>belong to something <b>bigger than themselves</b></u>（自分より大きな何かに属する）。<em>この bigger は集団の大きさであって、見た目のサイズではない</em>。<b>比喩を字義どおりに取ると、こうなる</b>。'},
+ {m:"x", n:"C", t:'<span class="tag v">関係が逆</span>Carolyn Mair says that the way people dress <b>contrasts with</b> the social group ...<span class="cj">服装は属したい集団と対照をなす。</span>メアが述べているのは <u>we behave and dress differently in different contexts <b>dependent on which group we\'re in</b></u>（どの集団にいるかによって服装を変える）。<em>服装は集団に<b>合わせる</b>もので、対照をなすものではない</em>。<b>話者名は合っているが、関係の向きが反転している</b>。'},
+ {m:"o", n:"D", t:'<span class="tag g">正解</span>Dress codes are helpful in building a group mentality among people.<span class="cj">服装規定は集団心理を築くのに役立つ。</span><b>段落の第1〜2文と最終文が、そのまま根拠になる</b>。<u>制服は同僚となじむのを助け、所属を示す手段として働き、その集団心理が服装規定を好ませる</u>。<em>段落全体を一文に畳んだ形</em>。'}],
+co:[
+ {c:"teal", l:"〈段落内容一致の手順〉", h:"<b>選択肢を読む前に、段落のキーワードを1語決めてください</b>。<u>この段落なら「所属」</u>。<em>そのうえで選択肢を見ると、所属の話をしているのが1つしかないと分かります</em>。<b>先に選択肢を4つ訳すと、どれももっともらしく見えて時間を失います</b>。"},
+ {c:"gold", l:"〈話者名は合っていても安心しない〉", h:"<b>（A）と（C）は、話者名が本文どおりです</b>。<u>Karen Pine、Carolyn Mair のどちらも実際に登場します</u>。<em>合っているのは名前だけで、発言の中身が差し替えられている</em>。<b>誰が言ったかではなく、何を言ったかで照合してください</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>比喩を比喩として処理できるか</b>。<u>bigger than themselves は「自分より大きな存在」であって、体格の話ではありません</u>。<em>（B）はこれを字義どおり読んだ人のために用意されています</em>。"}]
+},
+
+/* ========== 5 第3段落の内容一致 ========== */
+{
+id:"5", grp:"CD", type:"段落内容一致", rate:49,
+lbl:"40パーセントが何の数字かを確認する", en:"生産性の上昇幅であって、労働者の割合ではない",
+ask:'<span class="aen">下線部(5)But is wearing a uniform で始まるパラグラフの内容と一致するものを選べ。</span><span class="ajp">第3段落（生産性の研究と、スターバックスの方針転換）の内容に合うものを1つ選ぶ。</span>',
+kind:"choice", answer:"D",
+choices:[
+ {t:'Previous research had suggested a correlation between wearing casual dress and increased productivity.<span class="cjp">以前の研究は、カジュアルな服装と生産性の向上との関連を示していた。</span>'},
+ {t:'Some studies find that wearing casual clothes increases the productivity of 40% of workers.<span class="cjp">いくつかの研究は、カジュアルな服が労働者の40パーセントの生産性を高めると明らかにしている。</span>'},
+ {t:'Starbucks invited their baristas to a lecture on what to wear.<span class="cjp">スターバックスはバリスタを、何を着るべきかについての講演に招待した。</span>'},
+ {t:'Starbucks encouraged their employees to express their personalities through their hair color.<span class="cjp">スターバックスは従業員に、髪の色を通じて個性を表現するよう促した。</span>', ok:true}],
+steps:[
+ {t:"段落を2つに割る", d:"<b>前半（第2〜4文）＝研究の話、後半（第5文）＝スターバックスの実例</b>。<u>選択肢も2つずつ対応している</u>。<em>（A）（B）が研究、（C）（D）がスターバックス</em>。", cite:"第3段落"},
+ {t:"研究の向きを確認する", d:"<b>以前の研究＝カジュアルは生産性を下げる。最近の研究＝カジュアルは生産性を最大40パーセント上げる</b>。<u>While previous research had found ... lowered productivity — more recent studies suggest ... increase productivity</u>。<em>時期で結論が逆になっている。ここを取り違えると（A）を選ぶ</em>。", cite:"第3段落 第3文"},
+ {t:"スターバックスの文を正確に読む", d:"<b>encouraged employees to show off \"personal expression\" ... by inviting baristas to wear clothes ... and to \"make a statement with their hair color\"</b>。<u>髪の色で自己主張するよう促した</u>。<em>employees と baristas は同じ人を指している</em>。", cite:"第3段落 第5文"}],
+ev:{q:"more recent studies suggest that wearing casual clothes may actually <b>increase productivity by up to 40%</b> ... Starbucks ... encouraged <b>employees</b> to show off \"personal expression\" ... and to \"<b>make a statement with their hair color</b>\".",
+ jp:"より最近の研究は、カジュアルな服が実際には<b>生産性を最大40パーセント高める</b>可能性を示している……スターバックスは<b>従業員</b>に「個性」の発揮を促し……「<b>髪の色で自己主張する</b>」よう促した。"},
+sol:[
+ {m:"x", n:"A", t:'<span class="tag v">時期を取り違えた</span>Previous research had suggested a correlation between wearing casual dress and <b>increased</b> productivity.<span class="cj">以前の研究はカジュアルと生産性向上の関連を示していた。</span>本文の <u>previous research had found that dressing casually ... <b>lowered</b> productivity</u>（以前の研究では生産性が<b>下がる</b>）。<em>increased は、より最近の研究のほうの結論</em>。<b>以前と最近で結論が逆転しているのが、この段落の要点。そこを入れ替えた誤答</b>。'},
+ {m:"x", n:"B", t:'<span class="tag v">数字が何を指すかを取り違えた</span>... increases the productivity of <b>40% of workers</b>.<span class="cj">労働者の40パーセントの生産性を高める。</span>本文は <u>increase productivity <b>by up to 40%</b></u>（生産性を<b>最大40パーセント</b>高める）。<em>40パーセントは上昇の幅であって、人数の割合ではない</em>。<b>by は増減の幅を表す前置詞。of workers と書き換えられた瞬間に別の意味になる</b>。'},
+ {m:"x", n:"C", t:'<span class="tag v">invite を「招待する」と読んだ</span>Starbucks invited their baristas to <b>a lecture</b> on what to wear.<span class="cj">バリスタを講演に招待した。</span>本文は <u>by <b>inviting baristas to wear</b> clothes that reflect their style</u>。<em>invite + 人 + to <b>do</b> で「(人)に〜するよう促す」</em>。<b>to の後ろが動詞の原形か名詞かで意味が変わる。ここは wear という動詞なので「促す」。講演（a lecture）は本文のどこにもない</b>。'},
+ {m:"o", n:"D", t:'<span class="tag g">正解</span>Starbucks encouraged their employees to express their personalities through their hair color.<span class="cj">従業員に髪の色で個性を表現するよう促した。</span><b>最終文の言い換え</b>。<u>\"make a statement with their hair color\" → express their personalities through their hair color</u>。<em>そして encouraged employees という語は本文そのまま</em>。<b>employees と baristas が同じ人を指していると分かっていれば、迷いはない</b>。'}],
+co:[
+ {c:"verm", l:"〈（B）を選びがちな人〉数字を見た瞬間に飛びつく人", h:"<b>数字は「何の数字か」とセットで押さえてください</b>。<u>by up to 40% の by は、増減の幅を表します</u>。<em>40% of workers なら人数の割合。前置詞ひとつで意味がまるごと変わります</em>。<b>本文に出てくる数字をそのまま使った選択肢ほど、役割がすり替えられていないか確認を</b>。"},
+ {c:"gold", l:"〈invite の2つの形を区別する〉", h:"<b>invite + 人 + to + 名詞 ＝ (人)を〜に招待する</b>。<u>invite + 人 + to + 動詞の原形 ＝ (人)に〜するよう促す</u>。<em>本文は inviting baristas to <b>wear</b> なので後者です</em>。<b>to の後ろの品詞を見るだけで決まります</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>同じ段落に、同じ人を指す別の語があることに気づけるか</b>。<u>employees（第5文前半）と baristas（第5文後半）は同一人物です</u>。<em>これが分からないと、正解の（D）が本文に書かれていないように見えてしまいます</em>。"}]
+},
+
+/* ========== 6 下線部(6) light ========== */
+{
+id:"6", grp:"EF", type:"下線部・熟語", rate:46,
+lbl:"因果の向きで in spite of が落ちる", en:"in light of ＝ in view of（〜を考慮して）",
+ask:'<span class="aen">In (6)<u>light</u> of this research, more companies have introduced casual dress codes for staff.</span><span class="ajp">この研究に(6)照らして、より多くの企業がスタッフ向けにカジュアルな服装規定を導入した。</span>',
+kind:"choice", answer:"D",
+choices:[
+ {t:'aid<span class="cjp">in aid of＝〜を支援するために</span>'},
+ {t:'case<span class="cjp">in case of＝〜の場合には</span>'},
+ {t:'spite<span class="cjp">in spite of＝〜にもかかわらず</span>'},
+ {t:'view<span class="cjp">in view of＝〜を考慮して</span>', ok:true}],
+steps:[
+ {t:"【手順1：形】in ___ of の枠だと気づく", d:"<b>In ( ) of this research</b>。<u>in ___ of 〜 という前置詞句の枠</u>。<em>選択肢4つはすべて、この枠に入って熟語を作れる語。だから形では絞れない。意味で決める問題だと確定する</em>。", cite:"第3段落 第4文"},
+ {t:"【手順2：向き】前後が順接か逆接かを決める", d:"前は<b>「カジュアルな服が生産性を最大40パーセント高める」という研究結果</b>。<u>後ろは「カジュアルな服装規定を導入する会社が増えた」</u>。<em>研究結果に沿った行動なので、順接</em>。<b>この時点で、逆接を作る in spite of が落ちる</b>。", cite:"第3段落 第3〜4文"},
+ {t:"【手順5：代入】残り3つを入れて読む", d:"<b>in aid of this research</b>なら「この研究を支援するために導入した」。<u>会社は研究支援のために服装を変えたわけではない</u>。<em><b>in case of this research</b>なら「この研究の場合には」。条件の話になって、因果がつながらない</em>。<b>in view of this research＝この研究を考慮して。これだけが自然</b>。"}],
+ev:{q:"more recent studies suggest that wearing casual clothes may actually increase productivity by up to 40%. <b>In light of this research</b>, more companies have introduced casual dress codes for staff.",
+ jp:"より最近の研究は、カジュアルな服が生産性を最大40パーセント高める可能性を示している。<b>この研究を考慮して</b>、より多くの企業がカジュアルな服装規定を導入した。"},
+sol:[
+ {m:"x", n:"A", t:'<span class="tag v">目的がすり替わる</span>aid<span class="cj">in aid of＝〜を支援するために</span>「この研究を支援するために、カジュアルな服装規定を導入した」。<u>会社が服装規定を変えたのは自社の生産性のためで、研究への支援ではない</u>。<em>in aid of はチャリティーなどで使う表現（in aid of cancer research＝がん研究支援のため）。文脈がまったく違う</em>。'},
+ {m:"x", n:"B", t:'<span class="tag v">条件の話になってしまう</span>case<span class="cj">in case of＝〜の場合には</span>「この研究の場合には、導入した」。<u>in case of は条件や緊急時を表す（in case of fire＝火事の場合には）</u>。<em>研究結果は条件ではなく、すでに出ている事実。「だから導入した」という因果にならない</em>。'},
+ {m:"x", n:"C", t:'<span class="tag v">向きが逆</span>spite<span class="cj">in spite of＝〜にもかかわらず</span><b>最も紛らわしい誤答</b>。<u>「この研究にもかかわらず、カジュアルな服装規定を導入した」</u>。<em>だが研究の結論は「カジュアルのほうが生産性が高い」。導入はその結論に沿った行動なので、逆接にはならない</em>。<b>前の文の結論の向きを取っていないと、ここで迷う</b>。'},
+ {m:"o", n:"D", t:'<span class="tag g">正解</span>view<span class="cj">in view of＝〜を考慮して</span><b>in light of ＝ in view of</b>。<u>どちらも「〜に照らして、〜を踏まえて」</u>。<em>研究結果を踏まえて会社が動いた、という順接の因果が正確に作れる</em>。<b>light（光）を当てて見る、view（視野）に入れて見る。発想が同じ比喩になっている</b>。'}],
+co:[
+ {c:"teal", l:"〈in light of を知らなかった場合の道筋〉", h:"<b>熟語を知らなくても、向きだけで3つに絞れます</b>。<u>前の文が「カジュアルは生産性を上げる」、後ろが「カジュアルを導入した」。順接です</u>。<em>だから逆接の in spite of は消える</em>。<b>残った aid と case は、入れて読めば意味が通らないと分かります</b>。"},
+ {c:"gold", l:"〈in ___ of はまとめて覚える〉", h:"<b>この枠に入る熟語は入試頻出です</b>。<u>in light of（〜に照らして）／ in view of（〜を考慮して）／ in spite of（〜にもかかわらず）／ in case of（〜の場合）／ in aid of（〜のために）／ in favor of（〜に賛成して）／ in terms of（〜の観点から）</u>。<em>4択がこの枠で揃えられているということは、出題者はこの一覧を持っているかを見ています</em>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>文と文のつながりが順接か逆接かを判定できるか</b>。<u>この1問は、熟語の知識と、論理のつながりの読み取りの両方で解けるように作られています</u>。<em>どちらか一方でも持っていれば届く。両方なければ、4分の1の勝負になります</em>。"}]
+},
+
+/* ========== 7 下線部(7) did away with ========== */
+{
+id:"7", grp:"EF", type:"下線部・熟語", rate:52,
+lbl:"直後の内容が「廃止」まで行っているか決める", en:"do away with ＝ get rid of（取り除く・廃止する）",
+ask:'<span class="aen">In July, Starbucks (7)<u>did away with</u> their strict dress code and encouraged employees to show off "personal expression" in the workplace.</span><span class="ajp">7月、スターバックスは厳しい服装規定を(7)廃止し、職場での「個性」の発揮を従業員に促した。</span>',
+kind:"choice", answer:"C",
+choices:[
+ {t:'developed<span class="cjp">発展させた・築き上げた</span>'},
+ {t:'got on with<span class="cjp">（うまく）やっていった・続けた</span>'},
+ {t:'got rid of<span class="cjp">取り除いた・廃止した</span>', ok:true},
+ {t:'revised<span class="cjp">改訂した・見直した</span>'}],
+steps:[
+ {t:"【手順4：直後】and でつながる行動を読む", d:"<b>did away with their strict dress code <u>and</u> encouraged employees to show off \"personal expression\"</b>。<u>and で並んでいるので、2つは同じ方向の行動</u>。<em>個性の発揮を促す側に動いた、ということ</em>。", cite:"第3段落 第5文"},
+ {t:"【手順2：符号】厳しい規定をどうしたのかを決める", d:"<b>個性を発揮せよと促すのだから、厳しい規定は緩める方向</b>。<u>この時点で developed（築き上げた）と got on with（続けた）が落ちる</u>。<em>どちらも規定を維持・強化する方向</em>。"},
+ {t:"【手順5：代入】緩めたのか、なくしたのか", d:"残るは <b>revised（改訂した）</b>と <b>got rid of（取り除いた）</b>。<u>後ろで促しているのは「自分のスタイルを反映した服」「髪の色で自己主張」と、規定の外側の自由</u>。<em>部分的な手直しではなく、厳しい規定そのものをなくしたと読むのが自然</em>。<b>do away with は「廃止する」で、改訂ではない</b>。"}],
+ev:{q:"Starbucks <b>did away with</b> their strict dress code and encouraged employees to show off \"<b>personal expression</b>\" ... inviting baristas to wear clothes that reflect <b>their style</b>.",
+ jp:"スターバックスは厳しい服装規定を<b>廃止し</b>、職場での「<b>個性</b>」の発揮を促した……<b>自分のスタイル</b>を反映した服を着るようバリスタに促した。"},
+sol:[
+ {m:"x", n:"A", t:'<span class="tag v">向きが逆</span>developed<span class="cj">発展させた・築き上げた</span>「厳しい服装規定を築き上げ、そして個性の発揮を促した」。<u>and でつながる2つの行動が、正反対を向いてしまう</u>。<em>規定を強化しながら個性を促すことはできない</em>。<b>away（離れて）という語が入っている時点で、作る方向ではない</b>。'},
+ {m:"x", n:"B", t:'<span class="tag v">規定が残ってしまう</span>got on with<span class="cj">続けた・うまくやっていった</span>get on with 〜 は「〜を続ける」または「〜と仲良くやる」。<u>「厳しい服装規定を続けた」では、直後の個性の奨励と矛盾する</u>。<em>get で始まる熟語なので（C）と見比べて迷うが、on（continue の方向）と rid of（除去の方向）で正反対</em>。'},
+ {m:"o", n:"C", t:'<span class="tag g">正解</span>got rid of<span class="cj">取り除いた・廃止した</span><b>do away with ＝ get rid of</b>。<u>どちらも「取り除く、廃止する」</u>。<em>away（離す）と rid（除く）で、発想が一致している</em>。<b>そして直後の「自分のスタイルの服」「髪の色で自己主張」が、規定が外れた状態を示している</b>。'},
+ {m:"x", n:"D", t:'<span class="tag v">惜しいが、程度が足りない</span>revised<span class="cj">改訂した・見直した</span><b>最も紛らわしい誤答</b>。<u>改訂なら、新しい規定が残る</u>。<em>だが本文で促されているのは「自分のスタイルを反映した服」「髪の色で自己主張」という、規定から外れた自由</em>。<b>do away with は廃止であって、手直しではない。緩めたのか、なくしたのかを、直後の内容で判定する</b>。'}],
+co:[
+ {c:"verm", l:"〈（D）を選びがちな人〉「緩めた」で止める人", h:"<b>緩めたのか、なくしたのかを、直後の内容で決めてください</b>。<u>本文が促しているのは「自分のスタイル」「髪の色で自己主張」。新しい規定の中身ではありません</u>。<em>規定が残っているなら、その中身が書かれるはずです</em>。<b>do away with の away は「消し去る」方向です</b>。"},
+ {c:"teal", l:"〈get の熟語は、後ろの前置詞で決まる〉", h:"<b>get rid of（取り除く）／ get on with（続ける）／ get along with（仲良くやる）／ get over（乗り越える）／ get through（やり遂げる）</b>。<u>get そのものには方向がなく、後ろの語が方向を決めます</u>。<em>（B）と（C）はどちらも get で始まるので、on と rid of の違いで選ぶことになります</em>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>熟語を知らなくても、and の前後の整合で解けるか</b>。<u>and でつながれた2つの行動は同じ方向を向きます</u>。<em>後ろが「個性を促す」なら、前は「規定をなくす」。この推論ができれば、知識なしで（A）（B）を落とせます</em>。"}]
+},
+
+/* ========== 8 第4段落から2つ ========== */
+{
+id:"8", grp:"GH", type:"段落内容一致・2つ選ぶ", rate:44,
+lbl:"ハリデーの発言は、過去の自分と雇用主としての方針に分かれる", en:"正解はその2つから1つずつ。残り3つは逆か捏造",
+ask:'<span class="aen">下線部(8)Even corporate organisations で始まるパラグラフの内容と一致するものを<b>二つ</b>選べ。</span><span class="ajp">第4段落（大企業のカジュアル化と、ハリデーの発言）の内容に合うものを2つ選ぶ。解答の順序は問わない。</span>',
+kind:"multi", answer:"B・E",
+items:[
+ {n:"A", t:'Unilever is part of the large corporate group Lenovo.<span class="cjp">ユニリーバは大企業グループであるレノボの一部である。</span>'},
+ {n:"B", t:'Andrew Halliday didn\'t like it when he had to wear business clothes to work in the past.<span class="cjp">アンドリュー・ハリデーは、以前、仕事にビジネスウェアを着て行かねばならないのが嫌だった。</span>', ok:true},
+ {n:"C", t:'Andrew Halliday wears casual clothes at meetings with his clients.<span class="cjp">アンドリュー・ハリデーは顧客との会議でカジュアルな服を着る。</span>'},
+ {n:"D", t:'Andrew Halliday requires his employees to wear uniforms to increase their productivity.<span class="cjp">アンドリュー・ハリデーは生産性を高めるため、従業員に制服の着用を義務づけている。</span>'},
+ {n:"E", t:'Andrew Halliday doesn\'t see any necessity to make his employees wear the same clothes.<span class="cjp">アンドリュー・ハリデーは、従業員に同じ服を着せる必要性を感じていない。</span>', ok:true}],
+steps:[
+ {t:"段落を3つに割る", d:"<b>第1文＝大企業の例（レノボ、ユニリーバ）。第2〜5文＝ハリデー個人としての話。第6〜8文＝ハリデー雇用主としての話</b>。<u>選択肢5つのうち4つがハリデーについてなので、後半2つの区画が勝負</u>。", cite:"第4段落"},
+ {t:"個人としての発言から1つ取る", d:"<b>\"I used to hate having to go to work in smart or business wear.\"</b><u>「以前はスマートウェアやビジネスウェアで出勤するのが嫌だった」</u>。<em>used to が「以前は（今は違う）」を表す。（B）がこれ</em>。", cite:"第4段落 第3文"},
+ {t:"雇用主としての発言から1つ取る", d:"<b>\"there is no need to make them dress all the same.\"</b><u>「全員に同じ服を着せる必要はない」</u>。<em>（E）の doesn\'t see any necessity to make his employees wear the same clothes がそのまま対応する</em>。", cite:"第4段落 第8文"},
+ {t:"残り3つを、どこが違うか言いながら消す", d:"<b>（A）は会社どうしの関係の捏造。（C）は顧客との会議の服装が逆。（D）は制服の有無が逆</b>。<u>（C）と（D）は、本文に明確な否定文がある</u>。<em>「なんとなく違う」ではなく、どの文と矛盾するかを指させるようにする</em>。"}],
+ev:{q:"\"I <b>used to hate</b> having to go to work in smart or business wear.\" ... \"I don't make any of my staff wear uniforms\" ... \"there is <b>no need to make them dress all the same</b>.\"",
+ jp:"「以前はスマートウェアやビジネスウェアで出勤するのが<b>嫌だった</b>」……「スタッフに制服は着せません」……「<b>全員に同じ服を着せる必要はありません</b>」"},
+sol:[
+ {m:"x", n:"A", t:'<span class="tag v">会社どうしの関係を捏造している</span>Unilever is part of the large corporate group Lenovo.<span class="cj">ユニリーバはレノボの一部である。</span>本文は <u>technology company Lenovo, <b>and</b> branches of Unilever</u> と、カンマと and で<b>並列</b>されているだけ。<em>2社は別々の会社で、親子関係の記述はどこにもない</em>。<b>固有名詞が2つ並んでいるのを見て、関係を勝手に作ってしまう型の誤答</b>。'},
+ {m:"o", n:"B", t:'<span class="tag g">正解</span>Andrew Halliday didn\'t like it when he had to wear business clothes to work in the past.<span class="cj">以前、仕事にビジネスウェアを着て行かねばならないのが嫌だった。</span><b>第3文そのまま</b>。<u>used to hate → didn\'t like ... in the past、having to go to work in business wear → had to wear business clothes to work</u>。<em>時制（過去の習慣）も正確に写している</em>。'},
+ {m:"x", n:"C", t:'<span class="tag v">本文に明確な否定がある</span>Andrew Halliday wears casual clothes at meetings with his clients.<span class="cj">顧客との会議でカジュアルな服を着る。</span>本文は <u>\"When I have client meetings I <b>have to dress formally</b>, and my productivity definitely goes down.\"</u>（顧客との会議では<b>正装しなければならず</b>、生産性は確実に落ちる）。<em>正反対</em>。<b>ハリデーがカジュアル派なので、会議もカジュアルだろうと決めつけると引っかかる</b>。'},
+ {m:"x", n:"D", t:'<span class="tag v">本文に明確な否定がある</span>Andrew Halliday requires his employees to wear uniforms ...<span class="cj">従業員に制服の着用を義務づけている。</span>本文は <u>\"<b>I don\'t make any of my staff wear uniforms</b>, they all dress casually.\"</u>（スタッフに制服は着せない。全員カジュアルだ）。<em>こちらも正反対</em>。<b>increase their productivity という語は本文にあるが、結びついている行動が逆</b>。'},
+ {m:"o", n:"E", t:'<span class="tag g">正解</span>Andrew Halliday doesn\'t see any necessity to make his employees wear the same clothes.<span class="cj">従業員に同じ服を着せる必要性を感じていない。</span><b>最終文そのまま</b>。<u>there is no need to make them dress all the same → doesn\'t see any necessity to make his employees wear the same clothes</u>。<em>no need が doesn\'t see any necessity に、dress all the same が wear the same clothes に対応する</em>。'}],
+co:[
+ {c:"teal", l:"〈2つ選ぶ問題の進め方〉", h:"<b>5つから2つ。消去法だけで進めると迷います</b>。<u>先に、段落を話題のかたまりに割ってください</u>。<em>この段落なら、大企業の例・ハリデー個人・ハリデー雇用主、の3つ</em>。<b>正解は後ろの2区画から1つずつ取られています。出題者は、段落の構造に沿って設問を作ります</b>。"},
+ {c:"verm", l:"〈（C）を選びがちな人〉人物像から推測する人", h:"<b>ハリデーはカジュアル派ですが、顧客との会議では正装しています</b>。<u>しかも「そのときは生産性が落ちる」と不満まで言っている</u>。<em>人物の立場から答えを推測すると、本文に書いてある例外を見落とします</em>。<b>発言は一文ずつ照合してください</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>固有名詞どうしの関係を、勝手に作っていないか</b>。<u>（A）は Lenovo と Unilever が並んでいるだけなのに、親子関係にしています</u>。<em>並列なのか、所属なのか。andとカンマの働きを正確に取れるかを見ています</em>。"}]
+},
+
+/* ========== 9 第5段落の内容一致 ========== */
+{
+id:"9", grp:"GH", type:"段落内容一致", rate:58,
+lbl:"段落の最終文がそのまま答え", en:"服装は自己認識に影響し、それが行動に影響する",
+ask:'<span class="aen">下線部(9)So what\'s the answer で始まるパラグラフの内容と一致するものを選べ。</span><span class="ajp">第5段落（パインの説明と、航空会社の実験）の内容に合うものを1つ選ぶ。</span>',
+kind:"choice", answer:"D",
+choices:[
+ {t:'According to Pine, people tend to feel superior to their coworkers when they wear something different.<span class="cjp">パインによれば、人は違う服を着ると同僚より優れていると感じる傾向がある。</span>'},
+ {t:'Pine argues that it makes you feel more productive than your coworkers when you dress up.<span class="cjp">パインは、正装すると同僚より生産的に感じると論じている。</span>'},
+ {t:'In one study, when flight attendants wore casual clothes, they worked more confidently, although their behavior became less professional.<span class="cjp">ある研究では、カジュアルな服を着た客室乗務員は、態度はプロらしくなくなったものの、より自信を持って働いた。</span>'},
+ {t:'Pine suggests that the way people feel about themselves in certain clothes can change the way they act.<span class="cjp">パインは、ある服を着たときの自分自身への感じ方が、行動の仕方を変え得ると示唆している。</span>', ok:true}],
+steps:[
+ {t:"段落の締めを探す", d:"最終文のパインの発言が、<b>段落全体の結論</b>になっている。<u>\"Not only does clothing affect how people are perceived but it also affects how the person wearing the clothes feels about themselves, and this influences their behavior.\"</u>", cite:"第5段落 第9文"},
+ {t:"結論を2つの部分に分ける", d:"<b>①服装は他人からの見られ方に影響する。②服装は着ている本人の自己認識に影響し、それが行動に影響する</b>。<u>Not only ... but also ... の構造</u>。<em>選択肢（D）は②をそのまま言い換えている</em>。", cite:"第5段落 第9文"},
+ {t:"航空会社の実験と照らす", d:"<b>カジュアルになると、乗務員の態度がプロらしくなくなり、本人も能力に否定的になった</b>。<u>服装 → 自己認識 → 行動、という流れの実例</u>。<em>結論と実例が一致していることを確認する</em>。", cite:"第5段落 第6文"}],
+ev:{q:"\"Not only does clothing affect how people are perceived but it also affects <b>how the person wearing the clothes feels about themselves</b>, and <b>this influences their behavior</b>.\"",
+ jp:"「服装は人がどう見られるかだけでなく、<b>着ている本人が自分についてどう感じるか</b>にも影響し、<b>それが行動に影響する</b>のです」"},
+sol:[
+ {m:"x", n:"A", t:'<span class="tag v">評価する側が逆</span>... people tend to <b>feel superior to</b> their coworkers when they wear something different.<span class="cj">違う服を着ると同僚より優れていると感じる。</span>本文は <u>you <b>view them as worse</b> than others in that line of work</u>（その職業らしくない服の人を、他より劣ると<b>見なす</b>）。<em>評価しているのは周囲であって、本人の優越感ではない</em>。<b>しかも向きが「劣る」であって「優れている」ではない。二重に反転している</b>。'},
+ {m:"x", n:"B", t:'<span class="tag v">本文にない比較</span>... it makes you feel more productive than your coworkers when you dress up.<span class="cj">正装すると同僚より生産的に感じる。</span>パインが述べているのは <u>people tend to work best in the type of clothes that <b>go with the job</b></u>（仕事に合った服で最もよく働く）。<em>正装がよいとは言っていない。合うかどうかの話</em>。<b>同僚との生産性の比較も本文にない</b>。'},
+ {m:"x", n:"C", t:'<span class="tag v">自信の有無が逆</span>... they <b>worked more confidently</b>, although their behavior became less professional.<span class="cj">態度はプロらしくなくなったが、より自信を持って働いた。</span>本文は <u>they became <b>more negative about their ability</b> to perform the role</u>（自分の職務遂行能力について<b>否定的に</b>なった）。<em>前半の「プロらしくなくなった」は合っているので、正しく見える</em>。<b>although でつないで、後半だけ反転させてある。長い選択肢ほど、後半まで読む</b>。'},
+ {m:"o", n:"D", t:'<span class="tag g">正解</span>Pine suggests that the way people feel about themselves in certain clothes can change the way they act.<span class="cj">ある服を着たときの自己認識が、行動を変え得る。</span><b>最終文の後半そのもの</b>。<u>how the person ... feels about themselves → the way people feel about themselves、this influences their behavior → can change the way they act</u>。<em>航空会社の実験が、まさにこの流れの実例になっている</em>。'}],
+co:[
+ {c:"verm", l:"〈（C）を選びがちな人〉長い選択肢を前半で判断する人", h:"<b>（C）の前半は本文どおりです</b>。<u>their behavior became less professional は、本文の語そのまま</u>。<em>反転させてあるのは although の前、worked more confidently のほう</em>。<b>although や but でつながれた選択肢は、必ず両側を照合してください。片側だけ正しくして油断させるのは定番の作りです</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>Not only A but also B の構造を取れるか</b>。<u>この段落の結論は、服装が「他人からの見られ方」と「本人の自己認識」の両方に効く、という二段構えです</u>。<em>（D）は後半だけを取っています。前半だけを取った選択肢に引っかからないよう、両方あると分かっている必要があります</em>。"}]
+},
+
+/* ========== 10 下線部(10) expect from ========== */
+{
+id:"10", grp:"GH", type:"下線部・熟語", rate:41,
+lbl:"「期待する」ではなく「結びつける」", en:"expect A from B ≒ associate A with B",
+ask:'<span class="aen">... when someone wears clothes you don\'t (10)<u>expect from</u> that profession, you view them as worse than others in that line of work.</span><span class="ajp">……その職業から(10)想像しない服を着ている人は、その職種において他より劣ると見なされる。</span>',
+kind:"choice", answer:"A",
+choices:[
+ {t:'associate with<span class="cjp">〜と結びつける・連想する</span>', ok:true},
+ {t:'count on<span class="cjp">〜を当てにする・頼る</span>'},
+ {t:'look forward to<span class="cjp">〜を楽しみに待つ</span>'},
+ {t:'put up with<span class="cjp">〜を我慢する</span>'}],
+steps:[
+ {t:"【手順1：形】何と何を結んでいるかを見る", d:"<b>clothes you don\'t expect from that profession</b>。<u>関係代名詞が省略されていて、元の形は you don\'t expect <b>clothes</b> from that profession</u>。<em>つまり expect A from B の形。Aは服、Bは職業</em>。", cite:"第5段落 第4文"},
+ {t:"【手順2：意味】誰が誰に期待しているのかを考える", d:"<b>職業に対して服を期待する、とはどういうことか</b>。<u>「その職業といえばこういう服だろう」と頭に浮かぶこと</u>。<em>つまり期待というより連想。expect A from B には「BからAを予想する」の意味がある</em>。", cite:"第5段落 第4文"},
+ {t:"【手順5：代入】4つを文に戻す", d:"<b>clothes you don\'t associate with that profession</b>＝「その職業と結びつかない服」。<u>意味がぴたりと合う</u>。<em>残り3つは、服と職業を結ぶ関係を作れない</em>。"},
+ {t:"直後の例で確認する", d:"<b>航空会社の例＝スーツからTシャツに変えたら、プロらしく見えなくなった</b>。<u>「客室乗務員といえばスーツ」という連想から外れたから</u>。<em>連想という読みで、例とも一貫する</em>。", cite:"第5段落 第5〜6文"}],
+ev:{q:"when someone wears clothes you don't <b>expect from</b> that profession, you <b>view them as worse</b> than others in that line of work",
+ jp:"その職業から<b>想像しない</b>服を着ている人は、その職種において他より<b>劣ると見なされる</b>"},
+sol:[
+ {m:"o", n:"A", t:'<span class="tag g">正解</span>associate with<span class="cj">〜と結びつける・連想する</span><b>expect A from B ≒ associate A with B</b>。<u>「その職業から思い浮かべる服」＝「その職業と結びつく服」</u>。<em>直後の航空会社の例（乗務員といえばスーツ、という連想から外れた）とも一致する</em>。<b>前置詞が from から with に変わる点も、セットで覚えておく</b>。'},
+ {m:"x", n:"B", t:'<span class="tag v">期待の種類が違う</span>count on<span class="cj">〜を当てにする・頼る</span>expect を「期待する」と訳したときに最も近く見える。<u>だが count on は「頼りにする」で、人や助けを当てにするときに使う</u>。<em>「その職業から服を当てにする」では意味をなさない</em>。<b>expect の訳語を1つしか持っていないと、ここで止まる</b>。'},
+ {m:"x", n:"C", t:'<span class="tag v">時間の向きが入る</span>look forward to<span class="cj">〜を楽しみに待つ</span>これも expect の訳語「期待する」からの連想。<u>だが look forward to は、これから起きることを待ちわびる表現</u>。<em>ここは「その職業にふさわしい服」という一般的な結びつきの話で、未来を待つ話ではない</em>。'},
+ {m:"x", n:"D", t:'<span class="tag v">まったく別の意味</span>put up with<span class="cj">〜を我慢する</span>「その職業から我慢しない服」では文が成立しない。<u>put up with は不快なものに耐えること</u>。<em>4つの中で、expect との意味の重なりが最も小さい</em>。'}],
+co:[
+ {c:"verm", l:"〈（B）（C）を選びがちな人〉expect＝期待する、で止めている人", h:"<b>expect の中核は「こうなるだろうと頭に思い描く」です</b>。<u>そこから、望ましいことなら「期待する」、単なる予想なら「予想する・想像する」になります</u>。<em>ここは「その職業ならこういう服だろう」という予想のほう</em>。<b>訳語を1つだけ覚えていると、望ましさを含む（B）（C）に寄ってしまいます</b>。"},
+ {c:"teal", l:"〈前置詞が変わる言い換えに慣れる〉", h:"<b>expect A <u>from</u> B ＝ associate A <u>with</u> B</b>。<u>同じ関係を表すのに、動詞が変わると前置詞も変わります</u>。<em>選択肢が「動詞＋前置詞」の形で並んでいるときは、前置詞ごと差し替わる前提で考えてください</em>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>関係代名詞の省略を戻して、文の骨組みを取れるか</b>。<u>clothes you don\'t expect from that profession は、clothes (which) you don\'t expect from that profession</u>。<em>これを戻さないと、expect の目的語が clothes だと分かりません。目的語が分からなければ、意味も決められません</em>。"}]
+},
+
+/* ========== 11 下線部(11) they ========== */
+{
+id:"11", grp:"GH", type:"下線部・指示語", rate:63,
+lbl:"見ている側はどちらか", en:"when they saw attendants in uniform ＝ 見ているのは客",
+ask:'<span class="aen">The customers\' behavior towards the flight attendants also changed — (11)<u>they</u> were more polite and respectful when they saw attendants in uniform.</span><span class="ajp">客室乗務員に対する客の態度も変わった。(11)彼らは制服姿の乗務員を見たとき、より礼儀正しく敬意を払った。</span>',
+kind:"choice", answer:"B",
+choices:[
+ {t:'attitudes<span class="cjp">態度</span>'},
+ {t:'customers<span class="cjp">客</span>', ok:true},
+ {t:'flight attendants<span class="cjp">客室乗務員</span>'},
+ {t:'uniforms<span class="cjp">制服</span>'}],
+steps:[
+ {t:"下線部の後ろを先に読む", d:"<b>when they saw attendants in uniform</b>（彼らが制服姿の乗務員を見たとき）。<u>つまり they は、乗務員を見ている側</u>。<em>見られている側ではない。この一点で flight attendants が落ちる</em>。", cite:"第5段落 第7文"},
+ {t:"文の主題を確認する", d:"この文の前半は <b>The customers\' behavior towards the flight attendants also changed</b>（乗務員に対する客の態度も変わった）。<u>ダッシュの後ろは、その「どう変わったか」の説明</u>。<em>だから主語は客</em>。", cite:"第5段落 第7文"},
+ {t:"代入して確かめる", d:"<b>「客は制服姿の乗務員を見たとき、より礼儀正しく敬意を払った」</b>。<u>前半の「客の態度が変わった」と、そのままつながる</u>。<em>他の3つを入れると、どれも文が成立しない</em>。"}],
+ev:{q:"<b>The customers' behavior</b> towards the flight attendants also changed — <b>they</b> were more polite and respectful <b>when they saw attendants in uniform</b>.",
+ jp:"客室乗務員に対する<b>客の態度</b>も変わった。<b>客は</b>、<b>制服姿の乗務員を見たとき</b>、より礼儀正しく敬意を払った。"},
+sol:[
+ {m:"x", n:"A", t:'<span class="tag v">態度は見る主体になれない</span>attitudes<span class="cj">態度</span>前半に behavior（態度）という語があるので引かれる。<u>だが「態度が制服姿の乗務員を見た」では文が成立しない</u>。<em>saw の主語になれるのは、目を持つ人だけ</em>。<b>しかも本文に attitudes という語は出てこない（behavior である）</b>。'},
+ {m:"o", n:"B", t:'<span class="tag g">正解</span>customers<span class="cj">客</span><b>前半の主題がそのまま後半の主語になる</b>。<u>The customers\' behavior ... changed → they（＝customers）were more polite</u>。<em>そして「制服姿の乗務員を見たとき」という条件も、見る側が客であることと一致する</em>。<b>礼儀正しく敬意を払う相手が乗務員なので、払う側は客</b>。'},
+ {m:"x", n:"C", t:'<span class="tag v">見る側と見られる側が逆</span>flight attendants<span class="cj">客室乗務員</span><b>最も多い誤答</b>。<u>下線部の直前にある名詞なので、距離としては最も近い</u>。<em>だが「乗務員が制服姿の乗務員を見たとき、乗務員に礼儀正しくなった」では意味をなさない</em>。<b>指示語は近さではなく、入れて意味が通るかで決める。saw の目的語が attendants である以上、主語は別の人</b>。'},
+ {m:"x", n:"D", t:'<span class="tag v">物は見る主体になれない</span>uniforms<span class="cj">制服</span>同じ文の中に in uniform があるので引かれる。<u>だが「制服が乗務員を見た」では成立しない</u>。<em>しかも「制服が礼儀正しかった」も意味をなさない</em>。'}],
+co:[
+ {c:"teal", l:"〈指示語は、後ろを先に読む〉", h:"<b>they の直後に when they saw ... があります</b>。<u>見る側か、見られる側か。これだけで（C）と（D）が落ちます</u>。<em>指示語の候補を探しに前へ戻る前に、まず後ろの述語を見てください。述語が候補を絞ってくれます</em>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>ダッシュの前後のつながりを取れるか</b>。<u>ダッシュは、直前の内容を具体的に説明するときに使われます</u>。<em>前半が「客の態度が変わった」なら、後半はその中身。だから主語は客です</em>。<b>記号の働きを知っていれば、候補を探す前に答えが決まります</b>。"}]
+},
+
+/* ========== 12 第6段落の内容一致 ========== */
+{
+id:"12", grp:"IJ", type:"段落内容一致", rate:66,
+lbl:"第1文がそのまま答え", en:"it depends on the industry ＝ 特定の職種によって異なる",
+ask:'<span class="aen">下線部(12)Overall there isn\'t で始まるパラグラフの内容と一致するものを選べ。</span><span class="ajp">第6段落（メアによるまとめ）の内容に合うものを1つ選ぶ。</span>',
+kind:"choice", answer:"A",
+choices:[
+ {t:'The answer to whether casual clothes or uniforms are better varies according to the particular line of work.<span class="cjp">カジュアルと制服のどちらがよいかの答えは、特定の職種によって異なる。</span>', ok:true},
+ {t:'It is more troublesome to wear uniforms in the morning than in the afternoon.<span class="cjp">制服を着るのは、午後より午前のほうが面倒である。</span>'},
+ {t:'It becomes impossible to express personality and identity when you wear what you want.<span class="cjp">好きな服を着ると、個性やアイデンティティを表現することが不可能になる。</span>'},
+ {t:'Mair still believes there should be a definitive answer as to the kind of clothes that are the most desirable in all fields.<span class="cjp">メアは、あらゆる分野で最も望ましい服装について、明確な答えがあるべきだと今も信じている。</span>'}],
+steps:[
+ {t:"第1文を読む", d:"<b>Overall there isn\'t a definite answer as to whether casual dress or uniforms are better for work — it depends on the industry.</b><u>「明確な答えはない。業界による」</u>。<em>これが段落の結論であり、設問の答えでもある</em>。", cite:"第6段落 第1文"},
+ {t:"言い換えを確認する", d:"<b>it depends on the industry → varies according to the particular line of work</b>。<u>depend on（〜による）が vary according to（〜によって異なる）に、industry が line of work に置き換わっている</u>。<em>line of work は第5段落にも出てきた表現</em>。"},
+ {t:"残り3つの出どころを特定する", d:"<b>（B）は「朝に服を決める負担」、（C）は「個性の表現」、（D）は「明確な答え」</b>。<u>どれも本文に語はあるが、意味をねじ曲げてある</u>。<em>どこをねじったかを言えるようにする</em>。", cite:"第6段落 第2〜4文"}],
+ev:{q:"Overall there isn't a definite answer as to whether casual dress or uniforms are better for work — <b>it depends on the industry</b>.",
+ jp:"全体として、カジュアルと制服のどちらが仕事に良いかに明確な答えはない。<b>業界による</b>。"},
+sol:[
+ {m:"o", n:"A", t:'<span class="tag g">正解</span>The answer ... varies according to the particular line of work.<span class="cj">答えは特定の職種によって異なる。</span><b>第1文の言い換え</b>。<u>it depends on the industry → varies according to the particular line of work</u>。<em>段落の結論を、そのまま別の語で言い直しただけ。最も素直な選択肢</em>。'},
+ {m:"x", n:"B", t:'<span class="tag v">比較の対象をねじ曲げた</span>It is more troublesome to wear uniforms <b>in the morning than in the afternoon</b>.<span class="cj">午後より午前のほうが面倒。</span>本文は <u>uniforms <b>remove the burden</b> of deciding what to wear <b>in the morning</b></u>（朝に何を着るか決める負担を<b>なくしてくれる</b>）。<em>制服は負担を減らす側であって、面倒を増やす側ではない</em>。<b>しかも午前と午後を比べる記述はどこにもない。in the morning という語だけを拾って、別の比較を作っている</b>。'},
+ {m:"x", n:"C", t:'<span class="tag v">向きが逆</span>It becomes <b>impossible</b> to express personality and identity when you wear what you want.<span class="cj">好きな服を着ると個性を表現できなくなる。</span>本文は <u>others dislike having to dress like everyone else as they believe their clothing <b>shows their personalities and identities</b></u>（服装は自分の個性やアイデンティティを<b>表す</b>と考えるから、同じ服を嫌がる）。<em>好きな服こそが個性を表す、という立場</em>。<b>impossible という強い語で完全に反転させてある</b>。'},
+ {m:"x", n:"D", t:'<span class="tag v">メアの立場が逆</span>Mair still believes <b>there should be a definitive answer</b> ...<span class="cj">明確な答えがあるべきだと信じている。</span>メアの発言は <u>\"There are many factors involved and they are all <b>complex</b>.\"</u>（関係する要素は多く、どれも複雑だ）。<em>そして段落の冒頭は there isn\'t a definite answer</em>。<b>「明確な答えはない」と言っている人を、「あるべきだと信じている」に変えている</b>。'}],
+co:[
+ {c:"teal", l:"〈まとめの段落は、第1文が答えになりやすい〉", h:"<b>Overall（全体として）で始まる段落は、そこまでの議論をたたむ段落です</b>。<u>結論は第1文に置かれることが多い</u>。<em>この問題も、第1文を読んだ時点で（A）が決まります</em>。<b>段落の役割が分かっていれば、どこを読むべきかも決まります</b>。"},
+ {c:"gold", l:"〈誤答は3つとも「本文の語＋別の意味」〉", h:"<b>（B）の in the morning、（C）の personality and identity、（D）の definitive answer</b>。<u>どれも本文に出てくる語です</u>。<em>出てくる語を使いながら、比較の対象や向きだけを変えてある</em>。<b>語が見つかっても安心せず、その語が本文でどういう文の中にあったかまで戻ってください</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>両論併記を、どちらかに決めつけずに読めるか</b>。<u>この段落は、制服を好む人と嫌がる人の両方を並べて終わります</u>。<em>どちらが正しいとは言っていません。（C）と（D）は、片方に決めつけた読みから生まれる誤答です</em>。"}]
+},
+
+/* ========== 13 空所（13） ========== */
+{
+id:"13", grp:"IJ", type:"空所補充・要約", rate:55,
+lbl:"コロンの後ろは「複雑さ」の中身", en:"要素を3つ並べているものを選ぶ",
+ask:'<span class="aen">So, the answer as to whether strict or casual dress codes are better for business is a complex one: ( 13 )</span><span class="ajp">だから、厳しい服装規定とカジュアルな服装規定のどちらがビジネスに良いかという問いへの答えは複雑なものになる。（ 13 ）</span>',
+kind:"choice", answer:"C",
+choices:[
+ {t:'it is up to the company you are working at.<span class="cjp">それは、あなたが働いている会社次第である。</span>'},
+ {t:'you should value your own freedom in the choice above all.<span class="cjp">何よりも、選択における自分自身の自由を重んじるべきである。</span>'},
+ {t:'it depends on the industry, the work, and what everyone else is wearing.<span class="cjp">それは、業界、仕事、そして他のみんなが何を着ているかによる。</span>', ok:true},
+ {t:'it won\'t be long before we discover the true value of wearing uniforms at work.<span class="cjp">職場で制服を着ることの真の価値が分かるまで、そう長くはかからないだろう。</span>'}],
+steps:[
+ {t:"コロンの働きを確認する", d:"<b>a complex one:</b> の後ろにコロンがある。<u>コロンは、直前の語の中身を具体的に説明するときに使う</u>。<em>つまり空所には「何が複雑なのか」が入る。新しい主張ではなく、これまでの内容のまとめ</em>。", cite:"第7段落"},
+ {t:"「複雑」という語に合う形を考える", d:"<b>複雑だと言った直後に、要素を1つしか挙げないのは不自然</b>。<u>複数の要素が絡むから複雑なのである</u>。<em>選択肢のうち、要素を複数並べているものを探す</em>。"},
+ {t:"本文から要素を回収する", d:"<b>第6段落＝it depends on the industry（業界による）</b>。<u>第5段落のパイン＝determined by the nature of the work and by what their co-workers wear（仕事の性質と、同僚が何を着ているかで決まる）</u>。<em>この3つがそろっているのが正解</em>。", cite:"第5段落 第3文／第6段落 第1文"}],
+ev:{q:"people tend to work best in the type of clothes that go with the job, and that is determined by <b>the nature of the work</b> and by <b>what their co-workers wear</b> ... it depends on <b>the industry</b>.",
+ jp:"人は仕事に合った服装で最もよく働き、それは<b>仕事の性質</b>と<b>同僚が何を着ているか</b>で決まる……<b>業界</b>による。"},
+sol:[
+ {m:"x", n:"A", t:'<span class="tag v">要素が1つしかない</span>it is up to the company you are working at.<span class="cj">働いている会社次第である。</span>方向としては近い。<u>だが「会社次第」では要素が1つで、complex（複雑）と言った直後の説明として弱い</u>。<em>しかも本文が挙げているのは industry（業界）であって company（個別の会社）ではない</em>。<b>第5段落のパインは、仕事の性質と同僚の服装も挙げている。会社だけでは足りない</b>。'},
+ {m:"x", n:"B", t:'<span class="tag v">主張が本文にない</span>you should value your own freedom in the choice above all.<span class="cj">何よりも自分の自由を重んじるべきだ。</span>この文章は<b>どちらが良いとも言っていない</b>。<u>制服を好む人と嫌がる人の両方を、最後まで並べたまま終わる</u>。<em>should（〜すべきだ）という主張は、この記事の立場と合わない</em>。<b>両論併記の文章に、片方を推す結論は入らない</b>。'},
+ {m:"o", n:"C", t:'<span class="tag g">正解</span>it depends on the industry, the work, and what everyone else is wearing.<span class="cj">業界、仕事、他のみんなが何を着ているかによる。</span><b>要素が3つ並んでいる。これが「複雑」の中身</b>。<u>industry は第6段落第1文、the work と what everyone else is wearing は第5段落のパインの発言から</u>。<em>2つの段落の結論を1文に集めた、文章全体のまとめになっている</em>。'},
+ {m:"x", n:"D", t:'<span class="tag v">未来の話にすり替えている</span>it won\'t be long before we discover the true value of wearing uniforms at work.<span class="cj">制服の真の価値が分かるまで長くはかからない。</span>本文は <u>there isn\'t a definite answer</u>（明確な答えはない）で終わっている。<em>「いずれ分かる」という見通しは、どこにも書かれていない</em>。<b>しかも制服の価値に話を絞っており、カジュアルとの比較という問いの形から外れている</b>。'}],
+co:[
+ {c:"teal", l:"〈コロンを見たら、直前の語に戻る〉", h:"<b>コロンは「つまり」と訳せる記号です</b>。<u>直前の a complex one の中身を、後ろで説明している</u>。<em>だから空所には、複雑さの正体が入ります</em>。<b>記号の働きを押さえるだけで、選ぶ基準がはっきりします</b>。"},
+ {c:"gold", l:"〈最後の空所は、文章全体の要約問題〉", h:"<b>1つの段落だけを見ても解けません</b>。<u>industry は第6段落、the work と co-workers は第5段落から来ています</u>。<em>最後まで読み通して、要素を集められたかが問われます</em>。<b>時間が足りずに最後を飛ばすと、ここを落とします。配点上、最後の1問こそ落とせません</b>。"},
+ {c:"nav", l:"出題者が測っているもの", h:"<b>記事の立場を正しく捉えているか</b>。<u>この文章は、制服派とカジュアル派のどちらにも軍配を上げません</u>。<em>（B）と（D）は、どちらかに決着をつける選択肢です。両論併記で終わる文章だと分かっていれば、その時点で外せます</em>。"}]
+}
+
+];
+
+function esc(id){ var s=String(id); var out='q'; for(var i=0;i<s.length;i++){ var c=s.charCodeAt(i); if((c>=48&&c<=57)||(c>=65&&c<=90)||(c>=97&&c<=122)) out+=s[i]; else out+='_'+c; } return out; }
+function rateCls(r){ return r<=40?'low':(r<=55?'mid':'hi'); }
+function rateBadge(r){
+  if(!r) return '';
+  const c=rateCls(r);
+  const lab = c==='low'?'最難関':(c==='mid'?'差がつく':'取りたい');
+  return `<span class="rate ${c}">正答率 ${r}%・${lab}</span>`;
+}
+function buildEV(ev){ return ev?`<div class="ev"><div class="ev-hd">根拠｜本文の該当箇所</div><div class="ev-bd"><div class="ev-q">${ev.q}</div>${ev.jp}</div></div>`:''; }
+function buildCO(list){ return (list||[]).map(o=>`<div class="co ${o.c}"><div class="co-lbl">${o.l}</div>${o.h}</div>`).join(''); }
+function buildCA(rows){ return (rows||[]).map(r=>`<div class="ca-row"><div class="ca-mark ${r.m==='o'?'ok':'ng'}">${r.m==='o'?'✓':'✗'}</div><div class="ca-bd"><span class="k ${r.m==='o'?'o':'x'}">${r.n}.</span> ${r.t}</div></div>`).join(''); }
+function buildSteps(steps){
+  if(!steps) return '';
+  return '<div class="chy-h">解答プロセス</div><div class="dsteps">'+steps.map((s,i)=>`<div class="dstep"><div class="dn">${i+1}</div><div class="db"><b>${s.t}</b><p>${s.d}</p>${s.cite?`<div class="cite">${s.cite}</div>`:''}</div></div>`).join('')+'</div>';
+}
+function buildRubric(q){
+  if(!q.rubric) return '';
+  const rid='rb'+esc(q.id);
+  return `<div class="chy-h">採点基準（自己採点）</div><div class="rub" id="${rid}">
+    <div class="rub-hd"><span>自分の答案に入っていた要素にチェック</span><span class="sc"><b class="now">0</b> / ${q.total} 点</span></div>
+    ${q.rubric.map(r=>`<div class="rub-row" data-rid="${rid}" data-pt="${r.p}"><div class="rub-cb"></div><div class="rub-el">${r.t}${r.must?'<span class="must">必須</span>':'<span class="plus">加点</span>'}</div><div class="rub-pt">${r.p}点</div></div>`).join('')}
+    <div class="rub-foot">※ 配点は非公表のため、要素配分は学習用の目安（10点換算）。</div></div>`;
+}
+function buildNG(list,title){
+  if(!list) return '';
+  return `<div class="ng"><div class="nlab">✗ ${title||'NG解答例 ― この書き方で落とす'}</div>${
+    list.map(n=>`<div class="ng-row"><span class="x">✗</span><div class="nb"><span class="bad">${n.bad}</span><span class="why">${n.why}</span></div></div>`).join('')}</div>`;
+}
+
+function buildBody(q){
+  let b='';
+  if(q.kind==='choice'){
+    b+=`<div class="choices">${q.choices.map((c,i)=>`<button class="ch" data-ok="${c.ok?1:0}"><span class="num">${'ABCDE'[i]||(i+1)}</span><span>${c.t}</span><span class="mk"></span></button>`).join('')}</div>`;
+  } else if(q.kind==='multi'){
+    b+=`<div class="box navy" style="margin:0 0 8px"><span class="lab">${q.mlab||'8択から3つ'}</span>各文をタップすると○×と根拠が開きます。${q.mhint||'まず自分で3つ選んでから確認しよう。'}</div>`;
+    b+=q.items.map(it=>`<div class="mi" data-ok="${it.ok?1:0}"><div class="mi-h"><span class="num">${it.n}</span><span class="st">${it.t}</span><span class="mk"></span></div>
+      <div class="mi-d"><div class="src">根拠｜${it.ev}</div><div class="jd">${it.why}</div></div></div>`).join('');
+  } else if(q.kind==='order'){
+    b+=`<div class="box teal" style="margin:0 0 8px"><span class="lab">まず自分で並べる</span>選択肢は7語。<strong>使わない語が3つ</strong>含まれています。答えを見る前に紙で完成させること。</div>
+      <div class="pool">${q.pool.map(w=>`<span class="pw">${w}</span>`).join('')}</div>`;
+  } else if(q.kind==='desc'){
+    b+=`<div class="box teal" style="margin:0 0 4px"><span class="lab">まず自分で書く</span>解説を開く前に、必ず<strong>自分の訳を紙に書いてから</strong>「答え・根拠を表示」を押すこと。</div>`;
+  }
+  return b;
+}
+function buildSol(q){
+  let s='';
+  if(q.kind==='choice'){
+    s+=`<div class="ans-badge">正解 <span class="c">${q.answer}</span></div>`+(q.steps?buildSteps(q.steps):'')+buildEV(q.ev)+`<div class="chy-h">全選択肢の照合</div>`+buildCA(q.sol)+buildCO(q.co);
+  } else if(q.kind==='multi'){
+    s+=`<div class="ans-badge">正解 <span class="c">${q.answer}</span></div>`+buildCO(q.co)+`<div class="box gold"><span class="lab">確認</span>上の各文をタップすると、○×・根拠段落・判定理由がすべて開きます。</div>`;
+  } else if(q.kind==='order'){
+    s+=`<div class="ans-badge">正解 <span class="c">${q.answer}</span></div>`;
+    s+=`<div class="slots">${q.slots.map(x=>`<div class="slot ${x.hit?'hit':''}"><div class="k">( ${x.k} )</div><div class="v">${x.v}</div></div>`).join('')}</div>`;
+    s+=`<div class="full">${q.full}<span class="jp">${q.fullJp}</span></div>`;
+    s+=`<div class="chy-h">使う語・使わない語</div><div class="pool">${q.pool.map(w=>{
+      const used=q.slots.some(x=>x.v===w);
+      return `<span class="pw ${used?'used':'unused'}">${w}</span>`;}).join('')}</div>`;
+    s+=buildSteps(q.steps)+buildNG(q.traps,'✗ 落とし穴 ― ここで25%まで落ちる')+buildRubric(q);
+  } else if(q.kind==='desc'){
+    s+=buildSteps(q.steps);
+    s+=`<div class="model"><div class="mlab">模範解答</div>${q.model.map(m=>`<div class="mtext">${m}</div>`).join('')}${q.mnote?`<div class="mnote">▶ ${q.mnote}</div>`:''}</div>`;
+    s+=buildRubric(q)+buildNG(q.ng);
+  }
+  return s;
+}
+function buildQ(q){
+  const el=document.createElement('div'); el.className='q'; el.id=esc(q.id);
+  el.innerHTML=`<div class="q-head"><div class="q-no">${q.id}</div>
+    <div class="q-focus"><span class="lbl">${q.lbl}</span><span class="en">${q.en}</span>${q.rate?`<div class="ratebar"><i class="${rateCls(q.rate)}" style="width:${q.rate}%"></i></div>`:''}</div>
+    <span class="q-type">${q.type}</span>${rateBadge(q.rate)}</div>
+    <div class="q-body"><div class="askjp">${q.ask}</div>${buildBody(q)}
+    <button class="reveal-btn">答え・根拠を表示 ▼</button>
+    <div class="solution">${buildSol(q)}</div></div>`;
+  return el;
+}
+
+[['AB','qWrapAB','qidxAB'],['CD','qWrapCD','qidxCD'],['EF','qWrapEF','qidxEF'],['GH','qWrapGH','qidxGH'],['IJ','qWrapIJ','qidxIJ']].forEach(([g,w,ix])=>{
+  const wrap=document.getElementById(w), idx=document.getElementById(ix);
+  if(!wrap) return;
+  Q.filter(q=>q.grp===g).forEach(q=>{
+    wrap.appendChild(buildQ(q));
+    const j=document.createElement('button'); j.className='qjump'; j.textContent=q.id; j.style.width='auto'; j.style.padding='0 9px';
+    j.addEventListener('click',()=>document.getElementById(esc(q.id)).scrollIntoView({behavior:'smooth'}));
+    idx.appendChild(j);
+  });
+});
+
+/* interactions */
+document.querySelectorAll('.q').forEach(card=>{
+  const chs=card.querySelectorAll('.choices .ch');
+  chs.forEach(b=>b.addEventListener('click',()=>{
+    chs.forEach(x=>x.classList.remove('picked'));
+    b.classList.add('picked','reveal');
+    b.classList.add(b.dataset.ok==='1'?'correct':'wrong');
+    b.querySelector('.mk').textContent=b.dataset.ok==='1'?'○':'×';
+  }));
+  card.querySelectorAll('.mi').forEach(mi=>{
+    mi.querySelector('.mi-h').addEventListener('click',()=>{
+      mi.classList.toggle('on');
+      mi.classList.add(mi.dataset.ok==='1'?'ok':'ng');
+      mi.querySelector('.mk').textContent = mi.dataset.ok==='1'?'○':'×';
+    });
+  });
+  const rb=card.querySelector('.reveal-btn'), sol=card.querySelector('.solution');
+  rb.addEventListener('click',()=>{
+    const open=sol.classList.toggle('show');
+    rb.textContent=open?'解説を閉じる ▲':'答え・根拠を表示 ▼';
+    if(open){
+      chs.forEach(b=>{b.classList.add('reveal');b.classList.add(b.dataset.ok==='1'?'correct':'wrong');b.querySelector('.mk').textContent=b.dataset.ok==='1'?'○':'×';});
+      card.querySelectorAll('.mi').forEach(mi=>{mi.classList.add('on');mi.classList.add(mi.dataset.ok==='1'?'ok':'ng');mi.querySelector('.mk').textContent=mi.dataset.ok==='1'?'○':'×';});
+    }
+  });
+});
+document.querySelectorAll('.rub-row').forEach(row=>{
+  row.addEventListener('click',()=>{
+    row.classList.toggle('on');
+    const rub=document.getElementById(row.dataset.rid);
+    let s=0; rub.querySelectorAll('.rub-row.on').forEach(r=>s+=parseInt(r.dataset.pt,10));
+    rub.querySelector('.sc .now').textContent=s;
+  });
+});
+const tabs=document.querySelectorAll('.tab'), panels=document.querySelectorAll('.panel');
+function goTo(i){
+  tabs.forEach(x=>x.classList.remove('on')); panels.forEach(x=>x.classList.remove('on'));
+  const t=document.querySelector('.tab[data-p="'+i+'"]'); t.classList.add('on','done');
+  document.getElementById('p'+i).classList.add('on');
+  window.scrollTo({top:0,behavior:'smooth'}); t.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
+}
+tabs.forEach(t=>t.addEventListener('click',()=>goTo(t.dataset.p)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>goTo(b.dataset.go)));
+document.querySelector('.tab[data-p="0"]').classList.add('done');
+const jt=document.getElementById('jumpTop');
+window.addEventListener('scroll',()=>jt.classList.toggle('show',window.scrollY>500));
+jt.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+</script>
+</body>
+</html>
